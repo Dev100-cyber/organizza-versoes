@@ -30,6 +30,10 @@
   .lista a:hover { border-color: var(--acao); }
   .lista b { display: block; font-size: 18px; }
   .lista span { color: var(--tinta-2); font-size: 15px; }
+  figure { margin: 24px 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
+  figure.celular img { max-width: 320px; margin: 0 auto; border-radius: 24px; }
+  figcaption { margin-top: 8px; color: var(--tinta-2); font-size: 15px; text-align: center; }
   footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--tinta-2); font-size: 15px; }
 </style>
 </head>
@@ -38,6 +42,7 @@
   <div class="topo"><a class="marca" href="/ajuda/">Organizza · Ajuda</a><a href="/conheca/">Conhecer o app</a></div>
   <h1>Arquivos e a busca</h1>
 <p>Todo arquivo guardado mora numa pasta normal do Windows, com um nome que diz o que ele é. Aqui você vê, acha, copia e abre.</p>
+<figure><picture><source srcset="/ajuda/imagens/arquivos-escuro.webp" media="(prefers-color-scheme: dark)" /><img src="/ajuda/imagens/arquivos-claro.webp" alt="Os arquivos do espaço, juntos por cliente e projeto" width="1280" height="800" loading="lazy" decoding="async" /></picture><figcaption>Os arquivos do espaço, juntos por cliente e projeto</figcaption></figure>
 <h2>Ver</h2>
 <ul><li><strong>Duplo clique</strong> ou <kbd>Enter</kbd> abre o arquivo no visor do app.</li><li>No visor, as setas andam entre os arquivos do mesmo projeto, e <kbd>+</kbd>, <kbd>-</kbd> e <kbd>0</kbd> aproximam, afastam e voltam a imagem ao tamanho.</li><li><strong>Abrir fora</strong> abre no programa padrão do Windows: o PDF no leitor, a foto no visualizador.</li></ul>
 <h2>Copiar para mandar</h2>

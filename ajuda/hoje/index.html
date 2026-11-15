@@ -30,6 +30,10 @@
   .lista a:hover { border-color: var(--acao); }
   .lista b { display: block; font-size: 18px; }
   .lista span { color: var(--tinta-2); font-size: 15px; }
+  figure { margin: 24px 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
+  figure.celular img { max-width: 320px; margin: 0 auto; border-radius: 24px; }
+  figcaption { margin-top: 8px; color: var(--tinta-2); font-size: 15px; text-align: center; }
   footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--tinta-2); font-size: 15px; }
 </style>
 </head>
@@ -38,6 +42,7 @@
   <div class="topo"><a class="marca" href="/ajuda/">Organizza · Ajuda</a><a href="/conheca/">Conhecer o app</a></div>
   <h1>O Hoje</h1>
 <p>O Hoje mostra o que pede você agora, sem precisar abrir cada projeto.</p>
+<figure><picture><source srcset="/ajuda/imagens/hoje-escuro.webp" media="(prefers-color-scheme: dark)" /><img src="/ajuda/imagens/hoje-claro.webp" alt="O Hoje: anotar rápido, o que começar, o dia e o que vem a seguir na esteira" width="1280" height="800" loading="lazy" decoding="async" /></picture><figcaption>O Hoje: anotar rápido, o que começar, o dia e o que vem a seguir na esteira</figcaption></figure>
 <h2>Em mãos</h2>
 <p>O projeto em que você está trabalhando fica à mão no topo, com a ficha do cliente, os arquivos e as notas. Troque quando for para outro.</p>
 <h2>As abas</h2>

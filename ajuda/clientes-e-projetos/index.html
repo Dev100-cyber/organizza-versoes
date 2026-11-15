@@ -30,6 +30,10 @@
   .lista a:hover { border-color: var(--acao); }
   .lista b { display: block; font-size: 18px; }
   .lista span { color: var(--tinta-2); font-size: 15px; }
+  figure { margin: 24px 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
+  figure.celular img { max-width: 320px; margin: 0 auto; border-radius: 24px; }
+  figcaption { margin-top: 8px; color: var(--tinta-2); font-size: 15px; text-align: center; }
   footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--tinta-2); font-size: 15px; }
 </style>
 </head>
@@ -38,11 +42,13 @@
   <div class="topo"><a class="marca" href="/ajuda/">Organizza · Ajuda</a><a href="/conheca/">Conhecer o app</a></div>
   <h1>Clientes e projetos</h1>
 <p>Cada cliente tem um código e uma pasta. Dentro dela, cada projeto tem a sua, com uma pasta por tipo de arquivo. Você nunca escolhe caminho nenhum: o app cria e mantém.</p>
+<figure><picture><source srcset="/ajuda/imagens/projetos-escuro.webp" media="(prefers-color-scheme: dark)" /><img src="/ajuda/imagens/projetos-claro.webp" alt="Os projetos no quadro, uma coluna por etapa" width="1280" height="800" loading="lazy" decoding="async" /></picture><figcaption>Os projetos no quadro, uma coluna por etapa</figcaption></figure>
 <h2>O cliente</h2>
 <ul><li>Criar um cliente cria a pasta dele e o primeiro projeto.</li><li>A página do cliente junta os projetos, os arquivos, as tarefas, as notas e o contato. O telefone e o e-mail se copiam com um clique, e o WhatsApp abre direto.</li><li><strong>Os arquivos gerais</strong> são o que é do cliente e não de um projeto só: o contrato, as medidas da casa. No disco, ficam na pasta <kbd>00_geral</kbd> do cliente. Quando o projeto certo existir, cada arquivo passa para ele pelo <strong>Mover…</strong> ou arrastando até o cartão.</li></ul>
 <h2>Trabalhar neste: a página do projeto</h2>
 <p>Na visão geral do cliente, cada projeto em andamento é uma linha, com a etapa, a entrega, o que falta para avançar e o botão <strong>Trabalhar neste</strong>.</p>
-<ul><li><strong>Trabalhar neste</strong> põe o projeto em mãos e abre a página dele. Se outro já estava em mãos, o app pergunta antes onde você parou nele. Um <kbd>Ctrl+Z</kbd> desfaz.</li><li><strong>Clicar no nome</strong> abre a página sem pôr em mãos.</li><li><strong>A página do projeto</strong> junta tudo para trabalhar nele:<ul><li>no alto, <strong>Concluir…</strong>, <strong>Pegar outro</strong> e <strong>Parar</strong>, quando ele está em mãos;</li><li>a etapa com <strong>Avançar para…</strong>, o próximo compromisso, a entrega e o valor;</li><li><strong>Onde você parou</strong> e <strong>Para avançar</strong>;</li><li>os arquivos do projeto e os <strong>Arquivos gerais</strong> do cliente, cada um com <strong>Trazer</strong>;</li><li>ao lado, o contato do cliente, os ambientes, os acabamentos, as tarefas, as notas e o histórico.</li></ul></li><li><strong>Soltar um arquivo em qualquer lugar da página</strong> manda para este projeto, pela Entrada.</li></ul>
+<ul><li><strong>Trabalhar neste</strong> põe o projeto em mãos e abre a página dele. Se outro já estava em mãos, o app pergunta antes onde você parou nele. Um <kbd>Ctrl+Z</kbd> desfaz.</li><li><strong>Clicar no nome</strong> abre a página sem pôr em mãos.</li><li><strong>A página do projeto</strong> junta tudo para trabalhar nele:<ul><li>no alto, <strong>Concluir…</strong>, <strong>Pegar outro</strong> e <strong>Parar</strong>, quando ele está em mãos;</li><li>a etapa com <strong>Avançar para…</strong>, o próximo compromisso, a entrega e o valor;</li><li><strong>Onde você parou</strong> e <strong>Para avançar</strong>;</li><li>os arquivos do projeto e os <strong>Arquivos gerais</strong> do cliente, cada um com <strong>Trazer</strong>;</li><li>ao lado, o contato do cliente, os ambientes, os acabamentos, as tarefas, as notas e o histórico;</li><li>nos espaços com Projeto 3D (como a Marcenaria), os <strong>Armários</strong> do projeto: os ambientes de armários guardados e <strong>Novo ambiente</strong> (como funciona está na ajuda dos Padrões, em &quot;Os armários no projeto&quot;).</li></ul></li><li><strong>Soltar um arquivo em qualquer lugar da página</strong> manda para este projeto, pela Entrada.</li></ul>
+<figure><picture><source srcset="/ajuda/imagens/pagina-do-projeto-escuro.webp" media="(prefers-color-scheme: dark)" /><img src="/ajuda/imagens/pagina-do-projeto-claro.webp" alt="A página de um projeto: a etapa, o valor, o Para avançar, os arquivos e, ao lado, o cliente e os ambientes" width="1280" height="800" loading="lazy" decoding="async" /></picture><figcaption>A página de um projeto: a etapa, o valor, o Para avançar, os arquivos e, ao lado, o cliente e os ambientes</figcaption></figure>
 <p>O que o espaço não usa não aparece: sem etapas (como no Pessoal), sem a etapa; sem dinheiro, sem o valor.</p>
 <h2>Projetos e imóveis</h2>
 <p>Um cliente pode ter vários projetos, como a cozinha e o closet, cada um com os arquivos dele.</p>

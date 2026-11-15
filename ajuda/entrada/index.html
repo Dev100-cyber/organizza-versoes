@@ -30,6 +30,10 @@
   .lista a:hover { border-color: var(--acao); }
   .lista b { display: block; font-size: 18px; }
   .lista span { color: var(--tinta-2); font-size: 15px; }
+  figure { margin: 24px 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
+  figure.celular img { max-width: 320px; margin: 0 auto; border-radius: 24px; }
+  figcaption { margin-top: 8px; color: var(--tinta-2); font-size: 15px; text-align: center; }
   footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--tinta-2); font-size: 15px; }
 </style>
 </head>
@@ -38,6 +42,7 @@
   <div class="topo"><a class="marca" href="/ajuda/">Organizza · Ajuda</a><a href="/conheca/">Conhecer o app</a></div>
   <h1>A Entrada</h1>
 <p>A Entrada é onde o arquivo espera até você dizer o que ele é. <strong>Nada vai para o projeto sem você confirmar.</strong></p>
+<figure><picture><source srcset="/ajuda/imagens/entrada-escuro.webp" media="(prefers-color-scheme: dark)" /><img src="/ajuda/imagens/entrada-claro.webp" alt="A Entrada com quatro arquivos: cada um com o cliente e o projeto que o app propõe, e o painel de para onde vai" width="1280" height="800" loading="lazy" decoding="async" /></picture><figcaption>A Entrada com quatro arquivos: cada um com o cliente e o projeto que o app propõe, e o painel de para onde vai</figcaption></figure>
 <h2>Como os arquivos chegam</h2>
 <ul><li>Arrastando para a janela do app, ou colando com <kbd>Ctrl+V</kbd>.</li><li>Pelo botão <strong>Enviar arquivos</strong>, no topo.</li><li>Pela pasta de entrada do espaço, dentro da pasta do Organizza.</li><li>Pelos downloads do WhatsApp Desktop, quando você liga isso: o app traz o que chegar depois de ligado, copiando sem tirar o original.</li><li>Soltando o arquivo direto no cartão de um cliente ou de um projeto, em qualquer lista.</li><li>Pelo Explorador do Windows: botão direito num arquivo ou numa pasta, <strong>Enviar para → Organizza</strong>. O app vem para a frente (ou abre, se estava fechado) e o que você mandou cai na Entrada do espaço aberto. O original fica onde estava.</li></ul>
 <h2>A Entrada chega preenchida</h2>
