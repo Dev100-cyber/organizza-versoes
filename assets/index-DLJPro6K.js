@@ -1,1 +1,0 @@
-import{dp as i}from"./index-BI0m5cA1.js";async function o(n,e){await i("plugin:opener|open_url",{url:n,with:e})}async function p(n,e){await i("plugin:opener|open_path",{path:n,with:e})}async function r(n){return i("plugin:opener|reveal_item_in_dir",{paths:typeof n=="string"?[n]:n})}export{p as openPath,o as openUrl,r as revealItemInDir};
