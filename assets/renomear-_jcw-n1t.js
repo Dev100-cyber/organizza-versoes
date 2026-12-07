@@ -1,1 +1,0 @@
-import{r as u}from"./index-Vv_ChVs5.js";let o=null;const r=new Set;function f(e){o=e;for(const t of r)t()}function d(e,t){const s=u.useRef(t);s.current=t,u.useEffect(()=>{const n=()=>{o===e&&(o=null,s.current())};return n(),r.add(n),()=>{r.delete(n)}},[e])}export{f as p,d as u};
