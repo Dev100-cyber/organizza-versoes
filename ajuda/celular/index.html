@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>No celular · Ajuda do Nimbo</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="description" content="Instalar, guardar a foto da obra e mandar do WhatsApp." />
+  <style>
+  @font-face { font-family: 'Inter'; src: url('/conheca/inter.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+  :root { --chao: #f6f7fc; --papel: #ffffff; --tinta: #242239; --tinta-2: #49465d; --linha: #e2e1ef; --acao: #6846b0; }
+  @media (prefers-color-scheme: dark) { :root { --chao: #181923; --papel: #222430; --tinta: #f2f0f6; --tinta-2: #b4b3c5; --linha: #343644; --acao: #cab8e8; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--chao); color: var(--tinta); font: 17px/1.65 'Inter', system-ui, sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 20px 80px; }
+  .topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 32px; }
+  .topo a { color: var(--tinta-2); text-decoration: none; font-size: 15px; }
+  .topo a:hover { color: var(--acao); }
+  .marca { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+  .marca img { display: block; }
+  h1 { font-size: clamp(30px, 6vw, 40px); line-height: 1.12; letter-spacing: -.03em; margin: 0 0 16px; }
+  h2 { font-size: 22px; letter-spacing: -.015em; margin: 36px 0 8px; }
+  li + li { margin-top: 6px; }
+  a { color: var(--acao); }
+  kbd { font: 600 .85em/1.4 ui-monospace, monospace; background: var(--papel); border: 1px solid var(--linha); border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; background: var(--papel); border: 1px solid var(--linha); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+  th { font-size: 14px; color: var(--tinta-2); }
+  .busca { width: 100%; height: 48px; padding: 0 16px; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); color: var(--tinta); font: inherit; }
+  .lista { display: grid; gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .lista a { display: block; padding: 16px 20px; border: 1px solid var(--linha); border-radius: 14px; background: var(--papel); color: var(--tinta); text-decoration: none; }
+  .lista a:hover { border-color: var(--acao); }
+  .lista b { display: block; font-size: 18px; }
+  .lista span { color: var(--tinta-2); font-size: 15px; }
+  figure { margin: 24px 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
+  figure.celular img { max-width: 320px; margin: 0 auto; border-radius: 24px; }
+  figcaption { margin-top: 8px; color: var(--tinta-2); font-size: 15px; text-align: center; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--tinta-2); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="topo">
+    <a class="marca" href="/ajuda/" aria-label="Ajuda do Nimbo">
+      <picture>
+        <source srcset="/conheca/nimbo-escuro.svg" media="(prefers-color-scheme: dark)" />
+        <img src="/conheca/nimbo.svg" alt="Nimbo" width="106" height="28" />
+      </picture>
+      Ajuda
+    </a>
+    <a href="/conheca/">Conhecer o app</a>
+  </div>
+  <h1>No celular</h1>
+<p>Você pode instalar o Nimbo pelo Chrome no Android. A primeira abertura precisa de internet. Depois, abra o app pelo ícone da tela inicial.</p>
+<figure class="celular"><picture><source srcset="/ajuda/imagens/hoje-no-celular-escuro.webp" media="(prefers-color-scheme: dark)" /><img src="/ajuda/imagens/hoje-no-celular-claro.webp" alt="O Hoje no celular, com a barra de baixo" width="390" height="844" loading="lazy" decoding="async" /></picture><figcaption>O Hoje no celular, com a barra de baixo</figcaption></figure>
+<h2>Instalar</h2>
+<ol><li>No Android, abra [app.endgame.fun](https://app.endgame.fun/) no Chrome, em uma aba normal.</li><li>Toque em <strong>Instalar o Nimbo</strong> na tela de entrada ou no menu <strong>Mais</strong>. Confirme a instalação.</li><li>Se o Chrome mostrar apenas uma orientação, abra o menu ⋮ e procure <strong>Instalar e criar atalho</strong>, <strong>Instalar app</strong> ou <strong>Adicionar à tela inicial</strong>. Escolha <strong>Instalar</strong> quando houver essa opção.</li><li>Abra o Nimbo pelo novo ícone e deixe a primeira abertura terminar ainda com internet.</li></ol>
+<p>No iPhone, abra o site no Safari e use <strong>Compartilhar</strong> → <strong>Adicionar à Tela de Início</strong>.</p>
+<h2>Ver os dados do computador</h2>
+<p>Entre com a mesma conta do Nimbo usada no computador. A conexão com o Google Drive é uma etapa separada. Confira o endereço da conta do Drive nos dois aparelhos antes de sincronizar. A opção <strong>Usar só neste navegador</strong> mantém os dados locais.</p>
+<p>Para estudar, abra o concurso no computador e, em <strong>Plano</strong>, escolha <strong>Enviar para o Google Drive (celular e site)</strong>. Faça isso para cada concurso que quiser levar. No celular, escolha o mesmo concurso e procure o material. Confira a sincronização dos resultados antes de trocar de aparelho. A posição da aula e as respostas de um simulado em andamento ficam no aparelho em que você começou.</p>
+<h2>Guardar uma foto</h2>
+<ul><li>Toque no botão do meio para abrir <strong>Guardar</strong>. Escolha o projeto ou mantenha <strong>Entrada</strong> para decidir depois.</li><li>Toque em <strong>Tirar foto</strong> e permita o uso da câmera. Fotografe pelo visor do Nimbo. Confira a imagem e escolha <strong>Usar foto</strong> ou <strong>Refazer</strong>. O Nimbo não pede acesso ao microfone.</li><li>Se a câmera estiver bloqueada ou ocupada, você pode tentar novamente, usar a <strong>Câmera do sistema</strong> ou escolher <strong>Da galeria</strong>.</li><li>Para enviar fotos já salvas ou outros documentos, use <strong>Da galeria</strong> ou <strong>Arquivo</strong>.</li><li>Na visita, use <strong>Outra foto</strong> para continuar no mesmo projeto. Confira o projeto antes de cada sequência. Uma foto só entra na contagem depois de recebida.</li></ul>
+<h2>A Entrada no celular</h2>
+<p>Cada arquivo tem um cartão. Use <strong>Guardar</strong> quando o projeto e o tipo estiverem certos ou <strong>Escolher onde</strong> para corrigir o destino.</p>
+<h2>Do WhatsApp para o Nimbo</h2>
+<p>No Android, selecione o anexo na conversa, toque em <strong>Compartilhar</strong> e escolha <strong>Nimbo</strong>. Confira o espaço e o destino de cada arquivo. Você também pode levar todos à <strong>Entrada</strong> para organizar depois. Fechar a escolha mantém os anexos pendentes neste aparelho.</p>
+<p>Se o Nimbo não aparecer na lista, salve o anexo no celular e use <strong>Guardar</strong> → <strong>Arquivo</strong>. Esse caminho também funciona no iPhone.</p>
+<h2>Sem internet</h2>
+<p>O app pode abrir com as telas e os dados já disponíveis no celular. A primeira conexão, as aulas ainda não baixadas e a sincronização precisam de internet. Quando a rede voltar, abra o Nimbo e confira os envios pendentes. Se o app pedir uma confirmação, confira o nome do arquivo e a conta de destino antes de autorizar.</p>
+<p>Evite limpar os dados do site enquanto houver arquivos ou estudos só no celular. Guarde os originais das fotos até conferir a cópia no destino.</p>
+<h2>A versão nova</h2>
+<p>Em <strong>Mais → Configurações</strong>, o cartão do Nimbo mostra a <strong>Revisão web</strong> e a data e hora em que o navegador ativou essa revisão neste aparelho. Duas correções podem ter o mesmo número do Nimbo e revisões diferentes.</p>
+<p>Toque em <strong>Verificar atualizações</strong>. O horário da consulta aparece separado da última atualização. <strong>Atualizado</strong> confirma que a tela, a cópia instalada e a edição publicada coincidem. Se aparecer <strong>Atualização pronta</strong>, salve seu trabalho e reabra o Nimbo com internet. A consulta não apaga arquivos nem recarrega o aplicativo.</p>
+<p>Se estiver sem internet, a consulta recomeça quando a conexão voltar. Se o navegador não tiver registrado a data de ativação, o cartão informa que a data está indisponível.</p>
+<p><strong>Aguardando o computador</strong> indica que o Drive ainda registra uma versão anterior no computador. Abra o Nimbo nesse computador, aceite a atualização se houver e sincronize com o Drive. No celular, toque em <strong>Conferir de novo</strong>. Enquanto o aviso estiver ativo, as alterações do celular ficam nele.</p>
+<p><strong>Sincronização pausada</strong> indica que um aparelho já sincronizou com uma versão mais recente. Salve seu trabalho, feche e reabra o Nimbo com internet. Preserve os dados do site para manter os arquivos e rascunhos locais.</p>
+  <p><a href="/ajuda/">← Todas as páginas da ajuda</a></p>
+  <footer>Não achou? No app, menu da conta → <b>Preciso de ajuda</b>.</footer>
+</main>
+</body>
+</html>

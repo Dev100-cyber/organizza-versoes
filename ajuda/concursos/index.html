@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>O espaço Concursos · Ajuda do Nimbo</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="description" content="O plano, o edital, o material, as questões e os simulados." />
+  <style>
+  @font-face { font-family: 'Inter'; src: url('/conheca/inter.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+  :root { --chao: #f6f7fc; --papel: #ffffff; --tinta: #242239; --tinta-2: #49465d; --linha: #e2e1ef; --acao: #6846b0; }
+  @media (prefers-color-scheme: dark) { :root { --chao: #181923; --papel: #222430; --tinta: #f2f0f6; --tinta-2: #b4b3c5; --linha: #343644; --acao: #cab8e8; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--chao); color: var(--tinta); font: 17px/1.65 'Inter', system-ui, sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 20px 80px; }
+  .topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 32px; }
+  .topo a { color: var(--tinta-2); text-decoration: none; font-size: 15px; }
+  .topo a:hover { color: var(--acao); }
+  .marca { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+  .marca img { display: block; }
+  h1 { font-size: clamp(30px, 6vw, 40px); line-height: 1.12; letter-spacing: -.03em; margin: 0 0 16px; }
+  h2 { font-size: 22px; letter-spacing: -.015em; margin: 36px 0 8px; }
+  li + li { margin-top: 6px; }
+  a { color: var(--acao); }
+  kbd { font: 600 .85em/1.4 ui-monospace, monospace; background: var(--papel); border: 1px solid var(--linha); border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; background: var(--papel); border: 1px solid var(--linha); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+  th { font-size: 14px; color: var(--tinta-2); }
+  .busca { width: 100%; height: 48px; padding: 0 16px; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); color: var(--tinta); font: inherit; }
+  .lista { display: grid; gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .lista a { display: block; padding: 16px 20px; border: 1px solid var(--linha); border-radius: 14px; background: var(--papel); color: var(--tinta); text-decoration: none; }
+  .lista a:hover { border-color: var(--acao); }
+  .lista b { display: block; font-size: 18px; }
+  .lista span { color: var(--tinta-2); font-size: 15px; }
+  figure { margin: 24px 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
+  figure.celular img { max-width: 320px; margin: 0 auto; border-radius: 24px; }
+  figcaption { margin-top: 8px; color: var(--tinta-2); font-size: 15px; text-align: center; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--tinta-2); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="topo">
+    <a class="marca" href="/ajuda/" aria-label="Ajuda do Nimbo">
+      <picture>
+        <source srcset="/conheca/nimbo-escuro.svg" media="(prefers-color-scheme: dark)" />
+        <img src="/conheca/nimbo.svg" alt="Nimbo" width="106" height="28" />
+      </picture>
+      Ajuda
+    </a>
+    <a href="/conheca/">Conhecer o app</a>
+  </div>
+  <h1>O espaço Concursos</h1>
+<p>Para estudar para um concurso com plano, revisões e questões.</p>
+<h2>Com pacote ou sem pacote</h2>
+<p>O Nimbo <strong>não escreve aulas nem inventa questões</strong>. Ele organiza o seu estudo:</p>
+<ul><li><strong>Sem pacote</strong>, ele é o planejador do edital: você cola o conteúdo programático, e ele monta o plano até a prova, marca o que você estudou, traz as revisões na hora certa e guarda as questões e o material que <strong>você</strong> cola ou registra.</li><li><strong>Com um pacote de estudo</strong> (uma pasta com aulas, questões e áudios, feita por você ou por quem prepara o seu material), o app lê a pasta no lugar e mostra o material de cada assunto. Nada é copiado para fora dela.</li></ul>
+<h2>Começar</h2>
+<ul><li><strong>Ligar o pacote de estudo</strong>, se você tem um, ou <strong>colar o edital</strong>: o app lê o conteúdo programático e monta o plano.</li><li>Escolha o <strong>ritmo</strong>: Leve, Médio, Intenso ou Máximo. Trocar no meio não refaz nada.</li></ul>
+<h2>O Hoje do estudo</h2>
+<p>O que estudar hoje pelo seu ritmo, as revisões e os erros que voltam.</p>
+<ul><li><strong>Revisar</strong>, em &quot;Revisões e erros que voltam&quot;, abre as <strong>revisões de hoje</strong> uma por vez. Cada uma começa por você tentar lembrar: umas perguntas do &quot;Para fixar&quot; (a resposta fica escondida até você pedir; <kbd>1</kbd> lembrei, <kbd>2</kbd> não lembrei) e uma questão do assunto, antes de ler qualquer coisa. Lembrou da maioria e acertou a questão, a revisão vai para a próxima data. Não lembrou, vêm o essencial e as pegadinhas para reler na hora, e o assunto volta amanhã.</li><li>Na lista &quot;Revisões de hoje&quot;, <strong>Lembrei bem</strong> e <strong>Fraco</strong> continuam em cada assunto, para marcar sem as perguntas, e <strong>Revisar com perguntas</strong> abre o mesmo que o Revisar.</li><li>Só entram nas perguntas os assuntos com aula do pacote. O que você estuda pelo seu material continua com os dois botões.</li></ul>
+<h2>Começar o dia</h2>
+<p>O botão <strong>Começar o dia</strong>, no alto do Hoje, encadeia o estudo para você não ter de escolher a porta: primeiro as revisões que venceram, depois os erros que voltam, depois as aulas do plano, uma de cada vez, e por fim as tarefas do espaço, se houver. Cada passo abre a tela dele (a revisão com perguntas, o caderno de erros, a aula), e ao voltar o botão já diz <strong>Continuar</strong> com o passo seguinte. No fim do caderno de erros, <strong>Voltar ao dia</strong> traz de volta. Dá para <strong>Pular por hoje</strong> um passo ou <strong>Parar por aqui</strong> e retomar depois. No dia de simulado, o caminho é o simulado, e só.</p>
+<h2>A semana em uma página</h2>
+<p>Em <strong>Esta semana</strong>, <strong>Ver a semana</strong> abre os últimos sete dias contra os sete de antes: a nota provável e o acerto de cada matéria que subiu ou caiu 1 ponto ou mais, o tempo, as aulas, as revisões e as questões, e o que vem nos próximos sete dias (as revisões marcadas, os erros que voltam, o simulado, os marcos e os dias até a prova). Só números. No domingo, a frase do topo do Hoje traz o atalho.</p>
+<h2>O placar</h2>
+<p>No alto do <strong>Plano</strong>, <strong>Seu placar</strong> diz a nota que você faria se a prova fosse hoje, de 0 a 100, numa régua com a nota de aprovação e a meta das vagas que o pacote traz.</p>
+<ul><li>A nota sai das suas primeiras respostas: no treino, nos simulados, no aulão e nas questões de fora. As das últimas semanas pesam mais, e os assuntos que mais caem contam mais. &quot;Não sei&quot; conta como erro.</li><li>Ela aparece quando cada matéria tem 10 respostas; antes disso, o placar diz quantas faltam. Um simulado mede todas de uma vez.</li><li>Junto vêm a mudança desde a semana passada e, em cada matéria, os acertos prováveis contra a meta dela.</li><li><strong>Para chegar à meta:</strong> os assuntos que fecham a diferença, do que mais rende ao que menos, cada um com <strong>Aula</strong> e <strong>Treinar</strong>. Embaixo, a divisão do estudo da semana por matéria, em horas do seu ritmo.</li><li>No <strong>Hoje</strong>, o resumo: a nota, quanto falta para a meta e <strong>Ver o plano</strong>.</li></ul>
+<h2>O aulão</h2>
+<p>Para o dia de pouco tempo, ou de pouca cabeça: <strong>Aulão</strong>, ao lado de &quot;Estudar outra coisa&quot;, junta vários assuntos que valem, um pouco de cada, uma coisa por tela.</p>
+<ul><li>Escolha o tamanho: 15 minutos (3 assuntos), 25 (5) ou 45 (8).</li><li><strong>Os que mais valem:</strong> os assuntos mais cobrados que você ainda não domina, alternando as matérias. Cada um tem o essencial, as pegadinhas, até três perguntas para lembrar e uma questão. O assunto visto nos últimos 3 dias vai para o fim da fila, e as perguntas se revezam: a que você não lembrou volta primeiro.</li><li><strong>Os que mais erro:</strong> os assuntos do &quot;Onde focar&quot;, começando pela questão que você errou. Na reta final ele já vem escolhido, e no &quot;Onde focar&quot; (Simulados) o <strong>Aulão destes</strong> abre direto nele.</li><li>No assunto já estudado antes de hoje, o aulão vale a revisão do dia. No novo, a aula inteira continua no plano.</li><li><strong>Pular este assunto</strong> segue sem contar nada. <strong>Parar aqui</strong> (ou <kbd>Esc</kbd>) guarda onde você parou até o fim do dia, e <strong>Continuar o aulão</strong> volta na mesma tela. Os minutos entram no tempo da semana.</li></ul>
+<h2>Edital e Material</h2>
+<ul><li>O <strong>Edital</strong> mostra cada assunto e como você está nele.</li><li>No <strong>Material</strong>, marque <strong>Estudei este assunto</strong>: ele volta para revisão em 1, 7, 30 e 60 dias.</li></ul>
+<h2>Questões</h2>
+<ul><li>Responda com um clique ou com as letras do teclado; <kbd>Enter</kbd> vai para a próxima.</li><li><strong>O caderno de erros</strong>: a questão errada volta em 1, 7 e 30 dias; dois acertos seguidos a tiram de lá. Diga o motivo do erro, e o app mostra <strong>onde você erra</strong>.</li><li><strong>Questões de fora</strong>: registre quantas fez e acertou num site ou livro.</li><li><strong>Cartão de erro</strong>: o erro da questão que não dá para copiar, em duas faces, &quot;o que confundi&quot; e &quot;o certo é&quot;. Volta como a questão errada.</li></ul>
+<h2>Simulados</h2>
+<p>Com relógio, e a correção só no fim. Nos 14 dias antes da prova, a reta final não abre assunto novo.</p>
+<ul><li><strong>Os do pacote</strong> chegam nas datas do seu ritmo; <strong>Montar com as questões do pacote</strong> faz uma prova inteira, a metade ou um rápido de 10, na proporção do edital.</li><li><strong>Não sei responder:</strong> em cada questão, abaixo das alternativas (ou a tecla <kbd>N</kbd>). Para não correr o risco de chutar certo: a questão conta como não sabida, não dá ponto, aparece assim no resultado e vai para o caderno de erros com o motivo &quot;Não sabia o conteúdo&quot;.</li><li><strong>O resultado</strong> dá a nota, a nota por matéria e, no simulado com a composição da prova, a <strong>meta de cada matéria</strong> (&quot;meta 6: bateu&quot; ou &quot;faltou 1&quot;), quando o pacote traz a meta.</li><li><strong>Questão por questão:</strong> só depois de entregar aparece do que cada questão trata: a matéria, o assunto do edital e, quando o pacote diz, o assunto fino (&quot;Equação do 1º grau: problema de idades&quot;). <strong>Ver a aula</strong> abre a aula do assunto no Material, e o voltar dela traz você de novo ao resultado.</li><li><strong>Onde focar</strong>, no alto dos Simulados: os assuntos em que você mais erra ou diz &quot;não sei&quot;, juntando treino, simulados e questões de fora, do que mais pontos deixa na prova para o que menos. Com menos de 5 respostas no assunto, ele aparece com &quot;poucas respostas para medir&quot;, sem número inventado. Cada um tem <strong>Aula</strong> e <strong>Treinar</strong>.</li><li><strong>Só os seus erros:</strong> um simulado com as questões que você errou na primeira resposta, as do caderno primeiro. Cada resposta vale como uma volta do caderno: acertou, conta; errou de novo, volta amanhã. Uma volta por questão por dia.</li></ul>
+<h2>O estudo dos erros</h2>
+<p>No alto do caderno de erros, os assuntos em que os seus erros se juntam, do que tem mais para o que tem menos. Em cada um: o motivo que você mais marcou, com o conselho; <strong>Ver as pegadinhas</strong> da aula; e os passos <strong>Reler a aula</strong>, <strong>Refazer os erros</strong> e <strong>Fazer as questões novas</strong> do assunto.</p>
+<h2>Vários concursos</h2>
+<p>Um espaço pode ter vários concursos, um em foco. O que você estudou de um assunto conta no parecido dos outros, se você confirmar.</p>
+  <p><a href="/ajuda/">← Todas as páginas da ajuda</a></p>
+  <footer>Não achou? No app, menu da conta → <b>Preciso de ajuda</b>.</footer>
+</main>
+</body>
+</html>

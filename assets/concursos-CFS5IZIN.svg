@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 215" aria-hidden="true"><defs>
+     <linearGradient id="ConcursosDiacapa" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#bdfff7"/><stop offset=".26" stop-color="#a1c0eb"/><stop offset=".315" stop-color="#e9fffc"/><stop offset=".415" stop-color="#d7fffa"/><stop offset=".43" stop-color="#a9d3ef"/><stop offset=".8" stop-color="#6f51d7"/><stop offset=".95" stop-color="#ab96e7"/><stop offset="1" stop-color="#6740d4"/></linearGradient>
+     <linearGradient id="ConcursosDiameio" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#6740d4"/><stop offset=".26" stop-color="#5d3ac0"/><stop offset=".315" stop-color="#cdc0f1"/><stop offset=".415" stop-color="#a28ae5"/><stop offset=".43" stop-color="#603cc6"/><stop offset=".8" stop-color="#4c309c"/><stop offset=".95" stop-color="#9b8cc5"/><stop offset="1" stop-color="#492e96"/></linearGradient>
+     <linearGradient id="ConcursosDiafundo" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#3ccabc"/><stop offset=".26" stop-color="#4097af"/><stop offset=".315" stop-color="#bfeee9"/><stop offset=".415" stop-color="#88dfd6"/><stop offset=".43" stop-color="#3fa6b3"/><stop offset=".8" stop-color="#483c99"/><stop offset=".95" stop-color="#9b8cc5"/><stop offset="1" stop-color="#492e96"/></linearGradient>
+     <linearGradient id="ConcursosDiatampo" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c3ffff"/><stop offset=".26" stop-color="#caefff"/><stop offset=".315" stop-color="#ebffff"/><stop offset=".415" stop-color="#daffff"/><stop offset=".43" stop-color="#c8f4ff"/><stop offset=".8" stop-color="#d5d4ff"/><stop offset=".95" stop-color="#e9e5ff"/><stop offset="1" stop-color="#d7d0ff"/></linearGradient>
+     <linearGradient id="ConcursosDialamina" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d7d0ff"/><stop offset=".26" stop-color="#c0bff9"/><stop offset=".315" stop-color="#f2efff"/><stop offset=".415" stop-color="#e7e2ff"/><stop offset=".43" stop-color="#c7c4fb"/><stop offset=".8" stop-color="#96a0ee"/><stop offset=".95" stop-color="#c2c8f5"/><stop offset="1" stop-color="#909bec"/></linearGradient>
+     <linearGradient id="ConcursosDiaestante" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d8fdff"/><stop offset=".26" stop-color="#cce2fa"/><stop offset=".315" stop-color="#f2feff"/><stop offset=".415" stop-color="#e7feff"/><stop offset=".43" stop-color="#d0eafc"/><stop offset=".8" stop-color="#b7b2f2"/><stop offset=".95" stop-color="#d6d1f7"/><stop offset="1" stop-color="#b4abf1"/></linearGradient>
+     <linearGradient id="ConcursosDialateral" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#cbccff"/><stop offset=".26" stop-color="#b6bdf7"/><stop offset=".315" stop-color="#eeeeff"/><stop offset=".415" stop-color="#dfe0ff"/><stop offset=".43" stop-color="#bcc1f9"/><stop offset=".8" stop-color="#90a2e9"/><stop offset=".95" stop-color="#bfcaf2"/><stop offset="1" stop-color="#8a9ee7"/></linearGradient>
+     <linearGradient id="ConcursosDiapagina" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#feffff"/><stop offset="1" stop-color="#bfb6ef"/></linearGradient>
+     <linearGradient id="ConcursosDiamiolo" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#bfb6ef"/><stop offset="1" stop-color="#feffff"/></linearGradient>
+     <linearGradient id="ConcursosDiadobra" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#492e96"/><stop offset=".26" stop-color="#4561a3"/><stop offset=".315" stop-color="#c3badc"/><stop offset=".415" stop-color="#9080bf"/><stop offset=".43" stop-color="#46529f"/><stop offset=".8" stop-color="#3dbcb9"/><stop offset=".95" stop-color="#94e2da"/><stop offset="1" stop-color="#3ccabc"/></linearGradient>
+     <linearGradient id="ConcursosDialapis" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffda9e"/><stop offset="1" stop-color="#e4a954"/></linearGradient>
+     <linearGradient id="ConcursosDiaclareira" x1="0" x2="1" y1="0" y2=".82">
+       <stop stop-color="#ffffff" stop-opacity=".39"/>
+       <stop offset=".5" stop-color="#ffffff" stop-opacity=".11"/>
+       <stop offset="1" stop-color="#fcf8ee" stop-opacity="0"/>
+     </linearGradient>
+     <linearGradient id="ConcursosDiarebaixo" x1="0" x2="0" y1="0" y2="1">
+       <stop stop-color="#5231bf" stop-opacity=".49"/>
+       <stop offset=".55" stop-color="#7861d4" stop-opacity=".12"/>
+       <stop offset="1" stop-color="#8472d8" stop-opacity="0"/>
+     </linearGradient>
+     <linearGradient id="ConcursosDiamiolo-luz" x1="0" x2="1" y1="0" y2=".09">
+       <stop stop-color="#ffffff" stop-opacity=".09"/>
+       <stop offset=".28" stop-color="#ffffff" stop-opacity=".81"/>
+       <stop offset=".42" stop-color="#ffffff" stop-opacity=".24"/>
+       <stop offset=".49" stop-color="#6740d4" stop-opacity=".08"/>
+       <stop offset=".57" stop-color="#ffffff" stop-opacity=".54"/>
+       <stop offset=".85" stop-color="#ffffff" stop-opacity=".75"/>
+       <stop offset="1" stop-color="#3ccabc" stop-opacity=".14"/>
+     </linearGradient>
+     <radialGradient id="ConcursosDialimite"><stop offset=".56" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+     <mask id="ConcursosDiavinheta"><ellipse cx="160" cy="125" rx="160" ry="124" fill="url(#ConcursosDialimite)"/></mask>
+     <filter id="ConcursosDiacurta" x="-60%" y="-60%" width="230%" height="230%"><feGaussianBlur stdDeviation="2.4"/></filter>
+     <filter id="ConcursosDiadifusa" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="ConcursosDiafoco" x="-80%" y="-80%" width="280%" height="280%" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.6"/></filter>
+    <filter color-interpolation-filters="sRGB" id="ConcursosDiapulso" x="-70%" y="-70%" width="240%" height="240%" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="3.1"/></filter>
+     <linearGradient id="ConcursosDiatecido" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f2f4ff"/><stop offset=".26" stop-color="#dcd8fc"/><stop offset=".315" stop-color="#fbfbff"/><stop offset=".415" stop-color="#f7f8ff"/><stop offset=".43" stop-color="#e3e1fd"/><stop offset=".8" stop-color="#b5a8f8"/><stop offset=".95" stop-color="#d3cbfb"/><stop offset="1" stop-color="#afa0f7"/></linearGradient>
+     <linearGradient id="ConcursosDiatecido2" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e2d6ff"/><stop offset=".26" stop-color="#c5baf2"/><stop offset=".315" stop-color="#f5f1ff"/><stop offset=".415" stop-color="#ede6ff"/><stop offset=".43" stop-color="#cec2f6"/><stop offset=".8" stop-color="#9389dc"/><stop offset=".95" stop-color="#bfbaea"/><stop offset="1" stop-color="#8b81d9"/></linearGradient>
+     <linearGradient id="ConcursosDiafolhagem" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#b5fbf0"/><stop offset=".26" stop-color="#8ddcdb"/><stop offset=".315" stop-color="#e7fefa"/><stop offset=".415" stop-color="#d2fdf6"/><stop offset=".43" stop-color="#99e6e1"/><stop offset=".8" stop-color="#46a6b5"/><stop offset=".95" stop-color="#93cad3"/><stop offset="1" stop-color="#3b9eaf"/></linearGradient>
+     <linearGradient id="ConcursosDiaceu" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#8675dc"/><stop offset="1" stop-color="#f5ceda"/></linearGradient>
+     <linearGradient id="ConcursosDiaagua" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#cbf1fa"/><stop offset="1" stop-color="#6490cc"/></linearGradient>
+     <linearGradient id="ConcursosDialumina" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#ffd288"/></linearGradient>
+     <clipPath id="ConcursosDiafoto"><rect x="9" y="9" width="178" height="126" rx="2"/></clipPath>
+  </defs><g transform="translate(38 2) scale(.825)"><g stroke="#4b396e" stroke-width=".8" opacity=".17" fill="none">
+     <circle cx="161" cy="127" r="117"/><circle cx="161" cy="127" r="94"/><path d="M12 127H304M161 5V250" stroke-dasharray="2 4"/>
+     </g>
+     <g transform="translate(-22 18) rotate(-13 170 115)">
+     <path d="M53 68Q132 39 176 93Q209 65 303 90L283 215Q221 194 163 218Q113 177 38 195Z" fill="#482e94" opacity=".26" filter="url(#ConcursosDiadifusa)"/>
+     <path d="M56 161Q119 154 164 203Q214 168 291 197L286 207Q211 181 166 214Q99 171 37 191Z" fill="#482e94" opacity=".18" filter="url(#ConcursosDiacurta)"/>
+     <path d="M47 51Q126 30 177 69Q228 40 306 79L288 205Q221 178 164 204Q109 165 32 182Z" fill="url(#ConcursosDiameio)" stroke="#492e96" stroke-width="2"/>
+     <path d="M47 47Q126 26 177 65Q228 36 306 75L288 201Q221 174 164 200Q109 161 32 178Z" fill="url(#ConcursosDiacapa)"/>
+     <path d="M54 50Q131 27 177 67Q219 41 300 76L282 193Q219 168 164 195Q110 153 40 171Z" fill="url(#ConcursosDiapagina)" stroke="#beaded" stroke-width=".63"/><path d="M54 48Q131 25 177 65Q219 39 300 74L282 191Q219 166 164 193Q110 151 40 169Z" fill="url(#ConcursosDiapagina)" stroke="#beaded" stroke-width=".63"/><path d="M54 46Q131 23 177 63Q219 37 300 72L282 189Q219 164 164 191Q110 149 40 167Z" fill="url(#ConcursosDiapagina)" stroke="#beaded" stroke-width=".63"/><path d="M54 44Q131 21 177 61Q219 35 300 70L282 187Q219 162 164 189Q110 147 40 165Z" fill="url(#ConcursosDiapagina)" stroke="#beaded" stroke-width=".63"/><path d="M54 42Q131 19 177 59Q219 33 300 68L282 185Q219 160 164 187Q110 145 40 163Z" fill="url(#ConcursosDiapagina)" stroke="#beaded" stroke-width=".63"/><path d="M54 40Q131 17 177 57Q219 31 300 66L282 183Q219 158 164 185Q110 143 40 161Z" fill="url(#ConcursosDiapagina)" stroke="#beaded" stroke-width=".63"/>
+     <path d="M57 35Q128 14 177 58L164 181Q113 140 41 156Z" fill="url(#ConcursosDiamiolo)"/>
+     <path d="M177 58Q214 20 294 62L279 179Q213 145 164 181Z" fill="url(#ConcursosDiapagina)"/>
+     <path d="M57 35Q128 14 177 58Q214 20 294 62L279 179Q213 145 164 181Q113 140 41 156Z" fill="url(#ConcursosDiamiolo-luz)" opacity=".74" stroke="#ffffff" stroke-width=".9"/>
+     <path d="M169 52L177 58L187 50L173 175L164 181L156 175Z" fill="#6740d4" opacity=".05"/>
+     <path d="M66 54Q109 44 145 61" stroke="#00b7b3" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+     <path d="M57 113Q91 105 132 118M199 102Q229 91 265 110" stroke="#ffd38d" stroke-width="9" fill="none"/>
+     <g fill="none" stroke="#8278b4" stroke-width="1.7" stroke-linecap="round">
+      <path d="M64 67q42 -10 88 12M195 66q32 -15 83 9"/><path d="M63 76q42 -10 88 12M194 75q32 -15 83 9"/><path d="M62 85q42 -10 88 12M193 84q32 -15 83 9"/><path d="M61 94q42 -10 88 12M192 93q32 -15 83 9"/><path d="M60 103q42 -10 88 12M191 102q32 -15 83 9"/><path d="M59 112q42 -10 88 12M190 111q32 -15 83 9"/><path d="M58 121q42 -10 88 12M189 120q32 -15 83 9"/><path d="M57 130q42 -10 88 12M188 129q32 -15 83 9"/><path d="M56 139q42 -10 88 12M187 138q32 -15 83 9"/>
+     </g>
+     <path d="M210 162Q218 159 230 161L225 210L216 200L204 209Z" fill="url(#ConcursosDiafundo)"/>
+     <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#8643ff"><path d="M47 48Q126 26 177 65Q228 36 306 75L288 201Q221 174 164 200Q109 161 32 178Z" stroke-width="9" opacity=".30" filter="url(#ConcursosDiapulso)"/><path d="M47 48Q126 26 177 65Q228 36 306 75L288 201Q221 174 164 200Q109 161 32 178Z" stroke-width="4.8" opacity=".56" filter="url(#ConcursosDiafoco)"/><path d="M47 48Q126 26 177 65Q228 36 306 75L288 201Q221 174 164 200Q109 161 32 178Z" stroke-width="3.48"/><path d="M47 48Q126 26 177 65Q228 36 306 75L288 201Q221 174 164 200Q109 161 32 178Z" stroke="#b992ff" stroke-width="2.04"/><path d="M47 48Q126 26 177 65Q228 36 306 75L288 201Q221 174 164 200Q109 161 32 178Z" stroke="#ffffff" stroke-width="1.14"/></g>
+     <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#00b7b3"><path d="M57 35Q128 14 177 58Q214 20 294 62L279 179Q213 145 164 181Q113 140 41 156ZM177 58L164 181" stroke-width="8.775" opacity=".30" filter="url(#ConcursosDiapulso)"/><path d="M57 35Q128 14 177 58Q214 20 294 62L279 179Q213 145 164 181Q113 140 41 156ZM177 58L164 181" stroke-width="4.68" opacity=".56" filter="url(#ConcursosDiafoco)"/><path d="M57 35Q128 14 177 58Q214 20 294 62L279 179Q213 145 164 181Q113 140 41 156ZM177 58L164 181" stroke-width="3.393"/><path d="M57 35Q128 14 177 58Q214 20 294 62L279 179Q213 145 164 181Q113 140 41 156ZM177 58L164 181" stroke="#6bd5d3" stroke-width="1.9889999999999999"/><path d="M57 35Q128 14 177 58Q214 20 294 62L279 179Q213 145 164 181Q113 140 41 156ZM177 58L164 181" stroke="#ffffff" stroke-width="1.1115"/></g>
+     <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#8643ff"><path d="M210 162L204 209L216 200L225 210L230 161" stroke-width="7.425" opacity=".30" filter="url(#ConcursosDiapulso)"/><path d="M210 162L204 209L216 200L225 210L230 161" stroke-width="3.9599999999999995" opacity=".56" filter="url(#ConcursosDiafoco)"/><path d="M210 162L204 209L216 200L225 210L230 161" stroke-width="2.871"/><path d="M210 162L204 209L216 200L225 210L230 161" stroke="#b992ff" stroke-width="1.6829999999999998"/><path d="M210 162L204 209L216 200L225 210L230 161" stroke="#ffffff" stroke-width="0.9404999999999999"/></g>
+     <g transform="translate(164 181)"><circle fill="#00b7b3" r="10" opacity=".4" filter="url(#ConcursosDiadifusa)"/><circle fill="#ffffff" r="3.8" filter="url(#ConcursosDiafoco)"/><circle fill="#ffffff" r="1.7"/><path d="M-5 0h10M0 -5V5" stroke="#ffffff" stroke-width=".7"/></g><g transform="translate(57 35)"><circle fill="#00b7b3" r="9" opacity=".4" filter="url(#ConcursosDiadifusa)"/><circle fill="#ffffff" r="3.8" filter="url(#ConcursosDiafoco)"/><circle fill="#ffffff" r="1.7"/><path d="M-5 0h10M0 -5V5" stroke="#ffffff" stroke-width=".7"/></g><g transform="translate(288 201)"><circle fill="#8643ff" r="9" opacity=".4" filter="url(#ConcursosDiadifusa)"/><circle fill="#ffffff" r="3.8" filter="url(#ConcursosDiafoco)"/><circle fill="#ffffff" r="1.7"/><path d="M-5 0h10M0 -5V5" stroke="#ffffff" stroke-width=".7"/></g>
+     <g transform="translate(278 16) rotate(36)">
+       <path d="M-1 15H14V134L5 156L-1 134Z" fill="#482e94" opacity=".21" filter="url(#ConcursosDiacurta)"/>
+       <rect x="-7" y="-4" width="14" height="22" rx="5" fill="#6740d4"/>
+       <path d="M-7 16H7V131L0 151L-7 131Z" fill="#e2b78c"/>
+       <path d="M-7 16H7V131L3 128L-1 131L-4 129L-7 131Z" fill="url(#ConcursosDialapis)"/>
+       <path d="M3 16H7V131L3 128Z" fill="#c79357"/>
+       <path d="M-4 16H-1V131L-4 129Z" fill="#ffdda7"/>
+       <path d="M-3 143L0 151L3 143Z" fill="#492e96"/>
+       <path d="M-7 7H7V16H-7Z" fill="url(#ConcursosDiapagina)"/>
+       <path d="M-6 9H7M-6 14H7" stroke="#ffffff" stroke-width=".85"/>
+     <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#ff9919"><path d="M-7 7V131L0 151L7 131V7Q7 -4 0 -4Q-7 -4 -7 7Z" stroke-width="6.075" opacity=".30" filter="url(#ConcursosDiapulso)"/><path d="M-7 7V131L0 151L7 131V7Q7 -4 0 -4Q-7 -4 -7 7Z" stroke-width="3.24" opacity=".56" filter="url(#ConcursosDiafoco)"/><path d="M-7 7V131L0 151L7 131V7Q7 -4 0 -4Q-7 -4 -7 7Z" stroke-width="2.349"/><path d="M-7 7V131L0 151L7 131V7Q7 -4 0 -4Q-7 -4 -7 7Z" stroke="#ffc47a" stroke-width="1.3770000000000002"/><path d="M-7 7V131L0 151L7 131V7Q7 -4 0 -4Q-7 -4 -7 7Z" stroke="#ffffff" stroke-width="0.7695"/></g>
+     <g transform="translate(0 150)"><circle fill="#ff9919" r="7" opacity=".4" filter="url(#ConcursosDiadifusa)"/><circle fill="#ffffff" r="3.8" filter="url(#ConcursosDiafoco)"/><circle fill="#ffffff" r="1.7"/><path d="M-5 0h10M0 -5V5" stroke="#ffffff" stroke-width=".7"/></g>
+     </g></g></g></svg>

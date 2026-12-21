@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Os padrões · Ajuda do Nimbo</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="description" content="As medidas de sempre e as contas de vão do projetista." />
+  <style>
+  @font-face { font-family: 'Inter'; src: url('/conheca/inter.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+  :root { --chao: #f6f7fc; --papel: #ffffff; --tinta: #242239; --tinta-2: #49465d; --linha: #e2e1ef; --acao: #6846b0; }
+  @media (prefers-color-scheme: dark) { :root { --chao: #181923; --papel: #222430; --tinta: #f2f0f6; --tinta-2: #b4b3c5; --linha: #343644; --acao: #cab8e8; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--chao); color: var(--tinta); font: 17px/1.65 'Inter', system-ui, sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 20px 80px; }
+  .topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 32px; }
+  .topo a { color: var(--tinta-2); text-decoration: none; font-size: 15px; }
+  .topo a:hover { color: var(--acao); }
+  .marca { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+  .marca img { display: block; }
+  h1 { font-size: clamp(30px, 6vw, 40px); line-height: 1.12; letter-spacing: -.03em; margin: 0 0 16px; }
+  h2 { font-size: 22px; letter-spacing: -.015em; margin: 36px 0 8px; }
+  li + li { margin-top: 6px; }
+  a { color: var(--acao); }
+  kbd { font: 600 .85em/1.4 ui-monospace, monospace; background: var(--papel); border: 1px solid var(--linha); border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; background: var(--papel); border: 1px solid var(--linha); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+  th { font-size: 14px; color: var(--tinta-2); }
+  .busca { width: 100%; height: 48px; padding: 0 16px; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); color: var(--tinta); font: inherit; }
+  .lista { display: grid; gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .lista a { display: block; padding: 16px 20px; border: 1px solid var(--linha); border-radius: 14px; background: var(--papel); color: var(--tinta); text-decoration: none; }
+  .lista a:hover { border-color: var(--acao); }
+  .lista b { display: block; font-size: 18px; }
+  .lista span { color: var(--tinta-2); font-size: 15px; }
+  figure { margin: 24px 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
+  figure.celular img { max-width: 320px; margin: 0 auto; border-radius: 24px; }
+  figcaption { margin-top: 8px; color: var(--tinta-2); font-size: 15px; text-align: center; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--tinta-2); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="topo">
+    <a class="marca" href="/ajuda/" aria-label="Ajuda do Nimbo">
+      <picture>
+        <source srcset="/conheca/nimbo-escuro.svg" media="(prefers-color-scheme: dark)" />
+        <img src="/conheca/nimbo.svg" alt="Nimbo" width="106" height="28" />
+      </picture>
+      Ajuda
+    </a>
+    <a href="/conheca/">Conhecer o app</a>
+  </div>
+  <h1>Os padrões</h1>
+<p>Os padrões guardam as medidas que você usa sempre, para consultar e aplicar no projeto. Os valores são os seus e nunca mudam sozinhos.</p>
+<figure><picture><source srcset="/ajuda/imagens/padroes-escuro.webp" media="(prefers-color-scheme: dark)" /><img src="/ajuda/imagens/padroes-claro.webp" alt="Os padrões: as alturas, os vãos internos, as folgas e as contas de vão" width="1280" height="800" loading="lazy" decoding="async" /></picture><figcaption>Os padrões: as alturas, os vãos internos, as folgas e as contas de vão</figcaption></figure>
+<h2>As medidas</h2>
+<p>Exemplos: o armário de cozinha a <strong>150 mm do chão</strong>, o armário superior a <strong>1.500 mm do chão</strong>, a pingadeira de <strong>20 mm</strong>. Edite, organize por ambiente e aceite as sugestões que fizerem sentido para você.</p>
+<h2>As contas de vão</h2>
+<ul><li><strong>Gaveteiro com cava</strong>: diga o vão e quantas gavetas; o app dá o vão de cada gaveta entre as peças do meio, com a de baixo 10 mm menor para as frentes ficarem iguais (650 mm e três gavetas: 187 · 187 · 176). As folgas da frente (3 mm embaixo, 30 em cima, na cava, e 3 nas laterais) ficam guardadas nos seus números da cava.</li><li><strong>Ripado</strong>: diga o vão, a largura da ripa e o vão desejado entre ripas; o app procura combinações com vãos inteiros (por exemplo, 10 ripas com vãos de 15 mm ou 12 com vãos de 14 mm) e as opções de começar e terminar com ripa ou com vão.</li></ul>
+<p>As contas de vão ficam em abas (Gaveteiro, Ripado, Divisão de armários, Ambiente), uma por vez; a página abre na última que você usou.</p>
+<ul><li><strong>Divisão de armários</strong>: escolha o tipo pela figura (entre paredes, parede de um lado, solto no ambiente, em L ou em U), diga a largura total e confira o que há em cada ponta: parede (30 mm de vão e 18 de tamponamento), sem parede, quando o armário acaba no meio do ambiente (18 de tamponamento; a medida vai até a face de fora dele), ou canto (diga a profundidade do armário da outra parede; a primeira porta começa depois dela, mais os 18 da porta de lá e 3 de folga). O armário de canto é um só, em L: do lado da parede tem o fundo de 6, a 24 mm dela, e não lateral; por dentro ele começa a 30. Na quina, diga se a porta desta parede passa por dentro (começa 18 + 3 depois da porta de lá) ou cobre a quina (começa na profundidade); na outra parede, escolha o contrário, e as portas abrem sem bater. A porta fica sempre a 3 mm do tamponamento e de outra porta. O app mostra quantas portas cabem entre 300 e 600 mm, sugere a mais perto de 450 e como agrupar as portas em armários, e dá, de cada armário, a largura por fora, o vão interno e as portas, todas do mesmo tamanho. Para agrupar de outro jeito, clique na planta entre duas portas: a 1ª vez põe uma divisória (o mesmo armário, dois vãos), a 2ª troca por duas laterais (dois armários) e a 3ª tira; ou escreva as portas de cada armário, com vírgula entre armários e + para a divisória, como &quot;2+2, 1&quot;. O resultado vem numa tabela (por fora, vão entre laterais e portas de cada armário) com as peças somadas, e <strong>Copiar a lista</strong> leva tudo em texto, para mandar para a fábrica. Os armários com as mesmas portas saem do mesmo tamanho. Embaixo, a planta vista de cima, com o número de cada armário e a cota de onde cada um começa, a vista de frente (diga a altura das portas para ela sair em escala), a legenda das cores e o detalhe de cada ponta, cotado em sequência: o vão, o tamponamento e a folga. A tela abre com a última medida que você usou neste computador.</li><li><strong>Ambiente</strong>: até três paredes calculadas juntas (uma parede, em L ou em U), em três passos. Em <strong>O ambiente</strong>, diga a largura de cada parede, a profundidade dos armários nela e o que há nas pontas; o canto sai sozinho da parede vizinha, e você escolhe só qual porta cobre a quina. Escolha a forma pela figura (no L, com o canto à esquerda ou à direita); a planta fica logo embaixo e muda enquanto você digita, com a cota de montagem de cada parede. Porta, janela ou geladeira entram como <strong>trecho sem armário</strong>: use os atalhos (Porta 800, Geladeira 700, Janela 1.000) e acerte onde começa e a largura; nas bordas, tamponamento ou parede. Em <strong>As portas</strong>, escolha cada trecho (no botão ou clicando na planta) e as portas dele, como na divisão de armários; ao trocar, o quadro <strong>O que mudou</strong> mostra o antes e o depois, com <strong>Desfazer</strong> (volta uma troca por vez). Em <strong>O resultado</strong>, a planta do ambiente, a lista somada (o armário em L conta uma vez) e a vista de frente de cada parede inteira (diga a altura das portas para ela sair em escala). No resultado, cada parede tem a sua tabela (por fora, vãos e portas de cada armário); passe o mouse numa linha e o armário acende na planta. O Ambiente usa os seus números da Divisão de armários e diz quais são. O último ambiente, e o passo em que você parou, ficam lembrados neste computador.</li></ul>
+<h2>O interior dos armários</h2>
+<p>No Ambiente, o quarto passo, <strong>O interior</strong>, mostra cada parede vista por dentro, sem as portas, com a altura de cada parte.</p>
+<ul><li>Do chão para cima, com os seus números: o rodapé (82), a base (a chapa, 18), o vão até a prateleira do maleiro (1.900), a prateleira, o maleiro e o tampo.</li><li>Em cada vão de cada armário, escolha o que vai dentro: <strong>Cabideiro longo</strong> (o vão inteiro), <strong>Calças</strong> (930), <strong>4 gavetas</strong> (782) ou <strong>7 sapateiras</strong> (1.410). O módulo fica embaixo, com uma prateleira de 18 por cima, e o vão de cima é o que sobra: com calças, 952.</li><li>Escolha nos campos embaixo do desenho, ou clique no vão para passar ao próximo. <strong>Pôr em todos os vãos</strong> escolhe o mesmo para todos.</li><li>Diga a <strong>altura do armário</strong>, do chão ao topo, e o app calcula o maleiro: com 2.600, 564. Sem ela, o maleiro fica tracejado.</li><li>O que não fecha aparece escrito, em mm: o módulo que não cabe nos 1.900, ou a altura que não deixa maleiro.</li><li>Os números ficam em <strong>Os seus números do interior</strong>, na Divisão de armários, para trocar e guardar como seus. O interior de cada vão fica guardado com o ambiente, também no arquivo do projeto.</li></ul>
+<h2>Os armários no projeto</h2>
+<p>O Ambiente também abre pela página do projeto, ligado a ele. Nos espaços com Projeto 3D (como a Marcenaria), a página do projeto tem o bloco <strong>Armários</strong>: os ambientes já guardados no projeto (clique para reabrir e ajustar) e <strong>Novo ambiente</strong>.</p>
+<ul><li>Aberto pelo projeto, o Ambiente ocupa a tela, com o cliente e o projeto no alto. Diga o <strong>Ambiente</strong> (cozinha, closet…): é o nome que vai no arquivo.</li><li><strong>Guardar no projeto</strong> grava um arquivo em Projeto 3D, como <kbd>3D_cozinha_armarios_2026-11-14.md</kbd>. Ele aparece em Arquivos, vai para o Drive como os outros e abre em qualquer editor de texto: o cliente, o projeto, a data e a lista. Guardar de novo o mesmo ambiente faz uma versão nova, e o bloco mostra a atual. <kbd>Ctrl+Z</kbd> desfaz.</li><li><strong>Imprimir</strong> abre o Imprimir do Windows, onde dá para imprimir ou <strong>Salvar como PDF</strong>. A folha tem o cliente, o projeto, o ambiente e a data no alto, a planta, a frente cotada de cada parede e a lista, nas cores do papel.</li><li>O ambiente aberto pelo projeto não troca o último ambiente lembrado aqui nos Padrões.</li></ul>
+  <p><a href="/ajuda/">← Todas as páginas da ajuda</a></p>
+  <footer>Não achou? No app, menu da conta → <b>Preciso de ajuda</b>.</footer>
+</main>
+</body>
+</html>

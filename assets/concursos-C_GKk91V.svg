@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 215" aria-hidden="true"><defs>
+     <linearGradient id="ConcursosCcapa" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#b5e6e6"/><stop offset="1" stop-color="#6547a5"/></linearGradient>
+     <linearGradient id="ConcursosCmeio" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#6547a5"/><stop offset="1" stop-color="#483374"/></linearGradient>
+     <linearGradient id="ConcursosCfundo" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#5caea9"/><stop offset="1" stop-color="#483374"/></linearGradient>
+     <linearGradient id="ConcursosCtampo" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fce2c2"/><stop offset="1" stop-color="#efc18d"/></linearGradient>
+     <linearGradient id="ConcursosClamina" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#efc18d"/><stop offset="1" stop-color="#bd8252"/></linearGradient>
+     <linearGradient id="ConcursosCestante" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#715342"/><stop offset="1" stop-color="#ae815f"/></linearGradient>
+     <linearGradient id="ConcursosClateral" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#a26845"/><stop offset="1" stop-color="#75422b"/></linearGradient>
+     <linearGradient id="ConcursosCpagina" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fffdfc"/><stop offset="1" stop-color="#d5cded"/></linearGradient>
+     <linearGradient id="ConcursosCmiolo" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d5cded"/><stop offset="1" stop-color="#fffdfc"/></linearGradient>
+     <linearGradient id="ConcursosCdobra" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#483374"/><stop offset="1" stop-color="#5caea9"/></linearGradient>
+     <linearGradient id="ConcursosClapis" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f7daaf"/><stop offset="1" stop-color="#d7a96b"/></linearGradient>
+     <linearGradient id="ConcursosCclareira" x1="0" x2="1" y1="0" y2=".82">
+       <stop stop-color="#fff5ce" stop-opacity=".39"/>
+       <stop offset=".5" stop-color="#fff4d0" stop-opacity=".11"/>
+       <stop offset="1" stop-color="#fcf8ee" stop-opacity="0"/>
+     </linearGradient>
+     <linearGradient id="ConcursosCrebaixo" x1="0" x2="0" y1="0" y2="1">
+       <stop stop-color="#391d10" stop-opacity=".49"/>
+       <stop offset=".55" stop-color="#482916" stop-opacity=".12"/>
+       <stop offset="1" stop-color="#603e33" stop-opacity="0"/>
+     </linearGradient>
+     <linearGradient id="ConcursosCmiolo-luz" x1="0" x2="1" y1="0" y2=".09">
+       <stop stop-color="#ffffff" stop-opacity=".09"/>
+       <stop offset=".28" stop-color="#ffffff" stop-opacity=".81"/>
+       <stop offset=".42" stop-color="#ffffff" stop-opacity=".24"/>
+       <stop offset=".49" stop-color="#6547a5" stop-opacity=".08"/>
+       <stop offset=".57" stop-color="#ffffff" stop-opacity=".54"/>
+       <stop offset=".85" stop-color="#ffffff" stop-opacity=".75"/>
+       <stop offset="1" stop-color="#5caea9" stop-opacity=".14"/>
+     </linearGradient>
+     <radialGradient id="ConcursosClimite"><stop offset=".56" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+     <mask id="ConcursosCvinheta"><ellipse cx="160" cy="125" rx="160" ry="124" fill="url(#ConcursosClimite)"/></mask>
+     <filter id="ConcursosCcurta" x="-60%" y="-60%" width="230%" height="230%"><feGaussianBlur stdDeviation="2.4"/></filter>
+     <filter id="ConcursosCdifusa" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="ConcursosCpulso" x="-70%" y="-70%" width="240%" height="240%" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="3.1"/></filter>
+     <linearGradient id="ConcursosCtecido" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ebdeff"/><stop offset="1" stop-color="#8063be"/></linearGradient>
+     <linearGradient id="ConcursosCtecido2" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ab93d6"/><stop offset="1" stop-color="#695899"/></linearGradient>
+     <linearGradient id="ConcursosCfolhagem" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#96d2b4"/><stop offset="1" stop-color="#2e786e"/></linearGradient>
+     <linearGradient id="ConcursosCceu" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ab9adf"/><stop offset="1" stop-color="#ffe1bc"/></linearGradient>
+     <linearGradient id="ConcursosCagua" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#a8dad7"/><stop offset="1" stop-color="#3d8d98"/></linearGradient>
+     <linearGradient id="ConcursosClumina" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fffced"/><stop offset="1" stop-color="#ecc384"/></linearGradient>
+     <clipPath id="ConcursosCfoto"><rect x="9" y="9" width="178" height="126" rx="2"/></clipPath>
+  </defs><g transform="translate(38 2) scale(.825)"><g stroke="#50416f" stroke-width=".8" opacity=".17" fill="none">
+     <circle cx="161" cy="127" r="117"/><circle cx="161" cy="127" r="94"/><path d="M12 127H304M161 5V250" stroke-dasharray="2 4"/>
+     </g>
+     <g transform="translate(-22 18) rotate(-13 170 115)">
+     <path d="M53 68Q132 39 176 93Q209 65 303 90L283 215Q221 194 163 218Q113 177 38 195Z" fill="#473272" opacity=".26" filter="url(#ConcursosCdifusa)"/>
+     <path d="M56 161Q119 154 164 203Q214 168 291 197L286 207Q211 181 166 214Q99 171 37 191Z" fill="#473272" opacity=".18" filter="url(#ConcursosCcurta)"/>
+     <path d="M47 51Q126 30 177 69Q228 40 306 79L288 205Q221 178 164 204Q109 165 32 182Z" fill="url(#ConcursosCmeio)" stroke="#483374" stroke-width="2"/>
+     <path d="M47 47Q126 26 177 65Q228 36 306 75L288 201Q221 174 164 200Q109 161 32 178Z" fill="url(#ConcursosCcapa)"/>
+     <path d="M54 50Q131 27 177 67Q219 41 300 76L282 193Q219 168 164 195Q110 153 40 171Z" fill="url(#ConcursosCpagina)" stroke="#bdb0d8" stroke-width=".63"/><path d="M54 48Q131 25 177 65Q219 39 300 74L282 191Q219 166 164 193Q110 151 40 169Z" fill="url(#ConcursosCpagina)" stroke="#bdb0d8" stroke-width=".63"/><path d="M54 46Q131 23 177 63Q219 37 300 72L282 189Q219 164 164 191Q110 149 40 167Z" fill="url(#ConcursosCpagina)" stroke="#bdb0d8" stroke-width=".63"/><path d="M54 44Q131 21 177 61Q219 35 300 70L282 187Q219 162 164 189Q110 147 40 165Z" fill="url(#ConcursosCpagina)" stroke="#bdb0d8" stroke-width=".63"/><path d="M54 42Q131 19 177 59Q219 33 300 68L282 185Q219 160 164 187Q110 145 40 163Z" fill="url(#ConcursosCpagina)" stroke="#bdb0d8" stroke-width=".63"/><path d="M54 40Q131 17 177 57Q219 31 300 66L282 183Q219 158 164 185Q110 143 40 161Z" fill="url(#ConcursosCpagina)" stroke="#bdb0d8" stroke-width=".63"/>
+     <path d="M57 35Q128 14 177 58L164 181Q113 140 41 156Z" fill="url(#ConcursosCmiolo)"/>
+     <path d="M177 58Q214 20 294 62L279 179Q213 145 164 181Z" fill="url(#ConcursosCpagina)"/>
+     <path d="M57 35Q128 14 177 58Q214 20 294 62L279 179Q213 145 164 181Q113 140 41 156Z" fill="url(#ConcursosCmiolo-luz)" opacity="1" stroke="#ffffff" stroke-width=".9"/>
+     <path d="M169 52L177 58L187 50L173 175L164 181L156 175Z" fill="#6547a5" opacity=".05"/>
+     <path d="M66 54Q109 44 145 61" stroke="#6547a5" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+     <path d="M57 113Q91 105 132 118M199 102Q229 91 265 110" stroke="#f5d3a1" stroke-width="9" fill="none"/>
+     <g fill="none" stroke="#7b7399" stroke-width="1.7" stroke-linecap="round">
+      <path d="M64 67q42 -10 88 12M195 66q32 -15 83 9"/><path d="M63 76q42 -10 88 12M194 75q32 -15 83 9"/><path d="M62 85q42 -10 88 12M193 84q32 -15 83 9"/><path d="M61 94q42 -10 88 12M192 93q32 -15 83 9"/><path d="M60 103q42 -10 88 12M191 102q32 -15 83 9"/><path d="M59 112q42 -10 88 12M190 111q32 -15 83 9"/><path d="M58 121q42 -10 88 12M189 120q32 -15 83 9"/><path d="M57 130q42 -10 88 12M188 129q32 -15 83 9"/><path d="M56 139q42 -10 88 12M187 138q32 -15 83 9"/>
+     </g>
+     <path d="M210 162Q218 159 230 161L225 210L216 200L204 209Z" fill="url(#ConcursosCfundo)"/>
+
+
+
+
+     <g transform="translate(278 16) rotate(36)">
+       <path d="M-1 15H14V134L5 156L-1 134Z" fill="#473272" opacity=".21" filter="url(#ConcursosCcurta)"/>
+       <rect x="-7" y="-4" width="14" height="22" rx="5" fill="#6547a5"/>
+       <path d="M-7 16H7V131L0 151L-7 131Z" fill="#e2b78c"/>
+       <path d="M-7 16H7V131L3 128L-1 131L-4 129L-7 131Z" fill="url(#ConcursosClapis)"/>
+       <path d="M3 16H7V131L3 128Z" fill="#bc9366"/>
+       <path d="M-4 16H-1V131L-4 129Z" fill="#f7ddb6"/>
+       <path d="M-3 143L0 151L3 143Z" fill="#483374"/>
+       <path d="M-7 7H7V16H-7Z" fill="url(#ConcursosCpagina)"/>
+       <path d="M-6 9H7M-6 14H7" stroke="#ffffff" stroke-width=".85"/>
+
+
+     </g></g></g></svg>

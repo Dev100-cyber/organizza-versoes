@@ -1,0 +1,1 @@
+const e="/assets/icone-CGmlg-wa.png",c="/assets/icone-TJuY-svT.png",s="/assets/icone-BtxiEm1H.png",t="/assets/icone-BZDMwacL.png",a={"duo-claro":e,"duo-escuro":c,"neon-claro":s,"neon-escuro":t};function r(n){if(document.documentElement.dataset.aparencia!==n)return;const o=document.querySelector('link[rel="icon"]');o&&(o.href=a[n])}export{r as iconeDaJanela};

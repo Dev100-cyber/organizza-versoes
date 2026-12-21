@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Os atalhos · Ajuda do Nimbo</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="description" content="Todas as teclas, tela por tela." />
+  <style>
+  @font-face { font-family: 'Inter'; src: url('/conheca/inter.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+  :root { --chao: #f6f7fc; --papel: #ffffff; --tinta: #242239; --tinta-2: #49465d; --linha: #e2e1ef; --acao: #6846b0; }
+  @media (prefers-color-scheme: dark) { :root { --chao: #181923; --papel: #222430; --tinta: #f2f0f6; --tinta-2: #b4b3c5; --linha: #343644; --acao: #cab8e8; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--chao); color: var(--tinta); font: 17px/1.65 'Inter', system-ui, sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 20px 80px; }
+  .topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 32px; }
+  .topo a { color: var(--tinta-2); text-decoration: none; font-size: 15px; }
+  .topo a:hover { color: var(--acao); }
+  .marca { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+  .marca img { display: block; }
+  h1 { font-size: clamp(30px, 6vw, 40px); line-height: 1.12; letter-spacing: -.03em; margin: 0 0 16px; }
+  h2 { font-size: 22px; letter-spacing: -.015em; margin: 36px 0 8px; }
+  li + li { margin-top: 6px; }
+  a { color: var(--acao); }
+  kbd { font: 600 .85em/1.4 ui-monospace, monospace; background: var(--papel); border: 1px solid var(--linha); border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; background: var(--papel); border: 1px solid var(--linha); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+  th { font-size: 14px; color: var(--tinta-2); }
+  .busca { width: 100%; height: 48px; padding: 0 16px; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); color: var(--tinta); font: inherit; }
+  .lista { display: grid; gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .lista a { display: block; padding: 16px 20px; border: 1px solid var(--linha); border-radius: 14px; background: var(--papel); color: var(--tinta); text-decoration: none; }
+  .lista a:hover { border-color: var(--acao); }
+  .lista b { display: block; font-size: 18px; }
+  .lista span { color: var(--tinta-2); font-size: 15px; }
+  figure { margin: 24px 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
+  figure.celular img { max-width: 320px; margin: 0 auto; border-radius: 24px; }
+  figcaption { margin-top: 8px; color: var(--tinta-2); font-size: 15px; text-align: center; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--tinta-2); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="topo">
+    <a class="marca" href="/ajuda/" aria-label="Ajuda do Nimbo">
+      <picture>
+        <source srcset="/conheca/nimbo-escuro.svg" media="(prefers-color-scheme: dark)" />
+        <img src="/conheca/nimbo.svg" alt="Nimbo" width="106" height="28" />
+      </picture>
+      Ajuda
+    </a>
+    <a href="/conheca/">Conhecer o app</a>
+  </div>
+  <h1>Os atalhos</h1>
+<p>O app inteiro anda pelo teclado. No app, <kbd>?</kbd> abre esta mesma lista, e <kbd>Esc</kbd> a fecha.</p>
+<h2>Em qualquer tela</h2>
+<table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>Ctrl+K</kbd></td><td>Buscar e dar comandos</td></tr><tr><td><kbd>Ctrl+Tab</kbd></td><td>Voltar ao espaço usado antes (as abas lembram onde você estava)</td></tr><tr><td><kbd>N</kbd></td><td>Anotar uma tarefa (&quot;ligar para a Ana sexta&quot;)</td></tr><tr><td><kbd>Ctrl+Z</kbd></td><td>Desfazer a última ação</td></tr><tr><td><kbd>?</kbd></td><td>Esta lista de atalhos</td></tr><tr><td><kbd>Esc</kbd></td><td>Fechar o que estiver aberto por cima</td></tr><tr><td><kbd>F2</kbd></td><td>Renomear o que está em foco: o projeto, o cliente, a nota ou o arquivo</td></tr><tr><td><kbd>Alt+←</kbd> ou <kbd>Alt+→</kbd></td><td>Voltar ao lugar de antes e avançar de novo, com a rolagem de onde estava (os botões do mouse também)</td></tr><tr><td><kbd>Ctrl+F</kbd> ou <kbd>/</kbd></td><td>Ir para a busca da página (sem busca, Ctrl+F abre a busca geral)</td></tr><tr><td><kbd>Esc</kbd></td><td>Numa busca escrita, limpar a busca</td></tr><tr><td><kbd>Ctrl++</kbd> ou <kbd>Ctrl+−</kbd> ou <kbd>Ctrl+0</kbd></td><td>Aumentar, diminuir ou voltar o tamanho da letra (no app)</td></tr><tr><td><kbd>Ctrl+Shift+W</kbd></td><td>Abrir o painel ao lado do WhatsApp, para arrastar a foto da conversa direto para o cliente (no app)</td></tr></tbody></table>
+<h2>Espaço Concursos</h2>
+<p>Durante uma prova, <kbd>N</kbd> marca “Não sei responder”. Fora da prova, abre a anotação de tarefas. As telas de estudo têm atalhos próprios. Os comandos do quadro e da Esteira se aplicam aos espaços que oferecem essas telas.</p>
+<table><thead><tr><th>Onde</th><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td>Geral</td><td><kbd>N</kbd></td><td>Anotar uma tarefa fora da prova</td></tr><tr><td>Questões</td><td><kbd>A–E</kbd> ou <kbd>1–5</kbd></td><td>Escolher uma alternativa</td></tr><tr><td>Questões</td><td><kbd>S</kbd>, <kbd>D</kbd> ou <kbd>C</kbd></td><td>Confirmar com “Sabia”, “Em dúvida” ou “Chutei”</td></tr><tr><td>Questões</td><td><kbd>Enter</kbd></td><td>Depois da correção, avançar para a próxima questão</td></tr><tr><td>Simulados</td><td><kbd>A–E</kbd> ou <kbd>1–5</kbd></td><td>Marcar ou desmarcar uma alternativa</td></tr><tr><td>Simulados</td><td><kbd>N</kbd></td><td>Marcar “Não sei responder”</td></tr><tr><td>Simulados</td><td><kbd>←</kbd> ou <kbd>→</kbd></td><td>Voltar ou avançar uma questão</td></tr><tr><td>Simulados</td><td><kbd>Espaço</kbd></td><td>Marcar para rever quando o foco está fora dos botões</td></tr><tr><td>Plano</td><td><kbd>Enter</kbd></td><td>Confirmar a duração no campo de horas</td></tr><tr><td>Plano</td><td><kbd>Esc</kbd></td><td>Cancelar a edição das horas</td></tr><tr><td>Lista do acervo</td><td><kbd>Alt+Enter</kbd></td><td>Abrir os detalhes do item em foco</td></tr><tr><td>Lista do acervo</td><td><kbd>Espaço</kbd></td><td>Selecionar o item em foco</td></tr><tr><td>Lista do acervo</td><td><kbd>Shift+clique</kbd></td><td>Marcar um intervalo</td></tr></tbody></table>
+<h2>Hoje</h2>
+<table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>J</kbd> ou <kbd>K</kbd></td><td>Andar entre as linhas do dia</td></tr><tr><td><kbd>X</kbd></td><td>Concluir a linha: a tarefa, o compromisso, o lembrete</td></tr><tr><td><kbd>A</kbd></td><td>Adiar</td></tr><tr><td><kbd>T</kbd></td><td>Trabalhar nisto: o projeto vai para as mãos</td></tr><tr><td><kbd>F</kbd></td><td>Fixar no &quot;Comece por&quot;</td></tr><tr><td><kbd>P</kbd></td><td>Parei aqui: onde você parou no projeto em mãos</td></tr><tr><td><kbd>Enter</kbd></td><td>Abrir o que a linha é: a tarefa, a nota, o projeto</td></tr></tbody></table>
+<h2>Esteira (no Hoje)</h2>
+<table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>J</kbd> ou <kbd>K</kbd></td><td>Andar entre os projetos da fila (as setas também)</td></tr><tr><td><kbd>Alt+↑</kbd> ou <kbd>Alt+↓</kbd></td><td>Subir ou descer um projeto na fila</td></tr><tr><td><kbd>X</kbd></td><td>Concluir a próxima ação do projeto</td></tr><tr><td><kbd>E</kbd></td><td>Escrever uma ação para o projeto</td></tr><tr><td><kbd>F</kbd></td><td>Pôr em foco</td></tr><tr><td><kbd>P</kbd></td><td>Pôr em espera</td></tr><tr><td><kbd>T</kbd></td><td>Trabalhar nisto</td></tr><tr><td><kbd>Enter</kbd></td><td>Abrir a página do projeto</td></tr></tbody></table>
+<h2>Projetos</h2>
+<table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>/</kbd></td><td>Ir para o filtro</td></tr><tr><td><kbd>←</kbd> ou <kbd>→</kbd> ou <kbd>↑</kbd> ou <kbd>↓</kbd></td><td>Andar entre os cards do quadro</td></tr><tr><td><kbd>Ctrl+←</kbd> ou <kbd>Ctrl+→</kbd></td><td>Levar o card para a etapa ao lado</td></tr><tr><td><kbd>Espaço</kbd></td><td>Marcar para agir em vários</td></tr><tr><td><kbd>Shift+clique</kbd></td><td>Marcar um intervalo</td></tr></tbody></table>
+<h2>Entrada</h2>
+<table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>1–9</kbd></td><td>Dizer o tipo dos escolhidos, pela ordem da lista</td></tr><tr><td><kbd>Alt+1–9</kbd></td><td>Mandar os escolhidos para o projeto do cliente, pela ordem do &quot;Mandar para&quot;</td></tr><tr><td><kbd>Alt+0</kbd></td><td>Mandar os escolhidos para os arquivos gerais do cliente</td></tr><tr><td><kbd>Enter</kbd></td><td>Guardar o que está pronto</td></tr><tr><td><kbd>Delete</kbd></td><td>Tirar da entrada</td></tr><tr><td><kbd>Ctrl+A</kbd></td><td>Escolher todos</td></tr><tr><td><kbd>Espaço</kbd></td><td>Escolher ou soltar o arquivo em foco</td></tr></tbody></table>
+<h2>Notas</h2>
+<table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>@</kbd></td><td>Citar cliente, projeto, tarefa, nota ou arquivo</td></tr><tr><td><kbd>#</kbd></td><td>Pôr uma etiqueta</td></tr><tr><td><kbd>/</kbd></td><td>Inserir título, lista, caixa de marcar, a data de hoje</td></tr><tr><td><kbd>Ctrl+F</kbd></td><td>Procurar dentro da nota</td></tr></tbody></table>
+<h2>Diagramas</h2>
+<table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>Ctrl+Z</kbd> ou <kbd>Ctrl+Shift+Z</kbd></td><td>Desfazer e refazer o desenho</td></tr><tr><td><kbd>Ctrl+D</kbd></td><td>Duplicar a caixa escolhida</td></tr><tr><td><kbd>Delete</kbd></td><td>Tirar a caixa ou a ligação escolhida</td></tr></tbody></table>
+<h2>Arquivos</h2>
+<table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>Enter</kbd></td><td>Ver o arquivo (o duplo clique também)</td></tr><tr><td><kbd>Ctrl+C</kbd></td><td>Copiar o arquivo, para colar no WhatsApp, no e-mail ou numa pasta (no app)</td></tr><tr><td><kbd>F2</kbd></td><td>Renomear</td></tr><tr><td><kbd>Delete</kbd></td><td>Retirar (vai para _desfeitos; Ctrl+Z traz de volta)</td></tr><tr><td><kbd>Ctrl+A</kbd></td><td>Marcar todos</td></tr><tr><td><kbd>←</kbd> ou <kbd>→</kbd> ou <kbd>↑</kbd> ou <kbd>↓</kbd></td><td>Andar pela grade</td></tr></tbody></table>
+<h2>Visor de arquivos</h2>
+<table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>←</kbd> ou <kbd>→</kbd></td><td>Arquivo anterior e próximo</td></tr><tr><td><kbd>+</kbd> ou <kbd>−</kbd> ou <kbd>0</kbd></td><td>Aproximar, afastar e voltar a imagem ao tamanho</td></tr></tbody></table>
+<h2>Listas e menus</h2>
+<table><thead><tr><th>Tecla</th><th>O que faz</th></tr></thead><tbody><tr><td><kbd>↑</kbd> ou <kbd>↓</kbd></td><td>Andar pelas opções</td></tr><tr><td><kbd>Enter</kbd></td><td>Escolher</td></tr><tr><td><kbd>Home</kbd> ou <kbd>End</kbd></td><td>Primeira e última opção</td></tr></tbody></table>
+  <p><a href="/ajuda/">← Todas as páginas da ajuda</a></p>
+  <footer>Não achou? No app, menu da conta → <b>Preciso de ajuda</b>.</footer>
+</main>
+</body>
+</html>
