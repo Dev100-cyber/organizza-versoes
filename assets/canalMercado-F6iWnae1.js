@@ -1,0 +1,1 @@
+var e,t=new Set,n=()=>e;function r(e){return t.add(e),()=>{t.delete(e)}}function i(n){e=n,t.forEach(e=>e())}var a=`nimbo-mercado-gravado`,o=`nimbo-mercado-chegou`;export{i as a,r as i,a as n,o as r,n as t};

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="iris" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#dfccff"/><stop offset=".52" stop-color="#a086fc"/><stop offset="1" stop-color="#6640cd"/></linearGradient>
+    <linearGradient id="azul" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#b9eaff"/><stop offset=".52" stop-color="#669ffc"/><stop offset="1" stop-color="#3249be"/></linearGradient>
+    <linearGradient id="menta" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#adffed"/><stop offset=".52" stop-color="#47d7bd"/><stop offset="1" stop-color="#117578"/></linearGradient>
+    <linearGradient id="mel" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#ffec9b"/><stop offset=".52" stop-color="#ffbb4b"/><stop offset="1" stop-color="#ef6527"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="18" height="18" rx="5" fill="url(#iris)"/>
+  <rect x="26" y="4" width="18" height="18" rx="5" fill="url(#azul)"/>
+  <rect x="4" y="26" width="18" height="18" rx="5" fill="url(#menta)"/>
+  <rect x="26" y="26" width="18" height="18" rx="5" fill="url(#mel)"/>
+  <path d="M7 11q0-4 4-4h5m13 4q0-4 4-4h5M7 33q0-4 4-4h5m13 4q0-4 4-4h5" fill="none" stroke="white" opacity=".52" stroke-width="2" stroke-linecap="round"/>
+</svg>

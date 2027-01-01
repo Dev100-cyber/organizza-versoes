@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80">
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9a86d8"/><stop offset="1" stop-color="#382264"/></linearGradient>
+  <linearGradient id="seda" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d2fff1"/><stop offset=".5" stop-color="#73cbc7"/><stop offset="1" stop-color="#6453af"/></linearGradient>
+  <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3c7"/><stop offset="1" stop-color="#f09a43"/></linearGradient>
+</defs>
+<ellipse cx="60" cy="69" rx="33" ry="6" fill="#241251" opacity=".14"/>
+<g stroke-linejoin="round" stroke-width="2">
+<path d="m24 53 36-17 36 17v5L60 75 24 58Z" fill="url(#base)" stroke="#9681d1"/>
+<path d="m24 40 36-17 36 17v5L60 62 24 45Z" fill="url(#seda)" stroke="#b3dfe1"/>
+<path d="m24 25 36-17 36 17v5L60 47 24 30Z" fill="url(#base)" stroke="#aa9fe3"/>
+<path d="m24 25 36-17 36 17-36 17Z" fill="url(#seda)" stroke="#dff6fa"/>
+<path d="M51 25h18m-9-6v12" stroke="#faf7ff" stroke-width="4" stroke-linecap="round"/></g>
+</svg>

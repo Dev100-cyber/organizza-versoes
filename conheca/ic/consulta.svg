@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="aro" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#9bd5ff"/><stop offset="0.5" stop-color="#527fe8"/><stop offset="1" stop-color="#4441ba"/></linearGradient>
+    <linearGradient id="vidro" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#ffffff"/><stop offset="0.5" stop-color="#e8f5ff"/><stop offset="1" stop-color="#b0c5ff"/></linearGradient>
+    <linearGradient id="norte" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#ffad85"/><stop offset="1" stop-color="#ff4958"/></linearGradient>
+    <linearGradient id="sul" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#67cfd7"/><stop offset="1" stop-color="#216bba"/></linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="21" fill="url(#aro)"/>
+  <circle cx="24" cy="23.5" r="16.5" fill="url(#vidro)" stroke="#606dd5"/>
+  <path d="M24 10v2m13 12h-2M11 24h2m11 12v2" stroke="#8099cc" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="m12.6 35.4 6.6-16.2 9.6 9.6Z" fill="url(#sul)"/>
+  <path d="m35.4 12.6-6.6 16.2-9.6-9.6Z" fill="url(#norte)"/>
+  <path d="M24 24 35.4 12.6l-6.6 16.2Z" fill="#d8414b"/>
+  <path d="M24 24 12.6 35.4l6.6-16.2Z" fill="#4064bc"/>
+  <circle cx="24" cy="24" r="2.6" fill="white"/>
+</svg>

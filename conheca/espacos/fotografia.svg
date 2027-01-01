@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80">
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9a86d8"/><stop offset="1" stop-color="#382264"/></linearGradient>
+  <linearGradient id="seda" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d2fff1"/><stop offset=".5" stop-color="#73cbc7"/><stop offset="1" stop-color="#6453af"/></linearGradient>
+  <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3c7"/><stop offset="1" stop-color="#f09a43"/></linearGradient>
+</defs>
+<ellipse cx="60" cy="69" rx="33" ry="6" fill="#241251" opacity=".14"/>
+<path d="M37 26h3l5-9q2-4 7-4h15q6 0 8 4l6 9h5q9 0 9 10v23q0 9-9 9H34q-9 0-9-9V36q0-10 12-10" fill="url(#base)"/>
+<path d="M25 37q0-11 12-11h3l5-9q2-4 7-4h15q6 0 8 4l6 9h5q9 0 9 11Z" fill="url(#seda)"/>
+<circle cx="60" cy="45" r="22" fill="url(#seda)"/><circle cx="60" cy="45" r="17" fill="#312960"/>
+<circle cx="60" cy="45" r="12" fill="url(#base)"/><circle cx="55" cy="40" r="5" fill="#fdffff"/>
+<circle cx="84" cy="33" r="4" fill="url(#ouro)"/>
+</svg>

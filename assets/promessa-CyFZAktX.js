@@ -1,0 +1,1 @@
+var e=`Cada área do seu jeito. Saiba por onde continuar.`,t=`Organize arquivos, tarefas e compromissos em espaços para o trabalho, os estudos e a vida pessoal.`;export{e as n,t};

@@ -1,0 +1,1 @@
+var e=null;function t(t,n){e={nota:t,tarefa:n}}function n(t){return e?.nota===t?e.tarefa:void 0}function r(t){e?.tarefa===t&&(e=null)}export{t as n,n as r,r as t};

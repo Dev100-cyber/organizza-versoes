@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="capa" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#b3e3ff"/><stop offset=".54" stop-color="#759dff"/><stop offset="1" stop-color="#5051cb"/></linearGradient>
+    <linearGradient id="folha" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#ffffff"/><stop offset=".54" stop-color="#eef5ff"/><stop offset="1" stop-color="#b6cef9"/></linearGradient>
+    <linearGradient id="dobra" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#adceff"/><stop offset="1" stop-color="#7699f8"/></linearGradient>
+  </defs>
+  <rect x="6" y="5" width="28" height="34" rx="5" transform="rotate(-10 20 22)" fill="url(#capa)"/>
+  <path d="M12 36V15q0-6 6-6h12l5 4v21q0 6-6 6H16q-4 0-4-4Z" fill="#374cb1" opacity=".3"/>
+  <path d="M14 15q0-5 5-5h11l11 11v18q0 5-5 5H19q-5 0-5-5Z" fill="url(#folha)" stroke="#819fe4" stroke-width="1.2"/>
+  <path d="M30 10v7q0 4 4 4h7" fill="url(#dobra)"/>
+  <path d="M20.5 22h4m-4 6h14m-14 6h10" stroke="#6387dd" stroke-linecap="round" stroke-width="2.9"/>
+</svg>

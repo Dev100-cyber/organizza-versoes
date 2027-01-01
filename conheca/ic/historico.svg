@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="iris" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#dfccff"/><stop offset=".52" stop-color="#a086fc"/><stop offset="1" stop-color="#6640cd"/></linearGradient>
+    <linearGradient id="azul" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#b9eaff"/><stop offset=".52" stop-color="#669ffc"/><stop offset="1" stop-color="#3249be"/></linearGradient>
+    <linearGradient id="perola" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#ffffff"/><stop offset=".52" stop-color="#f1f4ff"/><stop offset="1" stop-color="#bac8f8"/></linearGradient>
+  </defs>
+  <circle cx="25" cy="25" r="19" fill="url(#iris)"/><circle cx="25" cy="24" r="15" fill="url(#perola)"/>
+  <path d="M25 14v11l8 4" fill="none" stroke="#6152bc" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+  <path d="M9 13C20-1 40 5 44 20" stroke="#695de3" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M4 6 18 18H5q-2 0-2-3Z" fill="url(#azul)"/>
+</svg>

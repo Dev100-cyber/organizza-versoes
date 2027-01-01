@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Os seus dados · Ajuda do Nimbo</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="description" content="A cópia de segurança, os outros computadores, a conta e pedir ajuda." />
+  <style>
+  @font-face { font-family: 'Inter'; src: url('/conheca/inter.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+  :root { --chao: #f6f7fc; --papel: #ffffff; --tinta: #242239; --tinta-2: #49465d; --linha: #e2e1ef; --acao: #6846b0; }
+  @media (prefers-color-scheme: dark) { :root { --chao: #0b0d1d; --papel: #13162a; --tinta: #f3f2ff; --tinta-2: #cdd0e5; --linha: #2a2d48; --acao: #c1a2ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--chao); color: var(--tinta); font: 17px/1.65 'Inter', system-ui, sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 20px 80px; }
+  .topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 32px; }
+  .topo a { color: var(--tinta-2); text-decoration: none; font-size: 15px; }
+  .topo a:hover { color: var(--acao); }
+  .marca { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+  .marca img { display: block; }
+  h1 { font-size: clamp(30px, 6vw, 40px); line-height: 1.12; letter-spacing: -.03em; margin: 0 0 16px; }
+  h2 { font-size: 22px; letter-spacing: -.015em; margin: 36px 0 8px; }
+  li + li { margin-top: 6px; }
+  a { color: var(--acao); }
+  kbd { font: 600 .85em/1.4 ui-monospace, monospace; background: var(--papel); border: 1px solid var(--linha); border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; background: var(--papel); border: 1px solid var(--linha); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+  th { font-size: 14px; color: var(--tinta-2); }
+  .busca { width: 100%; height: 48px; padding: 0 16px; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); color: var(--tinta); font: inherit; }
+  .lista { display: grid; gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .lista a { display: block; padding: 16px 20px; border: 1px solid var(--linha); border-radius: 14px; background: var(--papel); color: var(--tinta); text-decoration: none; }
+  .lista a:hover { border-color: var(--acao); }
+  .lista b { display: block; font-size: 18px; }
+  .lista span { color: var(--tinta-2); font-size: 15px; }
+  figure { margin: 24px 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
+  figure.celular img { max-width: 320px; margin: 0 auto; border-radius: 24px; }
+  figcaption { margin-top: 8px; color: var(--tinta-2); font-size: 15px; text-align: center; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--tinta-2); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="topo">
+    <a class="marca" href="/ajuda/" aria-label="Ajuda do Nimbo">
+      <picture>
+        <source srcset="/conheca/nimbo-escuro.svg" media="(prefers-color-scheme: dark)" />
+        <img src="/conheca/nimbo.svg" alt="Nimbo" width="106" height="28" />
+      </picture>
+      Ajuda
+    </a>
+    <a href="/conheca/">Conhecer o app</a>
+  </div>
+  <h1>Os seus dados</h1>
+<h2>A pasta é sua</h2>
+<p>No Windows, os arquivos guardados no aparelho ficam na pasta escolhida. Os registros ficam no banco local. A carteira protegida, o cofre e os Treinos têm armazenamento próprio. Na web, os dados locais dependem do navegador e do perfil. O primeiro acesso exige internet. Não limpe o perfil antes de conferir suas cópias.</p>
+<h2>A cópia de segurança</h2>
+<p>No Windows, o app grava sozinho, uma vez por dia, a cópia dos registros: os clientes, os projetos, as tarefas, as notas e o que cada arquivo é. Os arquivos em si já estão nas pastas. Para preservar os registros comuns e originais fora do computador, copie a <strong>pasta inteira</strong> do Nimbo para um HD externo ou pendrive. Veja a página <strong>A cópia de segurança</strong>.</p>
+<h2>A conta e os outros computadores</h2>
+<p>Você pode trabalhar sem conta com os itens presentes neste aparelho. Se conectar o Drive, a sincronização do acervo inclui os espaços compatíveis. O vínculo de pasta é escolhido por espaço. Ler ou organizar pastas existentes pode exigir acesso amplo ao Drive. Confira cada autorização antes de continuar.</p>
+<p>A cópia comum dos registros não inclui os originais. Na web, o arquivo de registros também não inclui anexos. Confira separadamente a carteira protegida, o cofre e os Treinos. No Mercado, a cópia opcional no Drive contém as listas, preços e histórico sem criptografia adicional do Nimbo.</p>
+<ul><li><strong>Sair da conta</strong>: nada é apagado; a sincronização espera você entrar de novo.</li><li><strong>Apagar a conta</strong>: a conta some do servidor (o e-mail e o nome). Neste computador e no seu Drive, nada se apaga.</li></ul>
+<h2>Pedir ajuda</h2>
+<ul><li><strong>Preciso de ajuda</strong> e <strong>Sugerir uma melhoria</strong> ficam no menu da conta e em Configurações → Manutenção.</li><li>O <strong>diagnóstico</strong> é opcional. Confira o texto antes de copiar. O resumo automático contém versão, estados e contagens, sem nomes, caminhos ou mensagens livres. O texto que você digitar vai junto. Evite incluir informações privadas.</li></ul>
+<h2>Privacidade</h2>
+<p>Ao abrir e a cada seis horas, a edição instalada pode buscar e baixar atualizações. Entrar em uma conta, usar o Drive, consultar títulos ou reproduzir vídeos pode comunicar o aparelho aos respectivos serviços. Consulte a política no site para conhecer os dados envolvidos.</p>
+  <p><a href="/ajuda/">← Todas as páginas da ajuda</a></p>
+  <footer>Não achou? No app, menu da conta → <b>Preciso de ajuda</b>.</footer>
+</main>
+</body>
+</html>

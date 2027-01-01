@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="maior" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#d5c5ff"/><stop offset="0.5" stop-color="#a27cf8"/><stop offset="1" stop-color="#6951d4"/></linearGradient>
+    <linearGradient id="menor" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#82eed7"/><stop offset="0.5" stop-color="#39c7b5"/><stop offset="1" stop-color="#0e9583"/></linearGradient>
+    <linearGradient id="parcela" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#ffeb9f"/><stop offset="0.5" stop-color="#ffbe54"/><stop offset="1" stop-color="#e78129"/></linearGradient>
+  </defs>
+  <path d="M21 7a18.5 18.5 0 1 0 14 32L21 25Z" fill="#563bae"/>
+  <path d="M21 5a18.5 18.5 0 1 0 14 32L21 23Z" fill="url(#maior)"/>
+  <path d="M25 4q18 1 19 17H25Z" fill="#087d7e"/>
+  <path d="M25 2q17 1 19 17H25Z" fill="url(#menor)"/>
+  <path d="M26 25h18q0 8-6 13Z" fill="#c97125"/>
+  <path d="M26 23h18q0 8-6 13Z" fill="url(#parcela)"/>
+  <path d="M7 16q4-8 12-9m9-3q7 1 11 7" stroke="white" stroke-opacity=".6" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+</svg>

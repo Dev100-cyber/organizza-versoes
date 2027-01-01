@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="corpo" x2=".36" y2="1"><stop stop-color="#81efe0"/><stop offset=".54" stop-color="#2ac8b4"/><stop offset="1" stop-color="#078b87"/></linearGradient>
+    <linearGradient id="borda" x2=".2" y2="1"><stop stop-color="#dccaff"/><stop offset=".62" stop-color="#9663f1"/><stop offset="1" stop-color="#7246c4"/></linearGradient>
+    <linearGradient id="pao" x2="1" y2=".3"><stop stop-color="#ffe79a"/><stop offset="1" stop-color="#eb9739"/></linearGradient>
+    <radialGradient id="maca" cx=".28" cy=".2" r=".9"><stop stop-color="#ffb88b"/><stop offset="1" stop-color="#ec4c62"/></radialGradient>
+  </defs>
+  <rect x="2" y="7" width="11" height="28" rx="5.5" fill="url(#pao)" transform="rotate(22 2 7) translate(13 -9)"/>
+  <path d="m13 11 4 4m-6 1 4 4" stroke="#fff2bc" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M28 20Q31 4 44 7Q44 20 28 22M30 21Q21 11 28 5Q37 11 30 21" fill="#56c979"/>
+  <circle cx="24" cy="19" r="8.6" fill="url(#maca)"/>
+  <path d="M6 22h36l-3 16q-.7 5-6 5H15q-5 0-6-5Z" fill="url(#corpo)"/>
+  <rect x="3" y="19" width="42" height="7" rx="3.5" fill="url(#borda)"/>
+  <path d="M16 30v6m8-6v6m8-6v6" stroke="#ecfff7" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

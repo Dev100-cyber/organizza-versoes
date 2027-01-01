@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="fundo" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#bea8ff"/><stop offset="0.5" stop-color="#9270ee"/><stop offset="1" stop-color="#5940b1"/></linearGradient>
+    <linearGradient id="papel" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#ffffff"/><stop offset="0.5" stop-color="#f5f5ff"/><stop offset="1" stop-color="#cccdfa"/></linearGradient>
+    <linearGradient id="bloco" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#68ecde"/><stop offset="0.5" stop-color="#25b2c1"/><stop offset="1" stop-color="#1975b0"/></linearGradient>
+    <linearGradient id="linha" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#a99bfa"/><stop offset="1" stop-color="#7161dc"/></linearGradient>
+  </defs>
+  <rect x="6" y="8" width="30" height="35" rx="5" transform="rotate(-9 21 25.5)" fill="url(#fundo)"/>
+  <rect x="13" y="4" width="30" height="36" rx="5.5" fill="url(#papel)" stroke="#a599eb" stroke-width="1.4"/>
+  <rect x="17" y="9" width="22" height="8.5" rx="2.5" fill="url(#bloco)"/>
+  <rect x="17" y="21" width="8" height="13.5" rx="2.3" fill="url(#linha)"/>
+  <path d="M29.5 22.5h8m-8 5h8m-8 5h4" stroke="#9483de" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

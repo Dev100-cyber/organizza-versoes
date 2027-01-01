@@ -1,0 +1,1487 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Nimbo — Um espaço para cada rotina</title>
+  <meta property="og:title" content="Nimbo — Um espaço para cada rotina" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:description" content="Confira o orçamento enviado a um cliente, faça uma lista de compras ou estude para uma prova. Explore nove espaços numa amostra interativa." />
+  <meta name="description" content="Do orçamento ao pagamento, reúna arquivos, projetos e tarefas por cliente. Experimente o Nimbo com dados fictícios e conheça os espaços de trabalho, estudos e vida pessoal." />
+  <meta name="theme-color" content="#F6F7FC" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preload" href="./inter.woff2" as="font" type="font/woff2" crossorigin />
+  <script>
+    (() => {
+      try {
+        const salvo = localStorage.getItem('nimbo.site.tema');
+        const familia = /^(duo|neon)-(claro|escuro)$/.test(salvo) ? salvo : '';
+        const tema = familia ? familia.split('-')[1] : salvo === 'claro' || salvo === 'escuro'
+          ? salvo
+          : matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro';
+        document.documentElement.dataset.modo = tema;
+        document.documentElement.dataset.tema = familia || (tema === 'escuro' ? 'neon-escuro' : 'duo-claro');
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', tema === 'escuro' ? '#0B0D1D' : '#F6F7FC');
+      } catch {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./estilo.css" />
+  <link rel="stylesheet" href="./nimbo.css" />
+  <link rel="stylesheet" href="./projeto.css" />
+  <link rel="stylesheet" href="./oficina.css" />
+  <link rel="stylesheet" href="./vida.css" />
+  <link rel="stylesheet" href="./aprender.css" />
+</head>
+<body>
+  <!-- Os ícones da página: os mesmos traços do app (Lucide), desenhados uma vez. -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-mais" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-enviar" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+    <symbol id="i-sino" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-pessoa" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-hoje" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-entrada" viewBox="0 0 24 24"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></symbol>
+    <symbol id="i-projetos" viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/><path d="M8 10v4"/><path d="M12 10v2"/><path d="M16 10v6"/></symbol>
+    <symbol id="i-clientes" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-arquivos" viewBox="0 0 24 24"><path d="M20 7h-3a2 2 0 0 1-2-2V2"/><path d="M9 18a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h7l4 4v10a2 2 0 0 1-2 2Z"/><path d="M3 7.6v12.8A1.6 1.6 0 0 0 4.6 22h9.8"/></symbol>
+    <symbol id="i-nota" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></symbol>
+    <symbol id="i-tarefa" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-diagrama" viewBox="0 0 24 24"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></symbol>
+    <symbol id="i-visao" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></symbol>
+    <symbol id="i-ajustes" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-pasta" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-clipe" viewBox="0 0 24 24"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></symbol>
+    <symbol id="i-quadro" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/><path d="M15 3v18"/></symbol>
+    <symbol id="i-contexto" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M3 15h18"/></symbol>
+    <symbol id="i-lista" viewBox="0 0 24 24"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></symbol>
+    <symbol id="i-tabela" viewBox="0 0 24 24"><path d="M12 3v18"/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/></symbol>
+    <symbol id="i-agenda" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-ampulheta" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></symbol>
+    <symbol id="i-subir" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-conversa" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-alvo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-carteira" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+    <symbol id="i-lapis" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></symbol>
+    <symbol id="i-lua" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-duvida" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-orcamento" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8"/><path d="M16 14v4"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></symbol>
+    <symbol id="i-contrato" viewBox="0 0 24 24"><path d="M12.5 22H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v9.5"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M13.378 15.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></symbol>
+    <symbol id="i-pagamento" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></symbol>
+    <symbol id="i-foto" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+    <symbol id="i-audio" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></symbol>
+    <symbol id="i-olho" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-bandeira" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></symbol>
+    <symbol id="i-pegar" viewBox="0 0 24 24"><circle cx="9" cy="6" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="9" cy="18" r="1"/><circle cx="15" cy="6" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="15" cy="18" r="1"/></symbol>
+    <symbol id="i-pontos" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></symbol>
+    <symbol id="i-recolher" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></symbol>
+    <symbol id="i-pausa" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></symbol>
+    <symbol id="i-toca" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5Z"/></symbol>
+    <symbol id="i-de-novo" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+    <symbol id="i-fechar" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-nuvem" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-livro" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></symbol>
+    <symbol id="i-trofeu" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+    <symbol id="i-telefone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pasta-aberta" viewBox="0 0 24 24"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></symbol>
+    <symbol id="i-raio" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+    <symbol id="i-cadeado" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-graduacao" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="nv-pdf" viewBox="0 0 24 24"><path d="M6 3h8l5 5v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1ZM14 3v6h5M9 13h6M9 17h4"/></symbol>
+    <symbol id="nv-dest" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2v2M3 7v11a2 2 0 0 0 2 2h14l3-10H6L3 20"/></symbol>
+    <symbol id="nv-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="nv-seta" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <linearGradient id="nv-grad"><stop stop-color="#8e5fe6"/><stop offset=".58" stop-color="#9f99ff"/><stop offset="1" stop-color="#19dbc1"/></linearGradient>
+    <linearGradient id="nv-pasta" x2="1" y2="1"><stop stop-color="#9c77f9"/><stop offset=".52" stop-color="#7350cb"/><stop offset="1" stop-color="#39207f"/></linearGradient>
+    <!-- Ilustrações da loja fictícia, na ordem das fotos da visita. -->
+    <defs>
+      <linearGradient id="loja-sol" x2="1" y2="1">
+        <stop stop-color="#fff5dc"/><stop offset="1" stop-color="#d7a17c"/>
+      </linearGradient>
+      <linearGradient id="loja-vidro" x2=".8" y2=".9">
+        <stop stop-color="#354945"/><stop offset=".65" stop-color="#69867b"/><stop offset="1" stop-color="#baceb0"/>
+      </linearGradient>
+      <pattern id="loja-frisos" width="6" height="6" patternUnits="userSpaceOnUse">
+        <rect width="6" height="6" fill="#b57b4d"/><path d="M1 0v6" stroke="#78472e" stroke-width="2"/>
+      </pattern>
+      <g id="loja-planta">
+        <path d="M0 0Q-1-27-24-31Q-23-9 0 0M0 2Q-19-6-26 2Q-18 10 0 6M0-3Q-15-32 0-44Q9-24 0-3" fill="#253e34"/>
+        <path d="M0 7Q7-21 26-20Q26-6 0 7M0-4Q0-35 17-37Q22-27 0-4" fill="#43735a"/>
+        <path d="M-16 4H16L12 28H-12Z" fill="#ab5136"/><path d="M-16 4H4L2 28H-12Z" fill="#da8452"/>
+      </g>
+      <g id="loja-luz">
+        <path d="M0-50V0" stroke="#43372c" stroke-width="2"/>
+        <circle r="10" fill="#fff9d1"/><path d="M-15 0Q-10-13 0-13Q10-13 15 0Z" fill="#272c2e"/>
+      </g>
+    </defs>
+    <symbol id="loja-fachada" viewBox="0 0 200 150">
+      <rect width="200" height="150" fill="url(#loja-sol)"/>
+      <path d="M0 131H200V150H0Z" fill="#bd946f"/><path d="M0 144H200" stroke="#efdcc5" stroke-width="8"/>
+      <rect x="16" y="44" width="168" height="87" fill="#303b35"/>
+      <path d="M21 48H122V125H21ZM127 48H179V130H127Z" fill="url(#loja-vidro)"/>
+      <path d="M78 48L25 125H57L110 48ZM166 48L127 111V130L179 53V48Z" fill="#f9ffea" opacity=".18"/>
+      <rect x="40" y="103" width="58" height="22" fill="url(#loja-frisos)"/>
+      <use href="#loja-planta" transform="translate(67 86) scale(.62)"/>
+      <use href="#loja-luz" transform="translate(93 66) scale(.65)"/>
+      <path d="M8 38H192L182 51H18Z" fill="#8b472d"/>
+      <text x="100" y="29" text-anchor="middle" font-family="Georgia,serif" font-size="20" letter-spacing="4" fill="#453227">VERA</text>
+      <use href="#loja-planta" transform="translate(177 108) scale(.93)"/>
+    </symbol>
+    <symbol id="loja-balcao" viewBox="0 0 200 150">
+      <rect width="200" height="150" fill="url(#loja-sol)"/>
+      <path d="M0 0H169L83 130H0Z" fill="#fff5dc" opacity=".5"/>
+      <path d="M0 128H200V150H0Z" fill="#ba9674"/>
+      <path d="M118 128V54a33 33 0 0 1 66 0V128Z" fill="url(#loja-vidro)"/>
+      <path d="M119 123V55a32 32 0 0 1 13-27v95Z" fill="#263f37" opacity=".6"/>
+      <use href="#loja-luz" transform="translate(65 37)"/><use href="#loja-luz" transform="translate(99 28) scale(.82)"/>
+      <rect x="26" y="82" width="119" height="51" rx="5" fill="url(#loja-frisos)"/>
+      <rect x="21" y="78" width="129" height="8" rx="3" fill="#f9efe2"/>
+      <path d="M85 78l6-13h24l-4 13Z" fill="#273533"/>
+      <use href="#loja-planta" transform="translate(49 64) scale(.54)"/>
+      <use href="#loja-planta" transform="translate(172 112) scale(1.08)"/>
+    </symbol>
+    <symbol id="loja-nichos" viewBox="0 0 200 150">
+      <rect width="200" height="150" fill="#7a4b33"/>
+      <path d="M0 6H61V144H0ZM68 6H132V144H68ZM139 6H200V144H139Z" fill="url(#loja-sol)"/>
+      <path d="M0 68H200M0 119H200" stroke="#7a4b33" stroke-width="7"/>
+      <path d="M0 11H61M68 11H132M139 11H200M0 76H61M68 76H132M139 76H200" stroke="#ffffc5" stroke-width="3"/>
+      <use href="#loja-planta" transform="translate(100 47) scale(.64)"/>
+      <use href="#loja-planta" transform="translate(166 100) scale(.5)"/>
+      <path d="M15 65V32H24V65M27 65V27H33V65M38 65L36 37L47 36L51 65M83 115V86H92V115M93 115V89H104V115" fill="#566f65"/>
+      <path d="M153 64Q138 45 156 38V27H172V38Q190 45 175 64ZM18 115Q3 96 21 94V83H37V94Q55 96 42 115Z" fill="#b65933"/>
+      <path d="M0 0H124L25 150H0Z" fill="white" opacity=".14"/>
+    </symbol>
+    <symbol id="loja-lounge" viewBox="0 0 200 150">
+      <rect width="200" height="150" fill="url(#loja-sol)"/>
+      <path d="M0 0H60V116H0Z" fill="url(#loja-vidro)"/>
+      <path d="M31 0V116M0 50H60" stroke="#243a33" stroke-width="4"/>
+      <path d="M0 116H200V150H0Z" fill="#b58665"/>
+      <path d="M0 115H57L139 150H40Z" fill="#fff5dc" opacity=".5"/>
+      <rect x="90" y="18" width="38" height="50" fill="#70422e"/>
+      <rect x="93" y="21" width="32" height="44" fill="#ffefcf"/>
+      <circle cx="109" cy="40" r="12" fill="#c37247"/>
+      <use href="#loja-luz" transform="translate(164 41) scale(1.32)"/>
+      <rect x="65" y="76" width="110" height="44" rx="15" fill="#345747"/>
+      <rect x="56" y="95" width="126" height="31" rx="10" fill="#477763"/>
+      <rect x="74" y="86" width="23" height="22" rx="3" fill="#f5c493" transform="rotate(13 86 97)"/>
+      <ellipse cx="119" cy="135" rx="41" ry="10" fill="#473c2e" opacity=".35"/>
+      <path d="M103 115H136V137H103Z" fill="url(#loja-frisos)"/>
+      <ellipse cx="119" cy="115" rx="32" ry="7" fill="#fdf3dc"/>
+      <use href="#loja-planta" transform="translate(28 91) scale(1.19)"/>
+    </symbol>
+  </svg>
+
+  <a class="pular" href="#como">Pular para o conteúdo</a>
+
+  <header class="topo" data-topo>
+    <div class="topo__dentro">
+      <a class="marca" href="#como" aria-label="Nimbo, início">
+        <img src="./nimbo.svg" alt="Nimbo" width="113" height="30" data-tema-img data-src-claro="./nimbo.svg" data-src-escuro="./nimbo-escuro.svg" />
+      </a>
+      <nav class="topo__secoes" aria-label="Seções">
+        <a href="#demonstracao">Amostra</a>
+        <a href="#espacos">Espaços</a>
+        <a href="#comparar">Comparar</a>
+        <a href="#passos">Guia</a>
+        <a href="#planos">Planos</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <nav class="topo__acoes" aria-label="Conta">
+        <button type="button" class="topo__tema" data-alternar-tema aria-label="Usar modo escuro" title="Usar modo escuro">
+          <svg class="icone-lua" aria-hidden="true"><use href="#i-lua" /></svg>
+          <svg class="icone-sol" aria-hidden="true"><use href="#i-hoje" /></svg>
+        </button>
+        <a class="topo__entrar" href="https://docs.google.com/forms/d/e/1FAIpQLSepyDrJO37RKZ0zxdpPHEn-aTGBo5G7R-Lo_7ZwaOTp64ZHNw/viewform" target="_blank" rel="noopener" data-convite>Convite Windows</a>
+        <a class="botao botao--tinta botao--miudo" data-comecar href="/">Testar sem conta</a>
+        <button type="button" class="topo__menu-btn" data-menu-btn aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+          <svg class="icone-menu" aria-hidden="true"><use href="#i-menu" /></svg>
+          <svg class="icone-fechar" aria-hidden="true"><use href="#i-fechar" /></svg>
+        </button>
+      </nav>
+    </div>
+    <nav class="topo__drawer" id="menu-mobile" aria-label="Menu no celular" data-menu-drawer hidden>
+        <a href="#demonstracao">Amostra</a>
+      <a href="#espacos">Espaços</a>
+      <a href="#comparar">Comparar</a>
+      <a href="#passos">Guia</a>
+      <a href="#planos">Planos</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="/ajuda/">Ajuda</a>
+      <a class="topo__drawer-entrar" href="#planos">Convite para Windows</a>
+      <a href="/">Entrar na minha conta</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="abertura" id="como" tabindex="-1" aria-labelledby="frase">
+      <div class="titulo-f"><h1 id="frase">Um espaço para <em>cada rotina.</em></h1><p>Organize arquivos, tarefas e prazos por cliente. Troque de espaço para cuidar da casa ou retomar os estudos.</p></div>
+      <div class="palco-f"><svg aria-hidden="true" viewBox="0 0 1550 570" preserveAspectRatio="none" id="ondas"><defs><linearGradient id="onda"><stop stop-color="#ad7af7"/><stop offset=".55" stop-color="#655fc9"/><stop offset="1" stop-color="#1bc1b2"/></linearGradient></defs></svg>
+      <section id="demonstracao" aria-label="Amostra interativa do Nimbo" aria-describedby="aviso-demo" tabindex="-1">
+      <div class="barra-f">
+      <div class="aviso-f"><b>Amostra interativa</b><span id="aviso-demo">Dados fictícios<i> · Parte do app</i></span></div>
+      <div class="acoes-f">
+      <label><span class="sr-f">Aparência da página e da amostra</span><select id="aparencia"><option value="duo-claro">Duo Claro</option><option value="duo-escuro">Duo Escuro</option><option value="neon-claro">Neon Claro</option><option value="neon-escuro">Neon Escuro</option></select></label>
+      <button title="Como experimentar" aria-label="Como experimentar" data-f="ajuda" class="ajuda-f">?</button>
+      <button title="Recomeçar a amostra" aria-label="Recomeçar a amostra" data-f="reiniciar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/></svg></button>
+      <button id="ampliar" data-f="ampliar" title="Ampliar amostra" aria-label="Ampliar amostra" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M4 15v5h5"/></svg><span>Ampliar</span></button>
+      </div></div>
+      <div class="janela-f">
+      <div class="espacos-f"><img width="104" height="28" class="marca-f" alt="Nimbo" src="nimbo.svg"><nav id="favoritos" aria-label="Espaços em destaque"></nav><button id="todos" data-f="todos" aria-haspopup="dialog"><span class="quatro-f" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>9 espaços</span></button></div>
+      <div class="corpo-f"><nav aria-label="Menu do espaço" id="lateral"></nav><div class="area-f"><div id="tela" tabindex="-1" role="region" aria-label="Tela da amostra"><p>Para explorar a amostra, ative o JavaScript ou <a href="#passos">veja o guia de Trabalho</a>.</p></div></div></div>
+      <div class="rodape-f"><div><span id="contexto"></span><button data-f="voltar" id="voltar" hidden>← Voltar</button></div><span>Os exemplos voltam ao início ao recarregar.</span><a class="continuar-demo" data-comecar href="/">Começar em Trabalho</a></div>
+      </div>
+      <div class="toast-f" id="retorno" role="status"></div><div class="sr-f" id="leitura" aria-live="polite"></div>
+      </section></div>
+      <section class="trilhas-f" id="espacos" aria-labelledby="titulo-rotinas"><h2 id="titulo-rotinas">O que você quer organizar?</h2><p>Escolha um espaço para experimentar. Em Outro, personalize as ferramentas para a sua rotina.</p><div id="cartas"></div>
+            <div class="comece-f">
+              <div><h3>Crie seu primeiro espaço</h3>
+                <p>O app sugere seu modelo. Você pode trocá-lo antes de começar. Os dados fictícios ficam aqui.</p></div>
+              <a class="principal-f" data-comecar href="/">Experimentar sem conta <span aria-hidden="true">↗</span></a>
+            </div></section>
+    </section>
+
+    <section id="comparar" class="comparar" aria-labelledby="comparar-titulo">
+      <div class="faixa faixa--centro">
+        <h2 id="comparar-titulo">O PDF está na pasta.<br>E o resto do trabalho?</h2>
+        <p class="faixa__texto">Acompanhe o mesmo orçamento da Studio Vera nas pastas do Windows, no Google Drive e no Nimbo.</p>
+      </div>
+      <div class="comparar__opcoes" role="group" aria-label="Etapa do projeto">
+        <button type="button" data-situacao="guardar" aria-pressed="false">Guardar o PDF</button>
+        <button type="button" data-situacao="versao" aria-pressed="true">Conferir o envio</button>
+        <button type="button" data-situacao="saldo" aria-pressed="false">Conferir saldo</button>
+      </div>
+      <div class="comparar__cenario" aria-live="polite" aria-atomic="true">
+        <div class="comparar__caso" data-caso="guardar" hidden>
+          <div class="comparar__pastas-usuais">
+            <h3><svg aria-hidden="true"><use href="#i-pasta" /></svg>Explorador do Windows</h3>
+            <p>Você cria as pastas do cliente e do projeto, dá um nome ao arquivo e o move para lá.</p>
+            <h3><svg aria-hidden="true"><use href="#i-nuvem" /></svg>Google Drive</h3>
+            <p>Você envia o PDF para a pasta do projeto e escolhe com quem compartilhar.</p>
+          </div>
+          <div class="comparar__projeto">
+            <h3><img src="./nimbo.svg" alt="Nimbo" width="99" height="28" data-tema-img data-src-claro="./nimbo.svg" data-src-escuro="./nimbo-escuro.svg" /></h3>
+            <p>Você confere o cliente e o projeto na Entrada. O Nimbo renomeia o PDF e o guarda na pasta de orçamentos.</p>
+            <div class="comparar__amostra">
+              <svg aria-hidden="true"><use href="#i-pasta-aberta" /></svg>
+              <div><strong>Studio Vera / Loja nova / 01_orcamento</strong><span>OR_final_2026-09-26.pdf</span></div>
+            </div>
+            <button type="button" class="link-seta" data-abrir-ficha="guardar">Conferir o comprovante na Entrada <svg aria-hidden="true"><use href="#nv-seta" /></svg></button>
+          </div>
+        </div>
+        <div class="comparar__caso" data-caso="versao">
+          <div class="comparar__pastas-usuais">
+            <h3><svg aria-hidden="true"><use href="#i-pasta" /></svg>Explorador do Windows</h3>
+            <p>A busca encontra os PDFs. Se o nome não indicar qual você enviou, vale conferir o anexo na conversa.</p>
+            <h3><svg aria-hidden="true"><use href="#i-nuvem" /></svg>Google Drive</h3>
+            <p>Se você atualizou o mesmo PDF, consulte o histórico de versões. Para conferir um anexo enviado por WhatsApp, volte à conversa.</p>
+          </div>
+          <div class="comparar__projeto">
+            <h3><img src="./nimbo.svg" alt="Nimbo" width="99" height="28" data-tema-img data-src-claro="./nimbo.svg" data-src-escuro="./nimbo-escuro.svg" /></h3>
+            <p>Você marca a versão enviada no projeto. Mesmo depois de rever as medidas do balcão, você sabe qual PDF enviou.</p>
+            <div class="comparar__amostra">
+              <svg aria-hidden="true"><use href="#i-tarefa" /></svg>
+              <div><strong>Versão 2 · Marcada como enviada</strong><span>Versão 3 · Mais recente</span></div>
+            </div>
+            <button type="button" class="link-seta" data-abrir-ficha="versao" data-destino-grupo="orcamento">Conferir versões na ficha <svg aria-hidden="true"><use href="#nv-seta" /></svg></button>
+          </div>
+        </div>
+        <div class="comparar__caso" data-caso="saldo" hidden>
+          <div class="comparar__pastas-usuais">
+            <h3><svg aria-hidden="true"><use href="#i-pasta" /></svg>Explorador do Windows</h3>
+            <p>Você abre o orçamento e o comprovante do sinal. Para saber o que falta, confere seu controle de pagamentos.</p>
+            <h3><svg aria-hidden="true"><use href="#i-nuvem" /></svg>Google Drive</h3>
+            <p>Você pode guardar os comprovantes na pasta compartilhada e acompanhar o saldo em uma planilha.</p>
+          </div>
+          <div class="comparar__projeto">
+            <h3><img src="./nimbo.svg" alt="Nimbo" width="99" height="28" data-tema-img data-src-claro="./nimbo.svg" data-src-escuro="./nimbo-escuro.svg" /></h3>
+            <p>A ficha mostra o que já entrou e o que falta receber. Guardar o comprovante e registrar o recebimento são ações separadas.</p>
+            <div class="comparar__amostra">
+              <svg aria-hidden="true"><use href="#i-conversa" /></svg>
+              <div><strong>R$ 9.200 recebidos · R$ 9.200 de saldo</strong><span>Comprovante na Entrada, aguardando conferência.</span></div>
+            </div>
+            <button type="button" class="link-seta" data-abrir-ficha="saldo" data-destino-grupo="pagamento">Conferir o saldo na ficha <svg aria-hidden="true"><use href="#nv-seta" /></svg></button>
+          </div>
+        </div>
+      </div>
+      <p class="comparar__fontes">Exemplo fictício. Consulte os recursos do
+        <a href="https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows">Explorador de Arquivos</a>
+        e o <a href="https://support.google.com/drive/answer/2409045?hl=pt-BR">histórico de versões do Drive</a>.
+      </p>
+      <div class="comparar__pastas">
+        <details id="buscar">
+          <summary>E se eu lembrar de um detalhe do orçamento, mas esquecer o nome do PDF?</summary>
+          <p>No Nimbo para Windows, pressione <kbd>Ctrl+K</kbd> e procure por “frente ripada”, por exemplo. Quando o Nimbo já leu o texto do PDF neste computador, a busca mostra o trecho junto com o cliente e o projeto.</p>
+          <figure class="comparar__busca">
+            <figcaption>Studio Vera / Loja nova <span>OR_final_2026-09-26.pdf</span></figcaption>
+            <p>“<mark>Frente ripada</mark> com tampo em acabamento claro.”</p>
+            <a class="link-seta" href="./orcamento.pdf" target="_blank" rel="noopener">Conferir no PDF de exemplo ↗</a>
+          </figure>
+        </details>
+        <details id="adocao">
+          <summary>Já tenho pastas de clientes. Como levo tudo para o Nimbo?</summary>
+          <p>No Windows, escolha a pasta de clientes. O Nimbo sugere um cliente por pasta e um projeto por subpasta. Você confere e o app organiza as cópias. Os originais ficam onde estão.</p>
+          <div class="lado-a-lado" data-pares>
+            <figure class="explorador">
+              <figcaption class="explorador__legenda">A pasta de hoje</figcaption>
+              <div class="explorador__janela">
+                <div class="explorador__barra">
+                  <svg class="explorador__pasta" aria-hidden="true"><use href="#i-pasta" /></svg>
+                  <span>Documentos</span><svg class="explorador__sep" aria-hidden="true"><use href="#i-seta" /></svg><b>CLIENTES</b>
+                </div>
+                <ul class="explorador__itens">
+                  <li class="e-pasta" data-par="g"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>ANA PRADO casamento</span></li>
+                  <li class="e-pasta" data-par="f"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>clinica vita - campanha</span></li>
+                  <li class="e-pasta"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>Nova pasta (3)</span></li>
+                  <li class="e-pasta" data-par="e"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>studio vera</span></li>
+                  <li class="e-pasta" data-par="e"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>Studio Vera (2)</span></li>
+                  <li class="e-doc" data-par="b"><svg aria-hidden="true"><use href="#i-nota" /></svg><span>contrato (1).pdf</span></li>
+                  <li class="e-doc"><svg aria-hidden="true"><use href="#i-nota" /></svg><span>Documento sem título.docx</span></li>
+                  <li class="e-img" data-par="d"><svg aria-hidden="true"><use href="#i-foto" /></svg><span>IMG-20250312-WA0044.jpg</span></li>
+                  <li class="e-doc"><svg aria-hidden="true"><use href="#i-nota" /></svg><span>orçamento FINAL certo (3).pdf</span></li>
+                  <li class="e-doc" data-par="a"><svg aria-hidden="true"><use href="#i-nota" /></svg><span>orçamento FINAL certo (3).pdf</span></li>
+                  <li class="e-som" data-par="c"><svg aria-hidden="true"><use href="#i-audio" /></svg><span>PTT-20250318-WA0007.opus</span></li>
+                </ul>
+              </div>
+            </figure>
+
+            <span class="lado-a-lado__seta" aria-hidden="true"><svg><use href="#i-seta" /></svg></span>
+
+            <figure class="explorador explorador--depois">
+              <figcaption class="explorador__legenda">Na pasta do Nimbo</figcaption>
+              <div class="explorador__janela">
+                <div class="explorador__barra">
+                  <svg class="explorador__pasta" aria-hidden="true"><use href="#i-pasta" /></svg>
+                  <span>Nimbo</span><svg class="explorador__sep" aria-hidden="true"><use href="#i-seta" /></svg><b>trabalho</b>
+                </div>
+                <ul class="explorador__itens explorador__itens--arvore">
+                  <li class="e-pasta n0" data-par="e"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>T-0007_studio-vera</span></li>
+                  <li class="e-pasta n1"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>01_loja-nova</span></li>
+                  <li class="e-doc n2" data-par="a"><svg aria-hidden="true"><use href="#i-nota" /></svg><span><i>01_orcamento\</i>OR_final_2026-09-26.pdf</span></li>
+                  <li class="e-doc n2" data-par="b"><svg aria-hidden="true"><use href="#i-nota" /></svg><span><i>02_contrato\</i>CT_assinado_2026-09-26.pdf</span></li>
+                  <li class="e-pasta n0" data-par="f"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>T-0012_clinica-vita</span></li>
+                  <li class="e-pasta n1"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>01_campanha-de-outubro</span></li>
+                  <li class="e-som n2" data-par="c"><svg aria-hidden="true"><use href="#i-audio" /></svg><span><i>06_audios\</i>AU_recado-do-cliente_2026-09-26.opus</span></li>
+                  <li class="e-pasta n0" data-par="g"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>T-0015_ana-prado</span></li>
+                  <li class="e-pasta n1"><svg aria-hidden="true"><use href="#i-pasta" /></svg><span>01_casamento</span></li>
+                  <li class="e-img n2" data-par="d"><svg aria-hidden="true"><use href="#i-foto" /></svg><span><i>04_fotos\</i>FT_2026-09-26.jpg</span></li>
+                </ul>
+              </div>
+            </figure>
+          </div>
+          <p class="exemplo">Pastas e nomes de exemplo. Os nomes novos saem da regra do próprio app.</p>
+        </details>
+        <details id="sua">
+          <summary>Posso abrir os arquivos fora do Nimbo?</summary>
+          <p>Sim. O app para Windows usa pastas comuns no seu disco. Veja onde o Explorador de Arquivos encontra o orçamento da Studio Vera.</p>
+          <figure class="anatomia">
+            <div class="anatomia__cartao">
+              <div class="anatomia__topo" aria-hidden="true">
+                <svg class="explorador__pasta"><use href="#i-pasta" /></svg>
+                <span>Explorador de Arquivos · Disco Local (D:)</span>
+                <em>estrutura aberta</em>
+              </div>
+              <ol class="anatomia__arvore">
+                <li style="--nivel: 0"><code>D:\Nimbo\trabalho\</code><small>a sua pasta</small></li>
+                <li style="--nivel: 1"><code>T-0007_studio-vera\</code><small>o cliente</small></li>
+                <li style="--nivel: 2"><code>01_loja-nova\</code><small>o projeto</small></li>
+                <li style="--nivel: 3"><code>01_orcamento\</code><small>o tipo</small></li>
+                <li style="--nivel: 4" class="anatomia__nome"><code>OR_final_2026-09-26.pdf</code><small>o que é, e de quando</small></li>
+              </ol>
+            </div>
+            <figcaption class="so-leitor">O caminho de um arquivo guardado: a sua pasta, o cliente, o projeto, o tipo e o nome que diz o que é e de quando.</figcaption>
+          </figure>
+        </details>
+      </div>
+    </section>
+
+    <details id="guia" class="guia">
+      <summary><span><b>Guia opcional de Trabalho</b>Veja como o orçamento da Studio Vera chegou à ficha e foi marcado como enviado.</span>
+        <svg aria-hidden="true"><use href="#i-mais" /></svg>
+      </summary>
+    <section class="historia" id="passos" tabindex="-1" data-historia aria-labelledby="pergunta">
+      <div class="historia__dentro">
+        <div class="historia__texto">
+          <div class="chamada-curta">Organização profissional</div>
+          <h2 id="pergunta">
+            <span data-cena="entrada">Qual versão<br><em>você enviou?</em></span>
+            <span data-cena="guardado" hidden>Orçamento<br><em>guardado.</em></span>
+            <span data-cena="enviado" hidden>Você enviou<br><em>a versão 2.</em></span>
+          </h2>
+          <p data-cena="entrada">Três PDFs chamados “final”. Na ficha do cliente, marque qual enviou e veja o que falta receber.</p>
+          <p data-cena="guardado" hidden>O orçamento está em Loja nova, da Studio Vera. Imagine que enviou a versão 2 ao cliente. Registre o envio aqui.</p>
+          <p data-cena="enviado" hidden>Depois chegou a revisão 3. Sua marca continua na versão 2. Confira os dois arquivos no projeto.</p>
+          <div class="historia__botoes">
+            <button class="botao botao--tinta" type="button" data-avancar aria-controls="arquivo-exemplo">
+              <span data-cena="entrada">Organizar um exemplo</span>
+              <span data-cena="guardado" hidden>Marcar como enviada</span>
+              <span data-cena="enviado" hidden>Ver na ficha do cliente</span>
+              <svg class="ic" aria-hidden="true"><use href="#nv-seta" /></svg>
+            </button>
+            <button class="botao botao--contorno" type="button" data-ir-vitrine="cliente" data-destino-grupo="orcamento" data-cena="entrada">Ver por dentro</button>
+            <button type="button" class="link-seta" data-refazer hidden>Recomeçar</button>
+          </div>
+          <small class="historia__nota">Simulação nesta página · Sem cadastro ou arquivos pessoais</small>
+          <a href="#exemplos" class="outras-areas">Conheça os nove espaços ↓</a>
+        </div>
+        <div class="arte" data-etapa="0">
+          <svg class="arcos" aria-hidden="true" viewBox="0 0 760 400" fill="none" preserveAspectRatio="none" stroke="url(#nv-grad)" stroke-width=".85"></svg>
+          <div class="cartao-loja">
+            <div class="loja-foto">
+              <span>Studio Vera &nbsp; / &nbsp; Projeto</span><strong>Loja nova</strong>
+              <small>Em andamento</small>
+            </div>
+            <dl class="loja-valores">
+              <div><dt>Orçamento</dt><dd>R$ 18.400</dd></div>
+              <div><dt>Recebido</dt><dd data-recebido>R$ 9.200</dd></div>
+              <div><dt data-legenda-saldo>Em aberto</dt><dd data-saldo>R$ 9.200</dd></div>
+            </dl>
+            <div class="loja-arquivos">
+              <b>Orçamentos</b>
+              <div role="group" aria-label="Vista da prévia">
+                <button type="button" data-previa="contexto" aria-pressed="true">Contexto</button>
+                <button type="button" data-previa="lista" aria-pressed="false">Lista</button>
+              </div>
+            </div>
+            <div id="arquivo-exemplo" aria-live="polite" aria-atomic="true">
+              <div class="loja-linha" data-recente>
+                <img loading="lazy" src="./espacos/pdf.svg" width="32" height="32" alt="" />
+                <span><b data-nome-pdf="OR_revisado_2026-09-28.pdf">Versão 3</b><small>28 de setembro</small></span>
+                <strong>Mais recente</strong>
+              </div>
+              <div class="loja-linha">
+                <img loading="lazy" src="./espacos/pdf.svg" width="32" height="32" alt="" />
+                <span><b data-nome-pdf="OR_final_2026-09-26.pdf">Versão 2</b><small>26 de setembro</small></span>
+                <strong class="enviada" data-marca-envio><span class="so-leitor">Marcada como enviada</span><span aria-hidden="true">✓ Enviada</span></strong>
+                <strong data-cena="guardado" hidden>Guardada</strong>
+              </div>
+            </div>
+            <div class="loja-rodape">
+              <span data-cena="guardado" hidden>O PDF foi guardado em Orçamento.</span>
+              <button class="link-seta" type="button" data-ir-vitrine="cliente" data-destino-grupo="orcamento" data-abrir-loja>Abrir ficha do projeto <svg aria-hidden="true"><use href="#nv-seta" /></svg></button>
+            </div>
+          </div>
+          <div class="lembrete-loja"><img loading="lazy" src="./espacos/tarefas.svg" width="36" height="36" alt="" /><span>Pagamento<b data-passo-saldo>Guardar comprovante</b></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="escolha-espaco" id="exemplos" tabindex="-1" aria-labelledby="espacos-titulo">
+      <div class="espacos-intro">
+        <div>
+          <h2 id="espacos-titulo">E o que mais você quer organizar?</h2>
+          <p>Comece com um modelo ou dê seus próprios nomes às coisas. Você escolhe as ferramentas de cada espaço.</p>
+        </div>
+        <button type="button" data-personalizar class="link-seta">Montar do meu jeito <svg aria-hidden="true"><use href="#nv-seta" /></svg></button>
+      </div>
+      <div class="escolha-espaco__abas" role="tablist" aria-label="Espaços do Nimbo">
+        <button type="button" role="tab" id="escolher-clientes" data-escolher-espaco="clientes" aria-controls="exemplo-clientes" aria-selected="true">
+          <img loading="lazy" src="./espacos/trabalho.svg" alt="" width="46" height="46" />Trabalho
+        </button>
+        <button type="button" role="tab" id="escolher-marcenaria" data-escolher-espaco="marcenaria" aria-controls="exemplo-marcenaria" aria-selected="false" tabindex="-1">
+          <img loading="lazy" src="./espacos/marcenaria.svg" alt="" width="46" height="46" data-tema-img data-src-claro="./espacos/marcenaria.svg" data-src-escuro="./espacos/marcenaria-escuro.svg" />Marcenaria
+        </button>
+        <button type="button" role="tab" id="escolher-arquitetura" data-escolher-espaco="arquitetura" aria-controls="exemplo-arquitetura" aria-selected="false" tabindex="-1">
+          <img loading="lazy" src="./espacos/arquitetura.svg" alt="" width="46" height="46" />Arquitetura
+        </button>
+        <button type="button" role="tab" id="escolher-fotografia" data-escolher-espaco="fotografia" aria-controls="exemplo-fotografia" aria-selected="false" tabindex="-1">
+          <img loading="lazy" src="./espacos/fotografia.svg" alt="" width="46" height="46" />Fotografia
+        </button>
+        <button type="button" role="tab" id="escolher-estudos" data-escolher-espaco="estudos" aria-controls="exemplo-estudos" aria-selected="false" tabindex="-1">
+          <img loading="lazy" src="./espacos/estudos.svg" alt="" width="46" height="46" />Estudos
+        </button>
+        <button type="button" role="tab" id="escolher-pessoal" data-escolher-espaco="pessoal" aria-controls="exemplo-pessoal" aria-selected="false" tabindex="-1">
+          <img loading="lazy" src="./espacos/pessoal.svg" alt="" width="46" height="46" data-tema-img data-src-claro="./espacos/pessoal.svg" data-src-escuro="./espacos/pessoal-escuro.svg" />Pessoal
+        </button>
+        <button type="button" role="tab" id="escolher-psicologia" data-escolher-espaco="psicologia" aria-controls="exemplo-psicologia" aria-selected="false" tabindex="-1">
+          <img loading="lazy" src="./espacos/psicologia.svg" alt="" width="46" height="46" data-tema-img data-src-claro="./espacos/psicologia.svg" data-src-escuro="./espacos/psicologia-escuro.svg" />Psicologia
+        </button>
+        <button type="button" role="tab" id="escolher-concursos" data-escolher-espaco="concursos" aria-controls="exemplo-concursos" aria-selected="false" tabindex="-1">
+          <img loading="lazy" src="./espacos/concursos.svg" alt="" width="46" height="46" data-tema-img data-src-claro="./espacos/concursos.svg" data-src-escuro="./espacos/concursos-escuro.svg" />Concursos
+        </button>
+        <button type="button" role="tab" id="escolher-outro" data-escolher-espaco="outro" aria-controls="exemplo-outro" aria-selected="false" tabindex="-1">
+          <img loading="lazy" src="./espacos/outro.svg" alt="" width="46" height="46" />Outro
+        </button>
+      </div>
+      <article class="escolha-espaco__painel" role="tabpanel" id="exemplo-clientes" data-painel-espaco="clientes" aria-labelledby="escolher-clientes">
+        <div>
+          <div class="chamada-curta">Trabalho e clientes</div>
+          <h3>O que falta acertar com a Studio Vera?</h3>
+          <div class="escolha-espaco__resumo" aria-live="polite" aria-atomic="true">
+            <p>Acompanhe o orçamento e os recebimentos na ficha de cada projeto.</p>
+            <p id="resultado-clientes" hidden>Guarde o comprovante e confira o pagamento na ficha.</p>
+          </div>
+          <div class="escolha-espaco__acoes">
+            <button type="button" class="botao botao--tinta" data-experimentar aria-expanded="false" aria-controls="resultado-clientes">Conferir situação</button>
+            <button type="button" class="link-seta" data-ir-vitrine="cliente">Ver ficha do cliente <svg aria-hidden="true"><use href="#i-seta" /></svg></button>
+          </div>
+        </div>
+        <div class="resumo-modelo">
+          <div class="modelo-titulo"><img loading="lazy" src="./espacos/trabalho.svg" alt="" width="42" height="42" /><div><small>Studio Vera</small><strong>Loja nova</strong></div></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/pdf.svg" alt="" width="27" height="27" /><span>Orçamento · v2</span><b>Enviada</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/contas.svg" alt="" width="27" height="27" /><span data-rotulo-saldo>Saldo em aberto</span><b data-saldo>R$ 9.200</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/tarefas.svg" alt="" width="27" height="27" /><span data-passo-saldo>Guardar comprovante</span><b data-situacao-saldo>Na Entrada</b></div>
+        </div>
+      </article>
+      <article class="escolha-espaco__painel" role="tabpanel" id="exemplo-marcenaria" data-painel-espaco="marcenaria" aria-labelledby="escolher-marcenaria" hidden>
+        <div>
+          <div class="chamada-curta">Cliente e projeto</div>
+          <h3>Já posso montar a bancada?</h3>
+          <div class="escolha-espaco__resumo" aria-live="polite" aria-atomic="true">
+            <p>Reúna as medidas, as fotos e o modelo dos eletros antes de iniciar a montagem.</p>
+            <p id="resultado-marcenaria" hidden>Bancada de 2,40 m por 62 cm. Confira o recorte da cuba antes da montagem.</p>
+          </div>
+          <div class="escolha-espaco__acoes">
+            <button type="button" class="botao botao--tinta" data-experimentar aria-expanded="false" aria-controls="resultado-marcenaria">Conferir medidas</button>
+          </div>
+        </div>
+        <div class="resumo-modelo">
+          <div class="modelo-titulo"><img loading="lazy" src="./espacos/marcenaria.svg" alt="" width="42" height="42" data-tema-img data-src-claro="./espacos/marcenaria.svg" data-src-escuro="./espacos/marcenaria-escuro.svg" /><div><small>Família Duarte</small><strong>Varanda gourmet</strong></div></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/projetos.svg" alt="" width="27" height="27" /><span>Bancada</span><b>2,40 m</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/arquivos.svg" alt="" width="27" height="27" /><span>Fotos do local</span><b>6 arquivos</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/agenda.svg" alt="" width="27" height="27" /><span>Montagem</span><b>Sexta, 8h</b></div>
+        </div>
+      </article>
+      <article class="escolha-espaco__painel" role="tabpanel" id="exemplo-arquitetura" data-painel-espaco="arquitetura" aria-labelledby="escolher-arquitetura" hidden>
+        <div>
+          <div class="chamada-curta">Cliente e projeto</div>
+          <h3>Qual planta foi para aprovação?</h3>
+          <div class="escolha-espaco__resumo" aria-live="polite" aria-atomic="true">
+            <p>Separe levantamento, anteprojeto e desenhos executivos com o histórico de cada revisão.</p>
+            <p id="resultado-arquitetura" hidden>A revisão 3 foi enviada ao cliente. A revisão 4 aguarda conferência do escritório.</p>
+          </div>
+          <div class="escolha-espaco__acoes">
+            <button type="button" class="botao botao--tinta" data-experimentar aria-expanded="false" aria-controls="resultado-arquitetura">Ver revisões</button>
+          </div>
+        </div>
+        <div class="resumo-modelo">
+          <div class="modelo-titulo"><img loading="lazy" src="./espacos/arquitetura.svg" alt="" width="42" height="42" /><div><small>Estúdio Prado</small><strong>Casa do lago</strong></div></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/pdf.svg" alt="" width="27" height="27" /><span>Planta baixa · v4</span><b>Em revisão</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/pdf.svg" alt="" width="27" height="27" /><span>Planta baixa · v3</span><b>Enviada</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/agenda.svg" alt="" width="27" height="27" /><span>Reunião</span><b>Quinta, 14h</b></div>
+        </div>
+      </article>
+      <article class="escolha-espaco__painel" role="tabpanel" id="exemplo-fotografia" data-painel-espaco="fotografia" aria-labelledby="escolher-fotografia" hidden>
+        <div>
+          <div class="chamada-curta">Cliente e ensaio</div>
+          <h3>Quais fotos seguem para edição?</h3>
+          <div class="escolha-espaco__resumo" aria-live="polite" aria-atomic="true">
+            <p>Mantenha arquivos brutos, seleção e imagens finalizadas no ensaio certo.</p>
+            <p id="resultado-fotografia" hidden>Das 12 fotos selecionadas, oito estão prontas e quatro ainda precisam de ajustes.</p>
+          </div>
+          <div class="escolha-espaco__acoes">
+            <button type="button" class="botao botao--tinta" data-experimentar aria-expanded="false" aria-controls="resultado-fotografia">Consultar seleção</button>
+          </div>
+        </div>
+        <div class="resumo-modelo">
+          <div class="modelo-titulo"><img loading="lazy" src="./espacos/fotografia.svg" alt="" width="42" height="42" /><div><small>Ateliê Nina</small><strong>Coleção primavera</strong></div></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/arquivos.svg" alt="" width="27" height="27" /><span>Brutos</span><b>84 fotos</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/projetos.svg" alt="" width="27" height="27" /><span>Seleção</span><b>12 fotos</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/tarefas.svg" alt="" width="27" height="27" /><span>Para editar</span><b>4 fotos</b></div>
+        </div>
+      </article>
+      <article class="escolha-espaco__painel" role="tabpanel" id="exemplo-estudos" data-painel-espaco="estudos" aria-labelledby="escolher-estudos" hidden>
+        <div>
+          <div class="chamada-curta">Disciplina e trabalho</div>
+          <h3>Qual é a próxima entrega?</h3>
+          <div class="escolha-espaco__resumo" aria-live="polite" aria-atomic="true">
+            <p>Organize as disciplinas da faculdade ou de um curso. Guarde enunciados, referências, rascunhos e correções.</p>
+            <p id="resultado-estudos" hidden>Entregar a resenha do capítulo 3 na sexta-feira. O texto e o rascunho estão na pasta da disciplina.</p>
+          </div>
+          <div class="escolha-espaco__acoes">
+            <button type="button" class="botao botao--tinta" data-experimentar aria-expanded="false" aria-controls="resultado-estudos">Ver próxima entrega</button>
+          </div>
+        </div>
+        <div class="resumo-modelo">
+          <div class="modelo-titulo"><img loading="lazy" src="./espacos/estudos.svg" alt="" width="42" height="42" /><div><small>Metodologia</small><strong>Resenha do capítulo 3</strong></div></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/arquivos.svg" alt="" width="27" height="27" /><span>Referências</span><b>3 textos</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/notas.svg" alt="" width="27" height="27" /><span>Rascunho</span><b>Em revisão</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/agenda.svg" alt="" width="27" height="27" /><span>Entrega</span><b>Sexta</b></div>
+        </div>
+      </article>
+      <article class="escolha-espaco__painel" role="tabpanel" id="exemplo-pessoal" data-painel-espaco="pessoal" aria-labelledby="escolher-pessoal" hidden>
+        <div>
+          <div class="chamada-curta">Pessoal e casa</div>
+          <h3>O que vence nesta semana?</h3>
+          <div class="escolha-espaco__resumo" aria-live="polite" aria-atomic="true">
+            <p>Organize as contas, fotos e documentos da casa por área e coleção.</p>
+            <p id="resultado-pessoal" hidden>A internet vence amanhã. A apólice do carro está na coleção Seguro, dentro da área Carro.</p>
+          </div>
+          <div class="escolha-espaco__acoes">
+            <button type="button" class="botao botao--tinta" data-experimentar aria-expanded="false" aria-controls="resultado-pessoal">Consultar vencimento</button>
+          </div>
+        </div>
+        <div class="resumo-modelo">
+          <div class="modelo-titulo"><img loading="lazy" src="./espacos/pessoal.svg" alt="" width="42" height="42" data-tema-img data-src-claro="./espacos/pessoal.svg" data-src-escuro="./espacos/pessoal-escuro.svg" /><div><small>Casa</small><strong>Próximos dias</strong></div></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/contas.svg" alt="" width="27" height="27" /><span>Internet</span><b>Amanhã</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/pdf.svg" alt="" width="27" height="27" /><span>Renovar seguro</span><b>Quinta</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/contas.svg" alt="" width="27" height="27" /><span>Fatura do cartão</span><b>Sexta</b></div>
+        </div>
+      </article>
+      <article class="escolha-espaco__painel" role="tabpanel" id="exemplo-psicologia" data-painel-espaco="psicologia" aria-labelledby="escolher-psicologia" hidden>
+        <div>
+          <div class="chamada-curta">Psicologia e clínica</div>
+          <h3>Qual é o próximo horário?</h3>
+          <div class="escolha-espaco__resumo" aria-live="polite" aria-atomic="true">
+            <p>Consulte a agenda e a biblioteca de estudos. Os atendimentos têm um cofre com acesso próprio.</p>
+            <p id="resultado-psicologia" hidden>Quinta-feira, às 14h. Há um intervalo às 15h e um horário reservado para supervisão às 16h.</p>
+          </div>
+          <div class="escolha-espaco__acoes">
+            <button type="button" class="botao botao--tinta" data-experimentar aria-expanded="false" aria-controls="resultado-psicologia">Consultar agenda</button>
+          </div>
+        </div>
+        <div class="resumo-modelo">
+          <div class="modelo-titulo"><img loading="lazy" src="./espacos/psicologia.svg" alt="" width="42" height="42" data-tema-img data-src-claro="./espacos/psicologia.svg" data-src-escuro="./espacos/psicologia-escuro.svg" /><div><small>Agenda fictícia</small><strong>Quinta-feira</strong></div></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/agenda.svg" alt="" width="27" height="27" /><span>Atendimento</span><b>14h</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/agenda.svg" alt="" width="27" height="27" /><span>Intervalo</span><b>15h</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/notas.svg" alt="" width="27" height="27" /><span>Supervisão</span><b>16h</b></div>
+        </div>
+      </article>
+      <article class="escolha-espaco__painel" role="tabpanel" id="exemplo-concursos" data-painel-espaco="concursos" aria-labelledby="escolher-concursos" hidden>
+        <div>
+          <div class="chamada-curta">Prova e tempo disponível</div>
+          <h3>Tenho 40 minutos. O que estudo hoje?</h3>
+          <div class="escolha-espaco__resumo" aria-live="polite" aria-atomic="true">
+            <p>Escolha a prova e diga quanto tempo tem. O plano reúne prática e revisão dos seus erros.</p>
+            <p id="resultado-concursos" hidden>Seu plano de 40 minutos reserva 15 min para Português, 15 min para Matemática e 10 min para rever os erros.</p>
+          </div>
+          <div class="escolha-espaco__acoes">
+            <button type="button" class="botao botao--tinta" data-experimentar aria-expanded="false" aria-controls="resultado-concursos">Ver plano do dia</button>
+            <button type="button" class="link-seta" data-ir-vitrine="concursos">Ver placar <svg aria-hidden="true"><use href="#i-seta" /></svg></button>
+          </div>
+        </div>
+        <div class="resumo-modelo">
+          <div class="modelo-titulo"><img loading="lazy" src="./espacos/concursos.svg" alt="" width="42" height="42" data-tema-img data-src-claro="./espacos/concursos.svg" data-src-escuro="./espacos/concursos-escuro.svg" /><div><small>Prova de exemplo</small><strong>Plano de hoje · 40 min</strong></div></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/notas.svg" alt="" width="27" height="27" /><span>Português</span><b>15 min</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/tarefas.svg" alt="" width="27" height="27" /><span>Matemática</span><b>15 min</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/agenda.svg" alt="" width="27" height="27" /><span>Rever erros</span><b>10 min</b></div>
+        </div>
+      </article>
+      <article class="escolha-espaco__painel" role="tabpanel" id="exemplo-outro" data-painel-espaco="outro" aria-labelledby="escolher-outro" hidden>
+        <div>
+          <div class="chamada-curta">Um espaço do seu jeito</div>
+          <h3>E se a sua rotina for diferente?</h3>
+          <div class="escolha-espaco__resumo" aria-live="polite" aria-atomic="true">
+            <p>Em Outro, você escolhe os nomes e as ferramentas. Compare três maneiras de organizar um espaço.</p>
+            <p id="resultado-outro" hidden>Ao criar um espaço, escolha Outro. Digite os nomes que você usa para os dois níveis e ative só as ferramentas necessárias.</p>
+          </div>
+          <div class="escolha-espaco__acoes">
+            <button type="button" class="botao botao--tinta" data-experimentar aria-expanded="false" aria-controls="resultado-outro">Ver como criar</button>
+          </div>
+          <fieldset data-modelo-livre>
+            <legend>Experimente outra rotina</legend>
+            <button type="button" data-rotina="ceramica" aria-pressed="true">Cerâmica</button>
+            <button type="button" data-rotina="viagem" aria-pressed="false">Viagem</button>
+            <button type="button" data-rotina="leitura" aria-pressed="false">Clube de leitura</button>
+          </fieldset>
+        </div>
+        <div class="resumo-modelo" aria-live="polite" aria-atomic="true">
+          <div class="modelo-titulo"><img loading="lazy" src="./espacos/outro.svg" alt="" width="42" height="42" /><div><small>Oficina de cerâmica</small><strong>Turma de sábado</strong></div></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/projetos.svg" alt="" width="27" height="27" /><span>Encontro</span><b>Esmaltação</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/agenda.svg" alt="" width="27" height="27" /><span>Queima</span><b>Sábado, 10h</b></div>
+          <div class="modelo-linha"><img loading="lazy" src="./espacos/notas.svg" alt="" width="27" height="27" /><span>Referências</span><b>3 notas</b></div>
+        </div>
+      </article>
+      <p class="escolha-espaco__nota">Prévias fictícias. No app, Trabalho, Marcenaria, Arquitetura, Fotografia, Pessoal e Estudos oferecem a opção “Ver com exemplos”.</p>
+    </section>
+
+    <section class="dentro" id="dentro" aria-labelledby="dentro-titulo">
+      <div class="faixa faixa--centro">
+        <h2 id="dentro-titulo">Por dentro do Nimbo</h2>
+        <div class="abas" role="tablist" aria-label="Telas do app" data-abas>
+          <button type="button" role="tab" id="aba-entrada" aria-controls="legenda-entrada" aria-selected="true" data-aba="entrada">Entrada</button>
+          <button type="button" role="tab" id="aba-cliente" aria-controls="legenda-cliente" aria-selected="false" tabindex="-1" data-aba="cliente">Cliente e arquivos</button>
+          <button type="button" role="tab" id="aba-projetos" aria-controls="legenda-projetos" aria-selected="false" tabindex="-1" data-aba="projetos">Projetos</button>
+          <button type="button" role="tab" id="aba-hoje" aria-controls="legenda-hoje" aria-selected="false" tabindex="-1" data-aba="hoje">Hoje</button>
+          <button type="button" role="tab" id="aba-concursos" aria-controls="legenda-concursos" aria-selected="false" tabindex="-1" data-aba="concursos">Concursos</button>
+        </div>
+      </div>
+
+      <div class="vitrine" data-vitrine>
+        <div class="vitrine__moldura" data-moldura>
+          <div class="app" data-app data-tela-ativa="entrada" data-espaco-ativo="trabalho">
+            <aside class="app__lateral" aria-hidden="true">
+              <div class="app__marca">
+                <img loading="lazy" src="./nimbo.svg" alt="Nimbo" width="106" height="28" data-tema-img data-src-claro="./nimbo.svg" data-src-escuro="./nimbo-escuro.svg" />
+                <svg class="app__recolher"><use href="#i-recolher" /></svg>
+              </div>
+              <div class="app__menu-bloco app__menu-trabalho">
+                <ul class="app__nav app__mosaico">
+                  <li data-nav="hoje"><svg><use href="#i-hoje" /></svg><span>Hoje</span></li>
+                  <li data-nav="entrada"><svg><use href="#i-entrada" /></svg><span>Entrada</span><b class="app__selo">6</b></li>
+                  <li data-nav="projetos"><svg><use href="#i-projetos" /></svg><span>Projetos</span></li>
+                  <li data-nav="cliente"><svg><use href="#i-clientes" /></svg><span>Clientes</span></li>
+                </ul>
+                <p class="app__grupo">ORGANIZAÇÃO</p>
+                <ul class="app__nav">
+                  <li><svg><use href="#i-agenda" /></svg>Calendário</li>
+                  <li><svg><use href="#i-carteira" /></svg>Contas</li>
+                  <li><svg><use href="#i-tarefa" /></svg>Tarefas</li>
+                </ul>
+                <p class="app__grupo">ACERVO</p>
+                <ul class="app__nav">
+                  <li><svg><use href="#i-arquivos" /></svg>Arquivos</li>
+                  <li><svg><use href="#i-nota" /></svg>Notas</li>
+                  <li><svg><use href="#i-diagrama" /></svg>Diagramas</li>
+                </ul>
+                <ul class="app__nav app__nav--pe">
+                  <li><svg><use href="#i-ajustes" /></svg>Configurações</li>
+                </ul>
+                <div class="app__espaco">
+                  <svg><use href="#i-pasta" /></svg>
+                  <span><b>Trabalho</b><i>…Nimbo\trabalho</i></span>
+                </div>
+              </div>
+
+              <div class="app__menu-bloco app__menu-concursos">
+                <ul class="app__nav app__mosaico">
+                  <li><svg><use href="#i-hoje" /></svg><span>Hoje</span></li>
+                  <li data-nav="concursos"><svg><use href="#i-alvo" /></svg><span>Plano</span></li>
+                  <li><svg><use href="#i-livro" /></svg><span>Edital</span></li>
+                  <li><svg><use href="#i-relogio" /></svg><span>Simulados</span></li>
+                </ul>
+                <p class="app__grupo">ESTUDO</p>
+                <ul class="app__nav">
+                  <li><svg><use href="#i-tarefa" /></svg>Questões</li>
+                  <li><svg><use href="#i-duvida" /></svg>Caderno de erros</li>
+                  <li><svg><use href="#i-raio" /></svg>Aulão</li>
+                  <li><svg><use href="#i-nota" /></svg>Material</li>
+                </ul>
+                <p class="app__grupo">EDITAIS</p>
+                <ul class="app__nav">
+                  <li><svg><use href="#i-trofeu" /></svg>TJ-SP Escrevente</li>
+                  <li><svg><use href="#i-graduacao" /></svg>TRT-2 Técnico</li>
+                </ul>
+                <ul class="app__nav app__nav--pe">
+                  <li><svg><use href="#i-ajustes" /></svg>Configurações</li>
+                </ul>
+                <div class="app__espaco">
+                  <svg><use href="#i-pasta" /></svg>
+                  <span><b>Concursos</b><i>…Nimbo\concursos</i></span>
+                </div>
+              </div>
+            </aside>
+
+            <div class="app__corpo">
+              <div class="app__topo" aria-hidden="true">
+                <span class="app__chip app__chip--trabalho"><b>T</b>Trabalho</span>
+                <span class="app__chip app__chip--concursos"><b>C</b>Concursos</span>
+                <span class="app__mais"><svg><use href="#i-mais" /></svg></span>
+                <span class="app__busca"><svg><use href="#i-busca" /></svg>Buscar em todo o espaço…<kbd>Ctrl K</kbd></span>
+                <span class="app__botao"><svg><use href="#i-enviar" /></svg>Enviar arquivos</span>
+                <svg class="app__icone"><use href="#i-sino" /></svg>
+                <span class="app__avatar"><svg><use href="#i-pessoa" /></svg></span>
+              </div>
+
+              <div class="app__telas">
+                <!-- Entrada -->
+                <section class="tela" data-tela="entrada" aria-hidden="true">
+                  <div class="tela__cabeca">
+                    <div>
+                      <h3>Entrada</h3>
+                      <p>O que chegou e ainda não foi guardado. Nada vai para o projeto sem você confirmar.</p>
+                    </div>
+                  </div>
+                  <div class="entrada-app">
+                    <div class="lote">
+                      <div class="lote__cabeca">
+                        <div>
+                          <b>Chegaram 6 arquivos</b>
+                          <span>4 prontos · 2 sem projeto</span>
+                        </div>
+                        <span class="pilula pilula--acao"><svg><use href="#i-check" /></svg>Guardar o pronto</span>
+                      </div>
+                      <div class="grupo grupo--pronto">
+                        <span class="grupo__sinal"><svg><use href="#i-check" /></svg></span>
+                        <span class="grupo__minis"><i class="mini mini--papel"></i><i class="mini mini--papel"></i><i class="mini mini--tela"></i></span>
+                        <span class="grupo__texto"><b>3 · Studio Vera · Loja nova</b><span>orçamento, contrato e comprovante · prontos para guardar</span></span>
+                        <span class="pilula">Ver os 3</span>
+                      </div>
+                      <div class="grupo grupo--pronto">
+                        <span class="grupo__sinal"><svg><use href="#i-check" /></svg></span>
+                        <span class="grupo__minis"><i class="mini mini--som"></i></span>
+                        <span class="grupo__texto"><b>Áudio · Clínica Vita · Campanha de outubro</b><span>recado do cliente · pronto para guardar</span></span>
+                        <span class="pilula">Ver</span>
+                      </div>
+                      <div class="grupo grupo--falta">
+                        <span class="grupo__sinal"><svg><use href="#i-duvida" /></svg></span>
+                        <span class="grupo__minis"><i class="mini mini--foto"></i><i class="mini mini--video"></i></span>
+                        <span class="grupo__texto"><b>2 · Fotos e vídeos</b><span>falta escolher o projeto</span></span>
+                        <span class="pilula">Escolher o projeto</span>
+                      </div>
+                      <div class="selecao">
+                        <span class="selecao__marca"><svg><use href="#i-check" /></svg></span>
+                        <b>2 de 6 selecionados</b>
+                        <span class="selecao__para">Mandar os 2 para</span>
+                        <span class="pilula pilula--ativa">Casamento · Ana Prado <kbd>Alt 1</kbd></span>
+                        <span class="pilula"><svg><use href="#i-mais" /></svg>projeto</span>
+                      </div>
+                    </div>
+                    <aside class="inspetor">
+                      <div class="inspetor__previa">
+                        <div class="papel-previa">
+                          <b>ORÇAMENTO</b>
+                          <span>Studio Vera · Loja nova</span>
+                          <i></i><i></i><i></i><i class="curta"></i>
+                          <div class="papel-previa__tabela"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                          <em>Total R$ 18.400,00</em>
+                        </div>
+                      </div>
+                      <p class="inspetor__nome">orçamento FINAL certo (3).pdf</p>
+                      <div class="inspetor__linha"><b>3 arquivos</b><span class="selo selo--ok">prontos</span></div>
+                      <p class="inspetor__rotulo">Projeto</p>
+                      <div class="campo-app">Loja nova · Studio Vera</div>
+                      <p class="inspetor__rotulo">O que é</p>
+                      <div class="tipos">
+                        <span class="tipo tipo--ativo" style="--tipo: var(--t-orcamento)"><svg><use href="#i-orcamento" /></svg>Orçamento<kbd>1</kbd></span>
+                        <span class="tipo" style="--tipo: var(--t-contrato)"><svg><use href="#i-contrato" /></svg>Contrato<kbd>2</kbd></span>
+                        <span class="tipo" style="--tipo: var(--t-pagamento)"><svg><use href="#i-pagamento" /></svg>Pagamentos<kbd>3</kbd></span>
+                        <span class="tipo" style="--tipo: var(--t-foto)"><svg><use href="#i-foto" /></svg>Fotos<kbd>4</kbd></span>
+                        <span class="tipo" style="--tipo: var(--t-video)"><svg><use href="#i-video" /></svg>Vídeos<kbd>5</kbd></span>
+                        <span class="tipo" style="--tipo: var(--t-audio)"><svg><use href="#i-audio" /></svg>Áudios<kbd>6</kbd></span>
+                      </div>
+                    </aside>
+                  </div>
+                </section>
+
+                <!-- Projetos -->
+                <section class="tela" data-tela="projetos" aria-hidden="true">
+                  <div class="tela__cabeca">
+                    <div>
+                      <h3>Projetos</h3>
+                      <p>6 projetos em andamento</p>
+                    </div>
+                    <div class="tela__acoes">
+                      <span class="vistas"><span class="vistas__ativa"><svg><use href="#i-quadro" /></svg>Quadro</span><span><svg><use href="#i-lista" /></svg>Lista</span><span><svg><use href="#i-tabela" /></svg>Tabela</span><span><svg><use href="#i-agenda" /></svg>Calendário</span></span>
+                      <span class="pilula pilula--acao"><svg><use href="#i-mais" /></svg>Novo projeto</span>
+                    </div>
+                  </div>
+                  <div class="filtros">
+                    <span class="filtros__busca"><svg><use href="#i-busca" /></svg>Filtrar por cliente, projeto, código…<kbd>/</kbd></span>
+                    <span class="pilula">Só pendências</span>
+                    <span class="pilula"><svg><use href="#i-bandeira" /></svg>Prioridade</span>
+                    <span class="pilula"><svg><use href="#i-quadro" /></svg>Etapa</span>
+                    <span class="pilula"><svg><use href="#i-olho" /></svg>Exibir</span>
+                  </div>
+                  <div class="colunas">
+                    <div class="coluna" style="--etapa: var(--e1)">
+                      <div class="coluna__cabeca"><i></i><b>Contato</b><span>2</span><svg><use href="#i-pontos" /></svg></div>
+                      <div class="cartao">
+                        <div class="cartao__topo"><b>Catálogo 2027</b><span>R$ 6.800</span></div>
+                        <p class="cartao__quem"><i class="av av--1">CA</i>Café Aurora</p>
+                        <div class="cartao__pe"><span><svg><use href="#i-relogio" /></svg>2 d</span></div>
+                      </div>
+                      <div class="cartao">
+                        <div class="cartao__topo"><b>Ensaio da equipe</b><span>R$ 3.200</span></div>
+                        <p class="cartao__quem"><i class="av av--2">CV</i>Clínica Vita</p>
+                        <p class="cartao__proxima"><svg><use href="#i-seta" /></svg>Mandar a proposta</p>
+                        <div class="cartao__pe"><span><svg><use href="#i-relogio" /></svg>0 d</span></div>
+                      </div>
+                    </div>
+                    <div class="coluna" style="--etapa: var(--e2)">
+                      <div class="coluna__cabeca"><i></i><b>Proposta</b><span>1</span><svg><use href="#i-pontos" /></svg></div>
+                      <div class="cartao">
+                        <div class="cartao__topo"><b>Casamento</b><span>R$ 14.500</span></div>
+                        <p class="cartao__quem"><i class="av av--3">AP</i>Ana Prado</p>
+                        <p class="cartao__proxima"><svg><use href="#i-seta" /></svg>Proposta enviada ao cliente</p>
+                        <div class="cartao__pe"><span><svg><use href="#i-tarefa" /></svg>1</span><span><svg><use href="#i-clipe" /></svg>4</span><span><svg><use href="#i-relogio" /></svg>3 d</span></div>
+                      </div>
+                    </div>
+                    <div class="coluna" style="--etapa: var(--e3)">
+                      <div class="coluna__cabeca"><i></i><b>Em andamento</b><span>2</span><svg><use href="#i-pontos" /></svg></div>
+                      <div class="cartao">
+                        <div class="cartao__topo"><b>Loja nova</b><span>R$ 18.400</span></div>
+                        <p class="cartao__quem"><i class="av av--4">SV</i>Studio Vera</p>
+                        <p class="cartao__proxima"><svg><use href="#i-seta" /></svg><span data-status-loja>Sinal recebido</span></p>
+                        <div class="cartao__pe"><span><svg><use href="#i-tarefa" /></svg>2</span><span><svg><use href="#i-clipe" /></svg><span data-total-arquivos>10</span></span><span><svg><use href="#i-relogio" /></svg>1 d</span></div>
+                      </div>
+                      <div class="cartao">
+                        <div class="cartao__topo"><b>Campanha de outubro</b><span>R$ 9.600</span></div>
+                        <p class="cartao__quem"><i class="av av--2">CV</i>Clínica Vita</p>
+                        <p class="cartao__proxima"><svg><use href="#i-seta" /></svg>Aprovar as peças</p>
+                        <div class="cartao__pe"><span><svg><use href="#i-clipe" /></svg>6</span><span><svg><use href="#i-relogio" /></svg>4 d</span></div>
+                      </div>
+                    </div>
+                    <div class="coluna" style="--etapa: var(--e4)">
+                      <div class="coluna__cabeca"><i></i><b>Revisão</b><span>1</span><svg><use href="#i-pontos" /></svg></div>
+                      <div class="cartao">
+                        <div class="cartao__topo"><b>Relatório anual</b><span>R$ 7.200</span></div>
+                        <p class="cartao__quem"><i class="av av--5">IL</i>Instituto Lumiar</p>
+                        <p class="cartao__proxima"><svg><use href="#i-seta" /></svg>Versão 2 enviada</p>
+                        <div class="cartao__pe"><span><svg><use href="#i-clipe" /></svg>3</span><span><svg><use href="#i-relogio" /></svg>6 d</span></div>
+                      </div>
+                    </div>
+                    <div class="coluna" style="--etapa: var(--e5)">
+                      <div class="coluna__cabeca"><i></i><b>Entregue</b><span>2</span><svg><use href="#i-pontos" /></svg></div>
+                      <div class="cartao">
+                        <div class="cartao__topo"><b>Cardápio novo</b><span>R$ 2.900</span></div>
+                        <p class="cartao__quem"><i class="av av--1">CA</i>Café Aurora</p>
+                        <div class="cartao__pe"><span><svg><use href="#i-clipe" /></svg>5</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- Hoje -->
+                <section class="tela" data-tela="hoje" aria-hidden="true">
+                  <div class="tela__cabeca">
+                    <div>
+                      <h3>Hoje</h3>
+                      <p>sexta-feira, 2 de outubro</p>
+                    </div>
+                    <div class="tela__acoes">
+                      <span class="pilula"><svg><use href="#i-lua" /></svg>Fechar o dia</span>
+                      <span class="pilula pilula--acao"><svg><use href="#i-mais" /></svg>Novo projeto</span>
+                    </div>
+                  </div>
+                  <div class="hoje-app">
+                    <div class="hoje-app__principal">
+                      <p class="hoje-app__frase" data-foco-resumo>2 projetos pedem você hoje</p>
+                      <div class="anotar"><svg><use href="#i-lapis" /></svg>Anotar… ex.: “ligar para a Ana amanhã”<kbd>N</kbd></div>
+                      <p class="bloco-titulo"><svg><use href="#i-alvo" /></svg><b>Agora</b><span data-foco-contagem>2 em foco, de 5</span></p>
+                      <div class="foco">
+                        <div class="foco__item">
+                          <span class="foco__n" data-foco-loja>1</span>
+                          <span class="foco__texto"><b>Loja nova <span>· Studio Vera</span></b><span><svg><use href="#i-seta" /></svg><span data-passo-saldo>Guardar comprovante</span></span></span>
+                          <span class="pilula pilula--clara"><svg><use href="#i-conversa" /></svg><span data-situacao-saldo>Na Entrada</span></span>
+                        </div>
+                        <div class="foco__item">
+                          <span class="foco__n">2</span>
+                          <span class="foco__texto"><b>Casamento <span>· Ana Prado</span></b><span><svg><use href="#i-seta" /></svg>Versão nova do roteiro ainda não foi para o cliente</span></span>
+                          <span class="pilula pilula--clara">Marcar como enviada</span>
+                        </div>
+                      </div>
+                      <p class="bloco-titulo"><svg><use href="#i-carteira" /></svg><b>Carteira</b><span>arraste para reordenar</span></p>
+                      <div class="etapas-chips">
+                        <span style="--etapa: var(--e1)">Contato <b>2</b></span>
+                        <span style="--etapa: var(--e2)">Proposta <b>1</b></span>
+                        <span style="--etapa: var(--e3)">Em andamento <b>2</b></span>
+                        <span style="--etapa: var(--e4)">Revisão <b>1</b></span>
+                        <span style="--etapa: var(--e5)">Entregue <b>2</b></span>
+                      </div>
+                      <div class="fila">
+                        <div class="fila__item"><svg class="fila__pega"><use href="#i-pegar" /></svg><span class="fila__n">3</span><span class="fila__texto"><b>Campanha de outubro <span>· Clínica Vita</span></b><span>Aprovar as peças</span></span><span class="selo">1 de 2 para avançar</span><svg class="fila__icone"><use href="#i-ampulheta" /></svg><svg class="fila__icone"><use href="#i-subir" /></svg></div>
+                        <div class="fila__item"><svg class="fila__pega"><use href="#i-pegar" /></svg><span class="fila__n">4</span><span class="fila__texto"><b>Relatório anual <span>· Instituto Lumiar</span></b><span>Versão 2 enviada</span></span><span class="selo">0 de 1 para avançar</span><svg class="fila__icone"><use href="#i-ampulheta" /></svg><svg class="fila__icone"><use href="#i-subir" /></svg></div>
+                        <div class="fila__item"><svg class="fila__pega"><use href="#i-pegar" /></svg><span class="fila__n">5</span><span class="fila__texto"><b>Ensaio da equipe <span>· Clínica Vita</span></b><span>Mandar a proposta</span></span><span class="selo">0 de 1 para avançar</span><svg class="fila__icone"><use href="#i-ampulheta" /></svg><svg class="fila__icone"><use href="#i-subir" /></svg></div>
+                      </div>
+                    </div>
+                    <aside class="hoje-app__lado">
+                      <p class="bloco-titulo"><svg><use href="#i-agenda" /></svg><b>O dia</b></p>
+                      <ol class="dia">
+                        <li><time>10:00</time><span><b>Reunião</b>Ana Prado · Casamento</span></li>
+                        <li class="dia__agora"><time>13:40</time><span><b>Agora</b></span></li>
+                        <li><time>14:30</time><span><b>Entregar a proposta</b>Café Aurora · Catálogo 2027</span></li>
+                        <li><time>16:00</time><span><b>Ligar</b>Clínica Vita · Campanha de outubro</span></li>
+                      </ol>
+                      <p class="bloco-titulo"><svg><use href="#i-entrada" /></svg><b>Chegou hoje</b><span>4 guardados</span></p>
+                      <ul class="chegou">
+                        <li style="--tipo: var(--t-orcamento)"><i></i><span><b>OR_revisado_2026-09-28.pdf</b>Studio Vera · Loja nova</span></li>
+                        <li style="--tipo: var(--t-audio)"><i></i><span><b>AU_recado-do-cliente_2026-10-02.opus</b>Clínica Vita</span></li>
+                        <li style="--tipo: var(--t-foto)"><i></i><span><b>FT_referencia_2026-10-02.jpg</b>Ana Prado · Casamento</span></li>
+                      </ul>
+                    </aside>
+                  </div>
+                </section>
+                <!-- Cliente e arquivos -->
+                <section class="tela" data-tela="cliente" aria-label="Projeto de exemplo da Studio Vera" hidden>
+                  <div class="tela__cabeca cli-cabeca">
+                    <div>
+                      <p class="cli-migalha">Clientes / Studio Vera · <code>T-0007</code></p>
+                      <div class="cli-titulo-linha">
+                        <h3>Loja nova</h3>
+                        <span class="selo selo--ok">Sua vez · desde hoje</span>
+                      </div>
+                    </div>
+                    <div class="tela__acoes" aria-hidden="true">
+                      <span class="pilula"><svg><use href="#i-pasta-aberta" /></svg>Abrir a pasta</span>
+                      <span class="pilula pilula--acao"><svg><use href="#i-enviar" /></svg>Enviar</span>
+                    </div>
+                  </div>
+
+                  <div class="cli-faixa">
+                    <div>
+                      <span>Etapa</span>
+                      <b>Em andamento</b>
+                      <i class="cli-passos"><em class="on"></em><em class="on"></em><em class="on"></em><em></em><em></em></i>
+                    </div>
+                    <div>
+                      <span>Próximo</span>
+                      <b>Reunião · qui 14h</b>
+                      <small>Na agenda do espaço</small>
+                    </div>
+                    <div>
+                      <span>Entrega</span>
+                      <b>18 de outubro</b>
+                      <small>em 16 dias</small>
+                    </div>
+                    <div>
+                      <span>Valor</span>
+                      <b>R$ 18.400,00</b>
+                      <small class="cli-ok">R$ 9.200 em aberto</small>
+                    </div>
+                  </div>
+
+                  <div class="cli-grade">
+                    <div class="cli-arquivos">
+                      <div class="cli-arq-topo">
+                        <div>
+                          <b>Arquivos do projeto <span data-total-arquivos>10</span></b>
+                          <p id="descricao-vista">Abra um grupo para ver os arquivos.</p>
+                        </div>
+                        <div class="cli-vistas" role="group" aria-label="Visualização dos arquivos do projeto">
+                          <button type="button" data-vista-cliente="contexto" aria-pressed="true" aria-controls="cliente-contexto">
+                            <svg aria-hidden="true"><use href="#i-contexto" /></svg>Contexto
+                          </button>
+                          <button type="button" data-vista-cliente="lista" aria-pressed="false" aria-controls="cliente-lista">
+                            <svg aria-hidden="true"><use href="#i-lista" /></svg>Lista
+                          </button>
+                        </div>
+                      </div>
+                      <div id="cliente-contexto" aria-describedby="descricao-vista">
+                        <details data-grupo-cliente="orcamento" open style="--tipo: var(--t-orcamento)">
+                          <summary>
+                            <svg class="cli-seta" aria-hidden="true"><use href="#i-seta" /></svg>
+                            <span class="cli-grupo__pasta"><svg aria-hidden="true"><use href="#i-orcamento" /></svg></span>
+                            <strong>Orçamento</strong><small>2</small>
+                          </summary>
+                          <ul class="cli-cartoes" data-pasta="01_orcamento · Orçamento">
+                            <li data-arquivo-cliente>
+                              <div class="cli-previa" aria-hidden="true"><svg><use href="#i-orcamento" /></svg><span>PDF</span></div>
+                              <strong>Ajuste de medidas</strong>
+                              <code>OR_revisado_2026-09-28.pdf</code>
+                              <span class="cli-detalhe">Atual · v3</span>
+                            </li>
+                            <li data-arquivo-cliente>
+                              <div class="cli-previa" aria-hidden="true"><svg><use href="#i-orcamento" /></svg><span>PDF</span></div>
+                              <strong>Proposta inicial</strong>
+                              <code>OR_final_2026-09-26.pdf</code>
+                              <span class="cli-detalhe">Anterior · v2 · <b>Enviada</b></span>
+                            </li>
+                          </ul>
+                        </details>
+                        <details data-grupo-cliente="contrato" style="--tipo: var(--t-contrato)">
+                          <summary>
+                            <svg class="cli-seta" aria-hidden="true"><use href="#i-seta" /></svg>
+                            <span class="cli-grupo__pasta"><svg aria-hidden="true"><use href="#i-contrato" /></svg></span>
+                            <strong>Contrato</strong><small>1</small>
+                          </summary>
+                          <ul class="cli-cartoes" data-pasta="02_contrato · Contrato">
+                            <li data-arquivo-cliente>
+                              <div class="cli-previa" aria-hidden="true"><svg><use href="#i-contrato" /></svg><span>PDF</span></div>
+                              <strong>Contrato assinado</strong>
+                              <code>CT_assinado_2026-09-26.pdf</code>
+                              <span class="cli-detalhe">Assinado</span>
+                            </li>
+                          </ul>
+                        </details>
+                        <details data-grupo-cliente="pagamento" style="--tipo: var(--t-pagamento)">
+                          <summary>
+                            <svg class="cli-seta" aria-hidden="true"><use href="#i-seta" /></svg>
+                            <span class="cli-grupo__pasta"><svg aria-hidden="true"><use href="#i-pagamento" /></svg></span>
+                            <strong>Pagamentos</strong><small>1</small>
+                          </summary>
+                          <ul class="cli-cartoes" data-pasta="03_pagamentos · Pagamentos">
+                            <li data-arquivo-cliente>
+                              <div class="cli-previa" aria-hidden="true"><svg><use href="#i-pagamento" /></svg><span>JPEG</span></div>
+                              <strong>Comprovante do sinal</strong>
+                              <code>PG_sinal_2026-09-26.jpeg</code>
+                              <span class="cli-detalhe">R$ 9.200</span>
+                            </li>
+                            <li data-arquivo-cliente data-recibo-saldo hidden>
+                              <div class="cli-previa" aria-hidden="true"><svg><use href="#i-pagamento" /></svg><span>PDF</span></div>
+                              <strong>Comprovante do saldo</strong>
+                              <code>Comprovante do saldo.pdf</code>
+                              <span class="cli-detalhe">R$ 9.200</span>
+                            </li>
+                          </ul>
+                        </details>
+                        <details data-grupo-cliente="foto" style="--tipo: var(--t-foto)">
+                          <summary>
+                            <svg class="cli-seta" aria-hidden="true"><use href="#i-seta" /></svg>
+                            <span class="cli-grupo__pasta"><svg aria-hidden="true"><use href="#i-foto" /></svg></span>
+                            <strong>Fotos</strong><small>4</small>
+                          </summary>
+                          <ul class="cli-cartoes" data-pasta="04_fotos · Fotos">
+                            <li data-arquivo-cliente>
+                              <div class="cli-previa" aria-hidden="true"><svg viewBox="0 0 200 150"><use href="#loja-fachada" /></svg></div>
+                              <strong>Fachada</strong>
+                              <code>FT_referencia_2026-09-26.jpg</code>
+                              <span class="cli-detalhe">Entrada</span>
+                            </li>
+                            <li data-arquivo-cliente>
+                              <div class="cli-previa" aria-hidden="true"><svg viewBox="0 0 200 150"><use href="#loja-balcao" /></svg></div>
+                              <strong>Balcão</strong>
+                              <code>FT_balcao_2026-09-25.jpg</code>
+                              <span class="cli-detalhe">Recepção</span>
+                            </li>
+                            <li data-arquivo-cliente>
+                              <div class="cli-previa" aria-hidden="true"><svg viewBox="0 0 200 150"><use href="#loja-nichos" /></svg></div>
+                              <strong>Expositor</strong>
+                              <code>FT_nichos_2026-09-24.jpg</code>
+                              <span class="cli-detalhe">Vitrine</span>
+                            </li>
+                            <li data-arquivo-cliente>
+                              <div class="cli-previa" aria-hidden="true"><svg viewBox="0 0 200 150"><use href="#loja-lounge" /></svg></div>
+                              <strong>Sala de espera</strong>
+                              <code>FT_sala_2026-09-23.jpg</code>
+                              <span class="cli-detalhe">Recepção</span>
+                            </li>
+                          </ul>
+                        </details>
+                        <details data-grupo-cliente="audio" style="--tipo: var(--t-audio)">
+                          <summary>
+                            <svg class="cli-seta" aria-hidden="true"><use href="#i-seta" /></svg>
+                            <span class="cli-grupo__pasta"><svg aria-hidden="true"><use href="#i-audio" /></svg></span>
+                            <strong>Áudios</strong><small>2</small>
+                          </summary>
+                          <ul class="cli-cartoes" data-pasta="06_audios · Áudios">
+                            <li data-arquivo-cliente>
+                              <div class="cli-previa" aria-hidden="true"><svg><use href="#i-audio" /></svg><span>OPUS</span></div>
+                              <strong>Recado do cliente</strong>
+                              <code>AU_recado-do-cliente_2026-09-26.opus</code>
+                              <span class="cli-detalhe">0:42</span>
+                            </li>
+                            <li data-arquivo-cliente>
+                              <div class="cli-previa" aria-hidden="true"><svg><use href="#i-audio" /></svg><span>OPUS</span></div>
+                              <strong>Medidas do balcão</strong>
+                              <code>AU_medidas_2026-09-25.opus</code>
+                              <span class="cli-detalhe">0:18</span>
+                            </li>
+                          </ul>
+                        </details>
+                      </div>
+                      <ul id="cliente-lista" class="cli-grupos" hidden></ul>
+                    </div>
+
+                    <aside class="cli-lado">
+                      <div class="cli-card">
+                        <div class="cli-pessoa">
+                          <i class="av av--4">SV</i>
+                          <div>
+                            <b>Studio Vera</b>
+                            <span>T-0007 · (11) 9 8812-4470</span>
+                          </div>
+                        </div>
+                        <span class="pilula pilula--whats"><svg><use href="#i-conversa" /></svg>Abrir WhatsApp</span>
+                      </div>
+
+                      <div class="cli-card">
+                        <p class="cli-rotulo">Para avançar</p>
+                        <p class="cli-check"><i class="cli-quadrado"></i><span data-passo-saldo>Guardar comprovante</span></p>
+                        <span class="cli-acao-link"><svg><use href="#i-conversa" /></svg><span data-situacao-saldo>Na Entrada</span></span>
+                      </div>
+
+                      <div class="cli-card">
+                        <p class="cli-rotulo">Projetos do cliente</p>
+                        <ul class="cli-mini-lista">
+                          <li class="cli-mini-ativo"><span>01_loja-nova</span><b>Em andamento</b></li>
+                          <li><span>02_identidade</span><b>Entregue</b></li>
+                        </ul>
+                      </div>
+
+                      <div class="cli-card">
+                        <p class="cli-rotulo">Arquivos gerais · <code>00_geral</code></p>
+                        <p class="cli-geral"><svg><use href="#i-nota" /></svg>DC_cnpj-e-dados_2026-08-14.pdf</p>
+                      </div>
+                    </aside>
+                  </div>
+                </section>
+
+                <!-- Concursos -->
+                <section class="tela" data-tela="concursos" aria-hidden="true">
+                  <div class="tela__cabeca">
+                    <div>
+                      <h3>Plano e placar</h3>
+                      <p>TJ-SP Escrevente · 68 dias até a prova · ritmo Médio</p>
+                    </div>
+                    <div class="tela__acoes">
+                      <span class="pilula"><svg><use href="#i-raio" /></svg>Aulão 15 min</span>
+                      <span class="pilula pilula--acao"><svg><use href="#i-toca" /></svg>Começar o dia</span>
+                    </div>
+                  </div>
+
+                  <div class="cc-grade">
+                    <div class="cc-principal">
+                      <div class="cc-placar">
+                        <div class="cc-placar__topo">
+                          <div>
+                            <p class="cli-rotulo">Seu placar</p>
+                            <div class="cc-nota"><b>78</b><span>de 100 prováveis</span></div>
+                          </div>
+                          <span class="selo selo--ok">+4 pts na semana</span>
+                        </div>
+                        <div class="cc-regua" aria-hidden="true">
+                          <span class="cc-regua__feito" style="width: 78%"></span>
+                          <i class="cc-marca" style="left: 72%"><em>Aprov. 72</em></i>
+                          <i class="cc-marca cc-marca--meta" style="left: 84%"><em>Meta 84</em></i>
+                        </div>
+                        <div class="cc-materias">
+                          <div class="cc-materia">
+                            <span class="cc-materia__nome"><b>Língua Portuguesa</b><i>84% · na meta</i></span>
+                            <span class="cc-materia__barra"><span style="width: 84%"></span></span>
+                          </div>
+                          <div class="cc-materia">
+                            <span class="cc-materia__nome"><b>Direito Administrativo</b><i>76% · +1 pt para a meta</i></span>
+                            <span class="cc-materia__barra"><span style="width: 76%"></span></span>
+                          </div>
+                          <div class="cc-materia cc-materia--foco">
+                            <span class="cc-materia__nome"><b>Raciocínio Lógico</b><i>64% · onde focar</i></span>
+                            <span class="cc-materia__barra"><span style="width: 64%"></span></span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="cc-revisoes">
+                        <div class="cc-rev-cabeca">
+                          <b>Revisões e erros que voltam hoje</b>
+                          <span>intervalos de 1, 7, 30 e 60 dias</span>
+                        </div>
+                        <div class="cc-rev-item">
+                          <div>
+                            <b>Crase e regência verbal</b>
+                            <span>Revisão de 7 dias · 3 perguntas para lembrar</span>
+                          </div>
+                          <span class="pilula pilula--clara">Revisar</span>
+                        </div>
+                        <div class="cc-rev-item">
+                          <div>
+                            <b>Atos administrativos</b>
+                            <span>Caderno de erros · 3 questões voltam hoje</span>
+                          </div>
+                          <span class="pilula pilula--clara">Refazer erros</span>
+                        </div>
+                        <div class="cc-rev-item">
+                          <div>
+                            <b>Proposições lógicas</b>
+                            <span>Aula do plano · 25 min</span>
+                          </div>
+                          <span class="pilula pilula--clara">Abrir aula</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <aside class="hoje-app__lado cc-lado">
+                      <p class="bloco-titulo"><svg><use href="#i-trofeu" /></svg><b>Esta semana</b></p>
+                      <dl class="cc-metricas">
+                        <div><dt>Tempo estudado</dt><dd>11h 40m</dd></div>
+                        <div><dt>Questões resolvidas</dt><dd>148 · 79%</dd></div>
+                        <div><dt>Revisões em dia</dt><dd>14 de 15</dd></div>
+                      </dl>
+                      <p class="bloco-titulo"><svg><use href="#i-agenda" /></svg><b>Próximos passos</b></p>
+                      <ol class="dia">
+                        <li><time>19:00</time><span><b>Revisões + 20 questões</b>Hoje</span></li>
+                        <li><time>Sexta</time><span><b>Aulão dos erros</b>25 minutos</span></li>
+                        <li><time>Dom</time><span><b>Simulado completo</b>09:00 · 4h com relógio</span></li>
+                      </ol>
+                      <p class="cc-nota-rodape">Vários editais no mesmo espaço com aproveitamento de assuntos parecidos.</p>
+                    </aside>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="legendas">
+        <div class="legenda" id="legenda-entrada" role="tabpanel" tabindex="0" aria-labelledby="aba-entrada" data-legenda="entrada">
+          <p class="legenda__titulo">Confira antes de guardar</p>
+          <p>O Nimbo sugere o tipo de arquivo e o projeto. Você confere os destinos, faz os ajustes e confirma o lote.</p>
+        </div>
+        <div class="legenda" id="legenda-cliente" role="tabpanel" tabindex="0" aria-labelledby="aba-cliente" data-legenda="cliente" hidden>
+          <p class="legenda__titulo">Os arquivos do cliente em Contexto e Lista</p>
+          <p>Em Contexto, abra Orçamento e compare as versões. Em Lista, veja os nomes dos mesmos arquivos e as pastas onde estão guardados.</p>
+        </div>
+        <div class="legenda" id="legenda-projetos" role="tabpanel" tabindex="0" aria-labelledby="aba-projetos" data-legenda="projetos" hidden>
+          <p class="legenda__titulo">Em que etapa está cada projeto?</p>
+          <p>Organize o quadro com as etapas do seu trabalho. Cada cartão mostra o cliente e o que falta para o projeto avançar.</p>
+        </div>
+        <div class="legenda" id="legenda-hoje" role="tabpanel" tabindex="0" aria-labelledby="aba-hoje" data-legenda="hoje" hidden>
+          <p class="legenda__titulo">Por onde começar hoje?</p>
+          <p>Veja quais projetos dependem de você e quais aguardam o cliente. Se faltar um comprovante, abra a mensagem pronta para pedir pelo WhatsApp.</p>
+        </div>
+        <div class="legenda" id="legenda-concursos" role="tabpanel" tabindex="0" aria-labelledby="aba-concursos" data-legenda="concursos" hidden>
+          <p class="legenda__titulo">Descubra o que revisar antes da prova</p>
+          <p>Acompanhe seu desempenho por matéria, retome as questões que errou e treine com simulados cronometrados.</p>
+        </div>
+      </div>
+      <div class="teste-livre">
+        <p>Para encontrar a Loja nova da Studio Vera em um navegador novo, escolha <strong>Usar só neste navegador</strong> → <strong>Trabalho</strong> → <strong>Ver com exemplos</strong>. O app cria uma cópia fictícia. Os cliques desta página não são transferidos.</p>
+        <a class="botao botao--contorno" href="/#modelo=trabalho">Experimentar sem conta <svg aria-hidden="true"><use href="#nv-seta" /></svg></a>
+      </div>
+    </section>
+
+    </details>
+
+    <section class="prova" aria-labelledby="prova-titulo">
+      <div class="faixa prova__dentro">
+        <div class="prova__texto">
+          <p class="prova__rotulo">Primeiro caso de uso</p>
+          <h2 id="prova-titulo">Uma marcenaria em Sorocaba.</h2>
+          <p class="faixa__texto">Medidas, projetos e fotos chegavam pelo WhatsApp. O marceneiro passou a reunir esses arquivos no Nimbo, com uma pasta para cada cliente.</p>
+          <button type="button" class="link-seta" data-oficina>Explorar o exemplo de Marcenaria <svg aria-hidden="true"><use href="#nv-seta" /></svg></button>
+        </div>
+        <dl class="prova__numeros">
+          <div><dt>arquivos</dt><dd>110</dd></div>
+          <div><dt>clientes</dt><dd>10</dd></div>
+          <div><dt>semanas de uso</dt><dd>3</dd></div>
+        </dl>
+        <p class="prova__fonte">Dados do primeiro usuário em <time datetime="2026-10-09">9 de outubro de 2026</time>, quando o Nimbo se chamava Organizza.</p>
+      </div>
+    </section>
+
+    <section class="planos" id="planos" aria-labelledby="planos-titulo">
+      <div class="faixa faixa--centro">
+        <h2 id="planos-titulo">Comece grátis.</h2>
+        <p class="faixa__texto">Use o navegador agora ou peça acesso à versão para Windows.</p>
+      </div>
+      <div class="planos__grade">
+        <article class="plano">
+          <div class="plano__cabeca">
+            <h3>No navegador</h3>
+            <span class="plano__selo">Disponível agora</span>
+          </div>
+          <p class="plano__para">Experimente sem conta, no computador ou no celular.</p>
+          <ul class="plano__lista">
+            <li><svg aria-hidden="true"><use href="#i-check" /></svg>Confirme o espaço escolhido ou troque de modelo.</li>
+            <li><svg aria-hidden="true"><use href="#i-check" /></svg>Comece do zero ou use exemplos nos modelos compatíveis.</li>
+            <li><svg aria-hidden="true"><use href="#i-check" /></svg>No modo local, os dados ficam neste navegador. Limpar os dados do site pode apagá-los.</li>
+          </ul>
+          <a class="botao botao--tinta plano__botao" data-comecar href="/">Experimentar no navegador</a>
+        </article>
+        <article class="plano plano--windows">
+          <div class="plano__cabeca">
+            <h3>No Windows</h3>
+            <span class="plano__selo">Por convite</span>
+          </div>
+          <p class="plano__para">Receba o acesso por e-mail, sem cobrança.</p>
+          <ul class="plano__lista">
+            <li><svg aria-hidden="true"><use href="#i-check" /></svg>Traga suas pastas e confira as sugestões antes de organizar os arquivos.</li>
+            <li><svg aria-hidden="true"><use href="#i-check" /></svg>Trabalhe sem internet com os arquivos locais.</li>
+            <li><svg aria-hidden="true"><use href="#i-check" /></svg>Para sincronizar entre aparelhos, conecte sua conta do Nimbo e seu Google Drive.</li>
+          </ul>
+          <a class="botao botao--contorno plano__botao" href="https://docs.google.com/forms/d/e/1FAIpQLSepyDrJO37RKZ0zxdpPHEn-aTGBo5G7R-Lo_7ZwaOTp64ZHNw/viewform" target="_blank" rel="noopener noreferrer" data-convite>Pedir convite para Windows</a>
+        </article>
+      </div>
+      <details class="previsao">
+        <summary>Quanto custará o Nimbo Pro? <span>Preços previstos</span></summary>
+        <p><strong>R$ 39</strong> por mês ou R$ 390 por ano. No anual, o valor equivale a R$ 32,50 por mês, com economia de R$ 78 ao ano.</p>
+        <p>A previsão inclui sincronização pelo seu Google Drive e acesso aos projetos pelo celular. Preços e recursos podem mudar. Nenhuma assinatura é feita ao testar ou pedir um convite.</p>
+      </details>
+
+      <div class="duvidas" id="duvidas">
+        <h2 class="duvidas__titulo">Dúvidas frequentes</h2>
+        <div class="duvidas__lista">
+          <details>
+            <summary>Como posso experimentar sem criar conta?<svg aria-hidden="true"><use href="#i-mais" /></svg></summary>
+            <p><a href="/">Abra o Nimbo</a> e escolha <strong>Usar só neste navegador</strong>. Selecione Trabalho e escolha <strong>Ver com exemplos</strong>. Se já criou um espaço compatível, use <strong>Configurações → Carregar exemplos</strong>. Use um navegador sem dados do Nimbo para explorar à vontade. Nesse modo, os dados ficam apenas no navegador e podem se perder se você limpar os dados do site.</p>
+          </details>
+          <details>
+            <summary>Como levo meus arquivos do WhatsApp para o Nimbo?<svg aria-hidden="true"><use href="#i-mais" /></svg></summary>
+            <p>Baixe o arquivo da conversa, leve-o para a Entrada e confira o cliente e o projeto antes de guardar. O Nimbo não lê suas conversas nem envia mensagens por você.</p>
+          </details>
+          <details>
+            <summary>O que acontece com minhas pastas do Windows?<svg aria-hidden="true"><use href="#i-mais" /></svg></summary>
+            <p>No app instalado, escolha a pasta dos clientes e revise o que o Nimbo sugere antes de confirmar. Você pode abrir os documentos pelo Explorador de Arquivos do Windows, mesmo se parar de usar o app.</p>
+          </details>
+          <details>
+            <summary>Posso usar no celular ou no Mac?<svg aria-hidden="true"><use href="#i-mais" /></svg></summary>
+            <p>No Android, a versão web está em teste. <a href="/">Abra o Nimbo</a> no Chrome, toque em <strong>Instalar o Nimbo</strong> e siga as instruções. Você pode tirar fotos na visita e guardá-las na Entrada. No Mac, use o navegador. O instalador de computador é para Windows.</p>
+          </details>
+          <details>
+            <summary>Preciso de internet e de uma conta do Google?<svg aria-hidden="true"><use href="#i-mais" /></svg></summary>
+            <p>No Windows, você pode trabalhar nos arquivos locais sem internet e sem conta. Para sincronizar entre aparelhos, conecte a mesma conta do Nimbo e o mesmo Google Drive em cada um. A sincronização precisa de internet.</p>
+          </details>
+          <details>
+            <summary>O que a cópia de segurança inclui?<svg aria-hidden="true"><use href="#i-mais" /></svg></summary>
+            <p>No Windows, a primeira abertura do dia cria uma cópia dos registros, como clientes, projetos e notas. Para guardar também os documentos, feche o app e copie a pasta inteira do Nimbo para um disco externo. O cofre da Psicologia tem cópia própria. <a href="/ajuda/">Veja como fazer na Ajuda.</a></p>
+          </details>
+          <details>
+            <summary>O Windows mostrou um aviso ao instalar. O que faço?<svg aria-hidden="true"><use href="#i-mais" /></svg></summary>
+            <p>Interrompa a instalação e peça orientação pelo mesmo canal do convite. Confira a origem do instalador antes de continuar.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="convite" id="convite" aria-labelledby="convite-titulo">
+      <div class="convite__dentro">
+        <h2 id="convite-titulo">Qual espaço você quer criar?</h2>
+        <p>Escolha seu modelo no navegador ou peça um convite para instalar no Windows.</p>
+        <div class="convite__caminhos">
+          <a class="botao botao--tinta" data-comecar href="/">Testar sem conta</a>
+          <a class="botao botao--contorno" href="https://docs.google.com/forms/d/e/1FAIpQLSepyDrJO37RKZ0zxdpPHEn-aTGBo5G7R-Lo_7ZwaOTp64ZHNw/viewform" target="_blank" rel="noopener noreferrer" data-convite>Pedir convite para Windows</a>
+        </div>
+        <p class="convite__nota"><a href="/">Já tenho conta · Entrar</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <a class="marca" href="#como" aria-label="Nimbo, início">
+      <img src="./nimbo.svg" alt="Nimbo" width="113" height="30" data-tema-img data-src-claro="./nimbo.svg" data-src-escuro="./nimbo-escuro.svg" />
+    </a>
+    <div class="rodape__links">
+      <a href="/ajuda/">Ajuda</a>
+      <a href="/privacidade/">Privacidade</a>
+      <a href="/">Entrar</a>
+    </div>
+  </footer>
+
+  <dialog class="convite-modal" aria-labelledby="convite-modal-titulo" data-convite-modal>
+    <button type="button" class="convite-modal__fechar" aria-label="Fechar" data-convite-fechar>×</button>
+    <form class="convite-modal__form" method="dialog" novalidate data-convite-form>
+      <p class="convite-modal__sobre">Nimbo para Windows</p>
+      <h2 id="convite-modal-titulo">Peça seu convite.</h2>
+      <p class="convite-modal__apoio">O convite chega por e-mail conforme liberamos os acessos. O pedido é gratuito e não cria uma conta.</p>
+      <label for="convite-modal-email">Seu e-mail</label>
+      <input id="convite-modal-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="convite-modal-erro-email" />
+      <span class="convite-modal__erro" id="convite-modal-erro-email"></span>
+
+      <fieldset class="convite-modal__fichas" aria-describedby="convite-modal-erro-oque">
+        <legend>O que você quer organizar?</legend>
+        <label><input type="radio" name="oque" value="Clientes e projetos" required /> Clientes e projetos</label>
+        <label><input type="radio" name="oque" value="Concursos" /> Concursos</label>
+        <label><input type="radio" name="oque" value="Vida pessoal" /> Vida pessoal</label>
+        <label><input type="radio" name="oque" value="Psicologia" /> Psicologia</label>
+        <label><input type="radio" name="oque" value="Faculdade" /> Estudos</label>
+        <label><input type="radio" name="oque" value="outro" /> Outro</label>
+      </fieldset>
+      <input class="convite-modal__outro" name="outro" maxlength="80" placeholder="Exemplo, viagens" aria-label="O que mais você quer organizar?" aria-describedby="convite-modal-erro-oque" hidden />
+      <span class="convite-modal__erro" id="convite-modal-erro-oque"></span>
+
+      <label for="convite-modal-nome">Seu nome <small>opcional</small></label>
+      <input id="convite-modal-nome" name="nome" autocomplete="given-name" maxlength="100" />
+      <p class="convite-modal__privacidade">Estas respostas vão para o Google Forms apenas para tratar do convite. <a href="/privacidade/" target="_blank" rel="noopener">Privacidade</a></p>
+      <p class="convite-modal__erro" role="alert" data-convite-erro></p>
+      <a class="convite-externo" data-formulario-externo hidden href="https://docs.google.com/forms/d/e/1FAIpQLSepyDrJO37RKZ0zxdpPHEn-aTGBo5G7R-Lo_7ZwaOTp64ZHNw/viewform" target="_blank" rel="noopener noreferrer">Abrir formulário do Google em outra aba ↗</a>
+      <button class="botao botao--tinta convite-modal__enviar" type="submit">Pedir meu convite</button>
+    </form>
+    <div class="convite-modal__feito" data-convite-feito hidden>
+      <span class="convite-modal__selo" aria-hidden="true">↗</span>
+      <h2 tabindex="-1" id="convite-modal-enviado">Confira seu e-mail.</h2>
+      <p>O Google Forms não confirma o recebimento nesta página. Acompanhe seu e-mail para saber quando o acesso for liberado.</p>
+      <button class="botao botao--tinta" type="button" data-convite-fechar>Continuar no site</button>
+      <a class="convite-externo" href="https://docs.google.com/forms/d/e/1FAIpQLSepyDrJO37RKZ0zxdpPHEn-aTGBo5G7R-Lo_7ZwaOTp64ZHNw/viewform" target="_blank" rel="noopener noreferrer">Consultar formulário do Google ↗</a>
+      <button class="convite-modal__rever" type="button" data-convite-rever>Revisar meus dados</button>
+    </div>
+  </dialog>
+
+  <dialog id="dialogo" aria-labelledby="nome-caixa"><div class="cabe-f"><div><small id="aviso-caixa">Amostra · Dados fictícios</small><h2 id="nome-caixa"></h2></div><button id="fechar" data-acao="fechar" aria-label="Fechar">×</button></div><div id="caixa"></div></dialog>
+  <script src="./nimbo.js" defer></script>
+  <script src="./projeto.js" defer></script>
+  <script src="./oficina.js" defer></script>
+  <script src="./vida.js" defer></script>
+  <script src="./aprender.js" defer></script>
+  <script src="./conheca.js" defer></script>
+</body>
+</html>

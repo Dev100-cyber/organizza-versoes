@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="capa" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#ffe699"/><stop offset=".54" stop-color="#ffb458"/><stop offset="1" stop-color="#da7c30"/></linearGradient>
+    <linearGradient id="papel" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#fffefa"/><stop offset=".54" stop-color="#fff9dd"/><stop offset="1" stop-color="#ffdc8f"/></linearGradient>
+    <linearGradient id="lapis" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#d9bbff"/><stop offset=".54" stop-color="#a678f3"/><stop offset="1" stop-color="#6b37cd"/></linearGradient>
+  </defs>
+  <rect x="5" y="6" width="33" height="37" rx="6" fill="url(#capa)"/>
+  <rect x="6" y="7" width="30.8" height="33" rx="5" fill="url(#papel)" stroke="#f4bf65"/>
+  <path d="M12 4.5v6m9-6v6m9-6v6" stroke="#776cba" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M12 18h16m-16 6h10m-10 6h6" stroke="#e1a14e" stroke-width="2.8" stroke-linecap="round"/>
+  <g transform="rotate(38 34 27)">
+    <path d="M29 34v-19q0-4 4-4h2q4 0 4 4v19l-5 8Z" fill="url(#lapis)"/>
+    <path d="M29 18h10" stroke="#f7d6ff" stroke-width="2.3"/>
+    <path d="M31 20v12" stroke="#edcaff" stroke-opacity=".7" stroke-linecap="round" stroke-width="1.6"/>
+    <path fill="#f1b27d" d="M29 34h10l-5 8Z"/>
+    <path d="m31.5 38 2.5 4 2.5-4Z" fill="#4a3c8b"/>
+  </g>
+</svg>

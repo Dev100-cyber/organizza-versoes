@@ -1,0 +1,1 @@
+import{o}from"./rolldown-runtime-DUjHZjTj.js";import{Nt as t}from"./dependencias-BMPAybL2.js";var n=o(t(),1),r=null,i=new Set;function a(o){r=o;for(let o of i)o()}function e(o,t){let a=n.useRef(t);a.current=t,n.useEffect(()=>{let t=()=>{r===o&&(r=null,a.current())};return t(),i.add(t),()=>{i.delete(t)}},[o])}export{e as n,a as t};

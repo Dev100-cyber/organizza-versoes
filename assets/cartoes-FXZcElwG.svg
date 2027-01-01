@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="fundo" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#89eede"/><stop offset="0.5" stop-color="#36c8b5"/><stop offset="1" stop-color="#138ba8"/></linearGradient>
+    <linearGradient id="frente" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#c5b3ff"/><stop offset="0.5" stop-color="#9772fc"/><stop offset="1" stop-color="#5447c7"/></linearGradient>
+    <linearGradient id="chip" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#fff9bb"/><stop offset="0.5" stop-color="#ffd870"/><stop offset="1" stop-color="#e9922e"/></linearGradient>
+  </defs>
+  <g transform="rotate(-11 23 22)">
+    <rect x="4" y="7" width="38" height="27" rx="5" fill="url(#fundo)"/>
+    <path d="M4 13h38v5H4Z" fill="#197492"/>
+  </g>
+  <rect x="6" y="15" width="39" height="28" rx="5" fill="#5740ae"/>
+  <rect x="6" y="14" width="39" height="27" rx="5" fill="url(#frente)"/>
+  <path d="M9 16q1-1 3-1h27q2 0 3 1" fill="none" stroke="#dfd5ff" stroke-width="1.4" stroke-linecap="round"/>
+  <rect x="11" y="20" width="10" height="8" rx="2.2" fill="url(#chip)"/>
+  <path d="M12 34h5m5 0h3" stroke="#edebff" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="34" cy="33" r="4" fill="#fff" fill-opacity=".9"/>
+  <circle cx="38" cy="33" r="4" fill="#fef9ca" fill-opacity=".65"/>
+</svg>

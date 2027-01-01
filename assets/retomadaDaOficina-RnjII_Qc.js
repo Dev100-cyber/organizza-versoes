@@ -1,0 +1,1 @@
+var e=new WeakMap;function t(t,n){if(n&&t(n))return e.get(t)}function n(t,n,r){n&&t(n)&&e.set(t,{...e.get(t),...r})}export{t as n,n as t};

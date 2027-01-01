@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="prancheta" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#7fe3cf"/><stop offset="0.5" stop-color="#20b6a3"/><stop offset="1" stop-color="#087a83"/></linearGradient>
+    <linearGradient id="ficha" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#ffffff"/><stop offset="0.5" stop-color="#f1fffa"/><stop offset="1" stop-color="#b2f1dd"/></linearGradient>
+    <linearGradient id="metal" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#e5f2ff"/><stop offset="0.5" stop-color="#abc6eb"/><stop offset="1" stop-color="#7487ca"/></linearGradient>
+    <linearGradient id="cofre" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#b6a4ff"/><stop offset="0.5" stop-color="#816cec"/><stop offset="1" stop-color="#5035ac"/></linearGradient>
+  </defs>
+  <rect x="5" y="6" width="34" height="38" rx="6" fill="url(#prancheta)"/>
+  <rect x="9" y="10" width="26" height="29.5" rx="3.6" fill="url(#ficha)"/>
+  <path d="M15 5h3q.5-3 4-3t4 3h3q2 0 2 2v3q0 2-2 2H15q-2 0-2-2V7q0-2 2-2Z" fill="url(#metal)" stroke="#7193c2" stroke-width="1"/>
+  <path d="M14 18h12m-12 6h6m-6 6h5" stroke="#55afae" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M28 31v-4q0-7 6-7t6 7v4" fill="none" stroke="#6150be" stroke-width="3.8"/>
+  <rect x="23" y="27" width="22" height="17" rx="5" fill="url(#cofre)" stroke="#d3caff" stroke-width="1"/>
+  <circle cx="34" cy="34.5" r="2.6" fill="#f7f2ff"/>
+  <path d="M34 35v4" stroke="#f7f2ff" stroke-width="3" stroke-linecap="round"/>
+</svg>

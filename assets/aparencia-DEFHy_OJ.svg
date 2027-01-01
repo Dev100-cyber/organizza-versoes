@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="iris" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#dfccff"/><stop offset=".52" stop-color="#a086fc"/><stop offset="1" stop-color="#6640cd"/></linearGradient>
+    <linearGradient id="azul" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#b9eaff"/><stop offset=".52" stop-color="#669ffc"/><stop offset="1" stop-color="#3249be"/></linearGradient>
+    <linearGradient id="menta" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#adffed"/><stop offset=".52" stop-color="#47d7bd"/><stop offset="1" stop-color="#117578"/></linearGradient>
+    <linearGradient id="mel" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#ffec9b"/><stop offset=".52" stop-color="#ffbb4b"/><stop offset="1" stop-color="#ef6527"/></linearGradient>
+    <linearGradient id="perola" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#ffffff"/><stop offset=".52" stop-color="#f1f4ff"/><stop offset="1" stop-color="#bac8f8"/></linearGradient>
+  </defs>
+  <path d="M43 25C43 12 33 5 22 6 10 6 3 16 3 26c0 12 10 18 20 18 5 0 7-3 5-7-2-6 0-8 5-7 7 2 10 0 10-5Z" fill="#6044b1"/>
+  <path d="M44 23C44 11 34 3 22 4 10 5 3 14 3 24 3 35 12 42 22 42c5 0 7-3 5-7-3-6 1-10 7-8 6 2 10 1 10-4Z" fill="url(#iris)"/>
+  <path d="M6 19C9 8 24 1 35 10" stroke="#ece2ff" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="11" cy="23" r="4.3" fill="#72ffe0"/><circle cx="18" cy="13" r="4.4" fill="#ffed85"/><circle cx="31" cy="14" r="4.4" fill="#ff899c"/><circle cx="17" cy="34" r="4.3" fill="url(#azul)"/>
+  <path d="M30 31 42 15q4-4 3 1l-9 19Z" fill="url(#mel)"/><path d="m30 31 3-4 6 4-3 5Z" fill="url(#perola)"/>
+  <path d="M36 35q-1 8-11 9c5-5 1-10 6-12Z" fill="url(#menta)"/>
+</svg>

@@ -1,0 +1,1 @@
+import{bf as e}from"./dominio-Mwoo-qdJ.js";function t(t,n,r,i){let a=e(n.trim()),o=t.flatMap(t=>{let n=!a||e(t.nome).includes(a),o=t.assuntos.filter(t=>r(t.id)&&(n||e(t.nome).includes(a)||e(i?.get(t.id)?.titulo??``).includes(a)));return o.length?[{materia:t,assuntos:o}]:[]});return{termo:a,materiasVisiveis:o,totalEncontrados:o.reduce((e,t)=>e+t.assuntos.length,0)}}export{t};

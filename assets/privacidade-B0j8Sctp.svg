@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="menta" x1="0.18" y1="0" x2="0.68" y2="1"><stop stop-color="#adffed"/><stop offset=".52" stop-color="#47d7bd"/><stop offset="1" stop-color="#117578"/></linearGradient>
+  </defs>
+  <path d="M21 4q3-2 6 0l14 5v11q0 17-17 25Q7 37 7 20V9Z" fill="#126775"/>
+  <path d="M21 3q3-1 6 0l14 6v9q0 16-17 24Q7 34 7 18V9Z" fill="url(#menta)"/>
+  <path d="M24 6v32Q10 31 10 18v-7Z" fill="#f0fffe" opacity=".27"/>
+  <path d="m16 22 6 6 11-13" fill="none" stroke="#0b7e77" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <path d="m16 21 6 6 11-13" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.2"/>
+</svg>

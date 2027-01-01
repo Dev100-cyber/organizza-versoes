@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="folha" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#ffffff"/><stop offset="0.5" stop-color="#f5feff"/><stop offset="1" stop-color="#cae3f9"/></linearGradient>
+    <linearGradient id="titulo" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#9e89ff"/><stop offset="1" stop-color="#5c48c4"/></linearGradient>
+    <linearGradient id="grafico" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#60e7d4"/><stop offset="0.5" stop-color="#11a799"/><stop offset="1" stop-color="#09877c"/></linearGradient>
+    <linearGradient id="linha" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#97bfff"/><stop offset="1" stop-color="#6658cb"/></linearGradient>
+  </defs>
+  <rect x="6" y="4" width="36" height="40" rx="6" fill="#6e8bcf"/>
+  <rect x="7.5" y="5.5" width="33" height="36" rx="4.5" fill="url(#folha)"/>
+  <path d="M6 14v-4q0-6 6-6h24q6 0 6 6v4Z" fill="url(#titulo)"/>
+  <path d="M13 9h9" stroke="#e1d9ff" stroke-linecap="round" stroke-width="2.5"/>
+  <rect x="13" y="25" width="5.5" height="6.5" rx="2" fill="url(#linha)"/>
+  <rect x="21.25" y="18" width="5.5" height="13.5" rx="2" fill="url(#grafico)"/>
+  <rect x="29.5" y="21.5" width="5.5" height="10" rx="2" fill="url(#linha)"/>
+  <path d="M14 36h20" stroke="#95a7cb" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

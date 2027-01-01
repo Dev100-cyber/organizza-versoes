@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mercado · Ajuda do Nimbo</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="description" content="Lista da casa, compras parciais, despensa e histórico." />
+  <style>
+  @font-face { font-family: 'Inter'; src: url('/conheca/inter.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+  :root { --chao: #f6f7fc; --papel: #ffffff; --tinta: #242239; --tinta-2: #49465d; --linha: #e2e1ef; --acao: #6846b0; }
+  @media (prefers-color-scheme: dark) { :root { --chao: #0b0d1d; --papel: #13162a; --tinta: #f3f2ff; --tinta-2: #cdd0e5; --linha: #2a2d48; --acao: #c1a2ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--chao); color: var(--tinta); font: 17px/1.65 'Inter', system-ui, sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 20px 80px; }
+  .topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 32px; }
+  .topo a { color: var(--tinta-2); text-decoration: none; font-size: 15px; }
+  .topo a:hover { color: var(--acao); }
+  .marca { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
+  .marca img { display: block; }
+  h1 { font-size: clamp(30px, 6vw, 40px); line-height: 1.12; letter-spacing: -.03em; margin: 0 0 16px; }
+  h2 { font-size: 22px; letter-spacing: -.015em; margin: 36px 0 8px; }
+  li + li { margin-top: 6px; }
+  a { color: var(--acao); }
+  kbd { font: 600 .85em/1.4 ui-monospace, monospace; background: var(--papel); border: 1px solid var(--linha); border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; background: var(--papel); border: 1px solid var(--linha); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+  th { font-size: 14px; color: var(--tinta-2); }
+  .busca { width: 100%; height: 48px; padding: 0 16px; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); color: var(--tinta); font: inherit; }
+  .lista { display: grid; gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; }
+  .lista a { display: block; padding: 16px 20px; border: 1px solid var(--linha); border-radius: 14px; background: var(--papel); color: var(--tinta); text-decoration: none; }
+  .lista a:hover { border-color: var(--acao); }
+  .lista b { display: block; font-size: 18px; }
+  .lista span { color: var(--tinta-2); font-size: 15px; }
+  figure { margin: 24px 0; }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; background: var(--papel); }
+  figure.celular img { max-width: 320px; margin: 0 auto; border-radius: 24px; }
+  figcaption { margin-top: 8px; color: var(--tinta-2); font-size: 15px; text-align: center; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha); color: var(--tinta-2); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="topo">
+    <a class="marca" href="/ajuda/" aria-label="Ajuda do Nimbo">
+      <picture>
+        <source srcset="/conheca/nimbo-escuro.svg" media="(prefers-color-scheme: dark)" />
+        <img src="/conheca/nimbo.svg" alt="Nimbo" width="106" height="28" />
+      </picture>
+      Ajuda
+    </a>
+    <a href="/conheca/">Conhecer o app</a>
+  </div>
+  <h1>Mercado</h1>
+<p>No Pessoal, abra <strong>Mercado</strong> pelo Início ou em Organização. A primeira lista se chama Casa. Use o nome da lista para criar outras, arquivar, recuperar ou ajustar o limite por compra quando os preços estiverem visíveis.</p>
+<h2>Montar a lista</h2>
+<p>Digite um nome e pressione Enter. Experimente “6 caixas de leite” e confira a interpretação antes de incluir. Em <strong>Colar lista</strong>, escreva um produto por linha. Se um deles já estiver na lista, confira a quantidade e escolha como tratar a repetição.</p>
+<p>Toque no nome para corrigir a quantidade, o setor e a embalagem, guardar uma observação ou adicionar uma foto. <strong>Comprar sempre</strong> marca os essenciais. Em <strong>Compra do mês</strong>, revise as sugestões e indique o que já tem. A virada do mês não apaga o que falta.</p>
+<h2>Na loja</h2>
+<ul><li>Escolha <strong>Começar compra</strong>. O nome da loja é opcional. Em <strong>Loja e corredores</strong>, ajuste a ordem dos setores.</li><li>Toque no círculo para colocar o produto inteiro no carrinho. Toque de novo para devolver. Para uma compra parcial, toque no nome e informe quanto levou. Se comprar quatro das seis caixas, duas continuam pendentes.</li><li>A lista e o carrinho ficam no aparelho. Ao sair, use <strong>Retomar</strong> no Início. Se surgir um aviso de falha, mantenha a tela aberta e confira a gravação antes de sair.</li><li><strong>Conferir compra</strong> mostra o que vai para o histórico e o que fica na lista. Salve apenas depois de conferir. Em <strong>Histórico</strong>, abra a compra para desfazê-la. Alterações posteriores podem impedir a reversão.</li></ul>
+<h2>Preços e Contas</h2>
+<p>Você pode comprar sem preços. Para usá-los, toque no olho em Mercado. Se os valores estiverem ocultos no Pessoal, mostre-os em Contas primeiro. Informe preço por embalagem, por quilo ou por litro conforme o campo. O subtotal inclui apenas os preços conhecidos. No caixa, informe o total pago se quiser e confirme as diferenças.</p>
+<p>Salvar no Mercado mantém o saldo bancário. No recibo, <strong>Conferir em Contas</strong> permite abrir a carteira e escolher uma despesa existente ou registrar uma saída na conta ou no cartão. Revise o lançamento antes de confirmar. Desvincular ou desfazer uma compra preserva a despesa. Confira os pagamentos já lançados ao importar um extrato.</p>
+<h2>Despensa</h2>
+<p>Escolha um produto e registre onde ele fica e se está acabando. O controle de saldo é opcional. Se indicar uma quantidade e um mínimo, eles determinam a situação. Comprar não altera o estoque automaticamente. A validade é uma data informada por você.</p>
+<h2>Do computador ao celular</h2>
+<p>Use a mesma conta Google e abra o mesmo espaço Pessoal nos dois aparelhos. Entrar com e-mail e senha no Nimbo permite usar o aplicativo. Para usar o Drive, conecte também o Google em Configurações. Você não precisa de um código do Nimbo.</p>
+<ol><li>No computador, abra <strong>Pessoal → Mercado → Usar no celular</strong>. Confira a conta e escolha <strong>Ativar no Drive</strong>. Depois de montar a lista, espere aparecer <strong>Sincronizado</strong>. Pode desligar o computador.</li><li>No celular com internet, abra <strong>Pessoal → Mercado → Vincular ao computador</strong>. Toque em <strong>Vincular e sincronizar</strong>. Se houver mais de um perfil nesse espaço, confira os produtos e escolha o seu. Antes de sair, veja se os itens chegaram.</li><li>No mercado, marque os produtos e salve a compra mesmo sem sinal. Evite limpar os dados do navegador. Com internet, volte ao Pessoal e aguarde <strong>Sincronizado</strong>. Na próxima vez que abrir o Pessoal no computador, ele buscará as mudanças.</li></ol>
+<p>A ativação é feita uma vez em cada aparelho. Se a sessão do Google vencer enquanto estiver sem sinal, use <strong>Entrar de novo</strong> ao recuperar a conexão. Os produtos continuam salvos no aparelho. Toque no estado da sincronização para ver a última confirmação, <strong>Sincronizar agora</strong> ou <strong>Pausar neste aparelho</strong>. Se aparecer <strong>Revisar duas versões</strong>, compare os itens e as compras antes de escolher a versão que ficará nos aparelhos.</p>
+<h2>Privacidade e cópias</h2>
+<p>Sem ativar, a lista fica no aparelho. A sincronização envia as listas desse espaço e perfil, os preços mesmo quando ocultos, as fotos dos produtos, as observações, a despensa, o carrinho e o histórico para a pasta <strong>Nimbo · Mercado</strong>. Não compartilhe essa pasta. As versões ocupam espaço no seu Drive e ficam legíveis para quem tiver acesso. Pausar mantém as cópias. A carteira e os pagamentos ficam separados.</p>
+<p>Compartilhamento familiar ainda está em teste. Guarde a cópia integral do acervo em local privado. Ela pode incluir as listas dos perfis daquela pasta, sem proteção adicional por senha. A carteira protegida tem uma cópia própria. Antes do primeiro vínculo, mantenha uma cópia dela para uso em versões anteriores do Nimbo, que não reconhecem os vínculos novos.</p>
+  <p><a href="/ajuda/">← Todas as páginas da ajuda</a></p>
+  <footer>Não achou? No app, menu da conta → <b>Preciso de ajuda</b>.</footer>
+</main>
+</body>
+</html>

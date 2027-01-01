@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="copa" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5440b8"/><stop offset="0.5" stop-color="#9067ea"/><stop offset="1" stop-color="#4834aa"/></linearGradient>
+    <linearGradient id="aba" x1="0.16" y1="0" x2="0.6" y2="1"><stop stop-color="#c8b8ff"/><stop offset="0.5" stop-color="#8b76f3"/><stop offset="1" stop-color="#5a42c6"/></linearGradient>
+    <linearGradient id="borla" x1="0" y1="0" x2="0.5" y2="1"><stop stop-color="#ffe8a0"/><stop offset="0.5" stop-color="#ffc444"/><stop offset="1" stop-color="#f4881a"/></linearGradient>
+  </defs>
+  <path d="M9 19h30v12Q25 43 9 32Z" fill="url(#copa)"/>
+  <path d="m3 18 20-9 22 9v2q0 2-2 2.5l-17 8a5 5 0 0 1-4 0l-17-8Q3 22 3 20Z" fill="#4731a6"/>
+  <path d="M3 16 21 7q3-1.6 6 0l18 9q3 1.5 0 3L27 28q-3 1.5-6 0L3 19q-3-1.5 0-3Z" fill="url(#aba)"/>
+  <path d="m5 16 16-8q3-1.5 6 0" stroke="#e0d9ff" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+  <path d="m24 17 16 7v9" stroke="url(#borla)" stroke-width="2.8" stroke-linejoin="round" fill="none"/>
+  <ellipse cx="24" cy="17" rx="4" ry="2.6" fill="#ffe1a4"/>
+  <path d="M37.5 33q2.5-3 5 0l1.8 6q0 2-4.3 2t-4.3-2Z" fill="url(#borla)"/>
+  <circle cx="40" cy="31" r="2.8" fill="#ffcc62"/>
+</svg>

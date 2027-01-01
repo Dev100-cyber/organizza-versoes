@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="iris" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#e1cbff"/><stop offset=".54" stop-color="#b38ef9"/><stop offset="1" stop-color="#7041d7"/></linearGradient>
+    <linearGradient id="azul" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#b0e4ff"/><stop offset=".54" stop-color="#6daeff"/><stop offset="1" stop-color="#3c5ed5"/></linearGradient>
+    <linearGradient id="jade" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#92f4d5"/><stop offset=".54" stop-color="#47d6c3"/><stop offset="1" stop-color="#109896"/></linearGradient>
+    <linearGradient id="mel" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#ffe8a6"/><stop offset=".54" stop-color="#ffc25d"/><stop offset="1" stop-color="#f28250"/></linearGradient>
+  </defs>
+  <path fill="url(#iris)" d="M22.4 22.4h-9a9.3 9.3 0 1 1 9-9.2Z"/>
+  <path fill="url(#jade)" d="M25.6 22.4v-9a9.3 9.3 0 1 1 9.2 9Z"/>
+  <path fill="url(#azul)" d="M25.6 25.6h9a9.3 9.3 0 1 1-9 9.2Z"/>
+  <path fill="url(#mel)" d="M22.4 25.6v9a9.3 9.3 0 1 1-9.2-9Z"/>
+  <path d="M7.2 10q3.1-6 10-2.8m11.1 3q3.1-6 10-2.8M7.2 31q2-4.1 7.3-4.1h5.7m7 0h8q3.2.1 5.5 2.5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

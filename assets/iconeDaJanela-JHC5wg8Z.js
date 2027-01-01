@@ -1,0 +1,1 @@
+var e={"duo-claro":`/assets/icone-CGmlg-wa.png`,"duo-escuro":`/assets/icone-TJuY-svT.png`,"neon-claro":`/assets/icone-BtxiEm1H.png`,"neon-escuro":`/assets/icone-BZDMwacL.png`};function t(t){if(document.documentElement.dataset.aparencia!==t)return;let n=document.querySelector(`link[rel="icon"]`);n&&(n.href=e[t])}export{t as iconeDaJanela};

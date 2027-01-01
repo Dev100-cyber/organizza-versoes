@@ -1,0 +1,99 @@
+<svg id="concluiu" viewBox="-22 -24 302 242" class="nubi" role="img" aria-label="Nubi, assistente em forma de nuvem" xmlns="http://www.w3.org/2000/svg">
+<title>Nubi</title>
+<style>
+.glad{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.nubi *{animation-duration:8s;animation-timing-function:ease-in-out;animation-iteration-count:1;animation-fill-mode:both}
+.corpo{transform-origin:128px 145px;animation-name:flutua}
+.rosto{transform-origin:128px 103px;animation-name:olha}
+g.awake{transform-origin:128px 104px;animation-name:pisca}
+path.awake{animation-name:boca}
+.glad{animation-name:sorriso}
+.wave{transform-origin:213px 142px;animation-name:acena}
+.hand{transform-origin:54px 148px;animation-name:festeja}
+.chao{transform-origin:128px 188px;animation-name:sombra}
+.luzes{animation-name:luz;transform-origin:128px 98px}
+.luzes use{animation-name:brilho}
+}
+@keyframes flutua{
+0%,100%{transform:none}
+11%{transform:translateY(-7px) rotate(-4deg)}
+22%{transform:translateY(1px) rotate(2deg)}
+33%{transform:translateY(-6px)}
+47%{transform:translate(4px,-1px) rotate(5deg)}
+55%{transform:translate(2px,-6px) rotate(3deg)}
+63%{transform:translateY(1px)}
+68%{transform:translateY(3px) scale(1.04,.94)}
+73%{transform:translateY(-22px) scale(.98,1.04)}
+78%{transform:translateY(3px) scale(1.04,.95)}
+82%{transform:translateY(-10px) scale(.99,1.02)}
+88%{transform:translateY(1px)}
+95%{transform:translateY(-5px)}}
+@keyframes sombra{
+0%,100%,22%,47%,63%,88%{transform:scale(1);opacity:.27}
+11%,33%,55%,82%,95%{transform:scale(.88);opacity:.18}
+68%,78%{transform:scale(1.12);opacity:.32}
+73%{transform:scale(.64);opacity:.09}}
+@keyframes olha{0%,29%,61%,100%{transform:none}34%,39%{transform:translate(7px,-1px)}44%,55%{transform:translate(11px,3px)}69%,84%{transform:translateY(-4px)}}
+@keyframes pisca{
+0%,6%,9%,29%,32%,57%,60%,67%,88%,100%{transform:scaleY(1);opacity:1}
+7.5%,30.5%,58.5%{transform:scaleY(.075)}
+69%,86%{transform:scaleY(.07);opacity:0}}
+@keyframes boca{0%,67%,88%,100%{opacity:1}68%,87%{opacity:0}}
+@keyframes sorriso{0%,67%,88%,100%{opacity:0}69%,86%{opacity:1}}
+@keyframes acena{
+0%,4%,27%,32%,61%,91%,100%{transform:none}
+9%,16%{transform:translate(15px,-40px) rotate(-44deg)}
+12.5%,19.5%{transform:translate(18px,-35px) rotate(19deg)}
+39%,51%{transform:translate(23px,-19px) rotate(55deg)}
+45%,55%{transform:translate(17px,-16px) rotate(53deg)}
+67%{transform:translate(-5px,9px)}
+73%{transform:translate(17px,-39px) rotate(-5deg)}
+78%{transform:translate(16px,-21px)}
+83%{transform:translate(16px,-34px) rotate(13deg)}}
+@keyframes festeja{0%,25%,62%,91%,100%{transform:none}12%{transform:translate(0,-8px) rotate(15deg)}46%{transform:translate(10px,-2px) rotate(20deg)}67%{transform:translate(7px,2px)}73%{transform:translate(-22px,-48px)}78%{transform:translate(-22px,-24px)}83%{transform:translate(-22px,-39px)}}
+@keyframes luz{0%,100%{transform:none}30%{transform:rotate(-5deg)}52%{transform:rotate(5deg)}68%{transform:scale(.95)}74%{transform:scale(1.21)}84%{transform:scale(1.08)}}
+@keyframes brilho{0%,21%,42%,61%,74%,100%{opacity:1}10%,34%,54%,67%,90%{opacity:.22}}
+/* A saudação não anuncia o sucesso. A comemoração só aparece após confirmação. */
+@media (prefers-reduced-motion:no-preference){
+  .nubi:not(:target) * {animation-name:none}
+  .nubi:not(:target) .corpo {animation:boasvindas 2.7s ease-in-out both}
+  .nubi:not(:target) .wave {animation:ola 2.7s ease-in-out both}
+  .nubi:not(:target) .rosto {animation:atencao 2.7s ease-in-out both}
+  .nubi:target * {animation-delay:-5.05s}
+}
+@keyframes boasvindas{0%,100%{transform:none}30%{transform:translateY(-7px) rotate(-4deg)}70%{transform:translateY(-2px) rotate(2deg)}}
+@keyframes ola{0%,100%{transform:none}26%,47%{transform:translate(15px,-40px) rotate(-44deg)}36%,59%{transform:translate(18px,-35px) rotate(19deg)}}
+@keyframes atencao{0%,42%,100%{transform:none}71%{transform:translate(10px,3px)}}
+@media (prefers-reduced-motion:reduce) {
+  .nubi:target .glad {opacity:1}
+  .nubi:target .awake {opacity:0}
+}
+</style>
+<defs>
+<linearGradient id="base" x1=".16" y1=".06" x2=".62" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#f7f6ff"/><stop offset=".79" stop-color="#c9c2fb"/><stop offset=".97" stop-color="#9683e4"/><stop offset="1" stop-color="#7251cb"/></linearGradient>
+<radialGradient id="ice" cx=".94" cy=".68" r=".49"><stop stop-color="#96fff1"/><stop offset=".48" stop-color="#9aede9" stop-opacity=".85"/><stop offset="1" stop-color="#caf6ef" stop-opacity="0"/></radialGradient>
+<radialGradient id="pearl" cx=".43" cy=".37" r=".64"><stop stop-color="white"/><stop offset=".68" stop-color="#fff" stop-opacity=".84"/><stop offset="1" stop-color="#f7f2ff" stop-opacity=".03"/></radialGradient>
+<radialGradient id="pink"><stop stop-color="#ff9cae" stop-opacity=".86"/><stop offset="1" stop-color="#ffaac7" stop-opacity="0"/></radialGradient>
+<radialGradient id="eye" cx=".45" cy=".9" r=".8"><stop stop-color="#8371e2"/><stop offset=".6" stop-color="#37266e"/><stop offset="1" stop-color="#221c51"/></radialGradient>
+<linearGradient id="rim" x1=".4" x2=".59" y2="1"><stop stop-color="white"/><stop offset=".6" stop-color="#c8c1fb"/><stop offset="1" stop-color="#8771d6"/></linearGradient>
+<linearGradient id="arm" x1=".32" x2=".66" y2=".9"><stop stop-color="white"/><stop offset=".48" stop-color="#f5eeff"/><stop offset="1" stop-color="#a595ea"/></linearGradient>
+<linearGradient id="star" x2=".66" y2="1"><stop stop-color="#ffea96"/><stop offset="1" stop-color="#ff9b4b"/></linearGradient>
+<filter id="shadow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="float" x="-100%" y="-400%" width="300%" height="900%"><feGaussianBlur stdDeviation="5"/></filter>
+<path id="body" d="M76 159C43 170 17 149 17 124C17 104 30 90 47 86C45 61 65 44 90 52C102 25 126 17 149 24C171 30 181 45 184 65C206 61 220 76 219 94C246 109 242 143 222 155C211 163 191 162 180 158C161 181 98 181 76 159Z"/>
+<path id="spark" d="M0-13C1.5-4 3-2 11 0C3 1.5 1 4 0 13C-2 4-3 2-11 0C-3-2-1.5-4 0-13Z"/>
+</defs>
+<ellipse class="chao" cx="128" cy="189" rx="64" ry="5" opacity=".28" fill="#644aad" filter="url(#float)"/>
+<g class="corpo"><use href="#body" fill="url(#base)" stroke="url(#rim)" stroke-width="1.6"/>
+<use href="#body" fill="url(#ice)"/><path d="M90 52Q88 60 93 72M47 86Q59 83 65 88M184 65Q183 70 179 75" stroke="#ada9e7" opacity=".43" stroke-width="3" stroke-linecap="round" fill="none" filter="url(#shadow)"/>
+<ellipse fill="url(#pearl)" cx="132" cy="98" rx="70" ry="65"/>
+<path d="M53 82Q56 52 85 58M99 51C117 19 162 24 175 59M24 121Q27 100 46 94M189 71Q208 71 212 89M222 105Q230 112 230 123" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M32 143Q47 162 73 155M103 167Q132 174 160 164M186 154Q207 161 223 142" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/>
+<g class="rosto"><ellipse cx="83" cy="119" rx="17" ry="10" fill="url(#pink)"/><ellipse cx="173" cy="119" rx="17" ry="10" fill="url(#pink)"/>
+<g class="awake"><g fill="url(#eye)"><ellipse cx="98" cy="103" rx="8.6" ry="12.7"/><ellipse cx="158" cy="103" rx="8.6" ry="12.7"/></g><g fill="#fff"><circle cx="95" cy="98" r="3.1"/><circle cx="155" cy="98" r="3.1"/><circle cx="101" cy="108" r="1.35"/><circle cx="161" cy="108" r="1.35"/></g></g>
+<g fill="none" stroke="#39296c" stroke-width="4.4" stroke-linecap="round"><path class="glad" d="M88 105Q98 86 108 105M148 105Q158 86 168 105"/><path class="awake" d="M118 116Q128 129 138 116"/><path class="glad" d="M114 117Q128 137 142 117"/></g>
+</g><g class="hand"><ellipse cx="56" cy="150" rx="13" ry="19" transform="rotate(-28 56 150)" fill="#7155bb" opacity=".22" filter="url(#shadow)"/><ellipse cx="50" cy="146" rx="14" ry="20" transform="rotate(-34 50 146)" fill="url(#arm)" stroke="#cebeee"/></g>
+<g class="wave"><ellipse cx="205" cy="141" rx="10" ry="17" transform="rotate(24 205 141)" fill="#4c619e" opacity=".29" filter="url(#shadow)"/><ellipse cx="213" cy="131" rx="14.5" ry="21" transform="rotate(29 213 131)" fill="url(#arm)" stroke="#b9b8eb"/></g>
+</g><g class="luzes"><g fill="url(#star)"><use href="#spark" transform="translate(44 47) scale(1.2)"/><use href="#spark" transform="translate(222 25) scale(.6)"/></g><use href="#spark" transform="translate(208 44) scale(.86)" fill="#8b76e1"/><use href="#spark" transform="translate(27 68) scale(.61)" fill="#47c1bd"/>
+</g></svg>

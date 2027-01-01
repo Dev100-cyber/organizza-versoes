@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="azul" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#aadaff"/><stop offset=".54" stop-color="#6eabff"/><stop offset="1" stop-color="#465cce"/></linearGradient>
+    <linearGradient id="jade" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#85f0d7"/><stop offset=".54" stop-color="#43c8be"/><stop offset="1" stop-color="#108b9e"/></linearGradient>
+    <linearGradient id="iris" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#c7aaff"/><stop offset=".54" stop-color="#966bef"/><stop offset="1" stop-color="#6140c9"/></linearGradient>
+    <linearGradient id="base" x1=".16" y1="0" x2=".6" y2="1"><stop stop-color="#cad5fa"/><stop offset="1" stop-color="#899bd9"/></linearGradient>
+  </defs>
+  <rect x="3" y="18" width="11" height="20" rx="4" fill="url(#azul)"/>
+  <rect x="17.5" y="11" width="11" height="27" rx="4" fill="url(#iris)"/>
+  <rect x="32" y="4" width="11" height="34" rx="4" fill="url(#jade)"/>
+  <path d="M6 20.8q1-1 2.5-1t2.5 1m9.5-7q1-1 2.5-1t2.5 1m9.5-7q1-1 2.5-1t2.5 1" stroke="#fff" stroke-opacity=".72" stroke-linecap="round" stroke-width="1.6" fill="none"/>
+  <rect x="2" y="39.5" width="42" height="3.5" rx="1.75" fill="url(#base)"/>
+</svg>

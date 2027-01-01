@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80">
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9a86d8"/><stop offset="1" stop-color="#382264"/></linearGradient>
+  <linearGradient id="seda" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d2fff1"/><stop offset=".5" stop-color="#73cbc7"/><stop offset="1" stop-color="#6453af"/></linearGradient>
+  <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3c7"/><stop offset="1" stop-color="#f09a43"/></linearGradient>
+</defs>
+<ellipse cx="60" cy="69" rx="33" ry="6" fill="#241251" opacity=".14"/>
+<path d="M31 36v19c0 14 57 20 57 0V35Z" fill="url(#base)"/>
+<path d="m17 33 43-21 44 20v5L60 58 17 37Z" fill="url(#base)"/>
+<path d="m17 32 43-20 44 20-44 20Z" fill="url(#seda)" stroke="#cdf0ef"/>
+<path d="m60 32 35 11v18" fill="none" stroke="#f8cf88" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<path d="M88 68q7-25 14 0Z" fill="url(#ouro)"/><ellipse cx="60" cy="31" rx="6" ry="3" fill="url(#ouro)"/>
+</svg>
